@@ -16,11 +16,11 @@
 			<pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><author>Panos Karabelas</author><guid>https://panoskarabelas.com/blog/posts/finishing_a_game_engine/</guid>
 			<description><![CDATA[From a yellow triangle to an island you can drive across. On finishing Spartan, why it was my rocket, and why it won&#39;t be yours.]]></description><content type="text/html" mode="escaped"><![CDATA[<figure>
     <img
-    src="/media/engine/showcase_ferrari_hu_aabab4e510bcd92c.webp"
-    srcset="/media/engine/showcase_ferrari_hu_bd09418babbbdfef.webp 640w, /media/engine/showcase_ferrari_hu_341f1e85c2687e8a.webp 1024w, /media/engine/showcase_ferrari_hu_aabab4e510bcd92c.webp 1600w"
+    src="/media/engine/showcase_ferrari_hu_335272341ba49f90.webp"
+    srcset="/media/engine/showcase_ferrari_hu_612e55f8009ffbc6.webp 640w, /media/engine/showcase_ferrari_hu_926b83a1851980b0.webp 1024w, /media/engine/showcase_ferrari_hu_335272341ba49f90.webp 1600w"
     sizes="(max-width: 860px) 100vw, 760px"
     width="1600"
-    height="808"
+    height="805"
     alt=""
     loading="lazy"
     decoding="async"
@@ -262,11 +262,11 @@
 <p>Now I have my engine. And I have AI. Suddenly, the thing that needed a studio is within reach of one person.</p>
 <figure>
     <img
-    src="/media/engine/showcase_ferrari_close_hu_dd85a6bcb2fef55c.webp"
-    srcset="/media/engine/showcase_ferrari_close_hu_e243c54e86abce30.webp 640w, /media/engine/showcase_ferrari_close_hu_696a55c678576792.webp 1024w, /media/engine/showcase_ferrari_close_hu_dd85a6bcb2fef55c.webp 1600w"
+    src="/media/engine/showcase_ferrari_close_hu_d42c7bfbd9acddf3.webp"
+    srcset="/media/engine/showcase_ferrari_close_hu_dd1b3cc82b58235e.webp 640w, /media/engine/showcase_ferrari_close_hu_a1d7588c89def98a.webp 1024w, /media/engine/showcase_ferrari_close_hu_d42c7bfbd9acddf3.webp 1600w"
     sizes="(max-width: 860px) 100vw, 760px"
     width="1600"
-    height="808"
+    height="805"
     alt=""
     loading="lazy"
     decoding="async"

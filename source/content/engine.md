@@ -86,8 +86,8 @@ image = "/media/engine/showcase_ferrari.jpg"
 
 [[gallery]]
   src = "/media/engine/showcase_ferrari.jpg"
-  alt = "A LaFerrari on a lit turntable, rendered with path-traced global illumination and ray-traced reflections"
-  caption = "ferrari_showcase — a turntable lit entirely by emissive light bars"
+  alt = "Ferrari LaFerrari on a mirror-black turntable inside the Maranello Atelier showroom, with ray-traced reflections and architectural lighting"
+  caption = "ferrari_showroom — LaFerrari on a mirror-black turntable inside a dark architectural atelier"
 
 [[gallery]]
   src = "/media/engine/showcase_island_town.jpg"
@@ -96,7 +96,7 @@ image = "/media/engine/showcase_ferrari.jpg"
 
 [[gallery]]
   src = "/media/engine/showcase_ferrari_close.jpg"
-  alt = "Close-up of the LaFerrari's flank, clearcoat reflecting the showroom lights"
+  alt = "Close-up of the LaFerrari's hood, headlight and metallic clearcoat reflecting the showroom lights"
   caption = "car paint — layered clearcoat with ray-traced reflections"
 
 [[gallery]]

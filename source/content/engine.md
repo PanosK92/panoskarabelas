@@ -1,11 +1,11 @@
 +++
 title = "Spartan Engine"
 type = "engine"
-description = "Spartan Engine: an open-source C++ engine built for AAA-scale worlds — streaming a 33 × 25 km island with 11M+ foliage instances at 200+ km/h, real-time path-traced GI, hardware ray tracing and 200 Hz vehicle physics."
+description = "Spartan Engine: built solo over twelve years in C++ for AAA-scale worlds — streaming a 33 × 25 km island with 11M+ foliage instances at 200+ km/h, real-time path-traced GI, hardware ray tracing and 200 Hz vehicle physics."
 image = "/media/engine/showcase_ferrari.jpg"
 
 [hero]
-  lead = "Not your typical open-source engine. Streams a seamless 33 × 25 km island carpeted in 11+ million instanced trees, undergrowth and rocks at 200+ km/h with zero traversal stutters — backed by real-time path tracing, GPU-driven virtualized geometry and 200 Hz vehicle physics."
+  lead = "Built solo over twelve years, and not your typical open-source engine. Streams a seamless 33 × 25 km island carpeted in 11+ million instanced trees, undergrowth and rocks at 200+ km/h with zero traversal stutters — backed by real-time path tracing, GPU-driven virtualized geometry and 200 Hz vehicle physics."
 
 [live]
   title = "Live in your browser"

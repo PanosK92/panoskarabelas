@@ -1121,7 +1121,7 @@ if it is worth twenty it gets twenty.</p>
 			<title>Spartan Engine</title>
 			<link>https://panoskarabelas.com/engine/</link>
 			<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Panos Karabelas</author><guid>https://panoskarabelas.com/engine/</guid>
-			<description><![CDATA[Spartan Engine: an open-source C++ engine built for AAA-scale worlds — streaming a 33 × 25 km island with 11M+ foliage instances at 200+ km/h, real-time path-traced GI, hardware ray tracing and 200 Hz vehicle physics.]]></description><content type="text/html" mode="escaped"><![CDATA[<h2 id="why-it-exists">Why it exists<a class="anchor" href="#why-it-exists" aria-label="Link to this section"><span aria-hidden="true">#</span></a></h2>
+			<description><![CDATA[Spartan Engine: built solo over twelve years in C++ for AAA-scale worlds — streaming a 33 × 25 km island with 11M+ foliage instances at 200+ km/h, real-time path-traced GI, hardware ray tracing and 200 Hz vehicle physics.]]></description><content type="text/html" mode="escaped"><![CDATA[<h2 id="why-it-exists">Why it exists<a class="anchor" href="#why-it-exists" aria-label="Link to this section"><span aria-hidden="true">#</span></a></h2>
 <p>I had to &ldquo;finish&rdquo; this project inside a year so I could use it as a ticket out of Greece and into a
 studio that would have me. To get there I worked 100-hour weeks. It worked. It also never stopped.</p>
 <p>Twelve years later it is still the same codebase, and I have rewritten almost every system in it

@@ -5,7 +5,7 @@ title = "Panos Karabelas"
   lines = ["Creator of Spartan Engine.", "Graphics programmer at BeamNG.", "Previously AMD, Codemasters, and Sony."]
 
 [engine]
-  lead = "Not your typical open-source engine. Streams a 33 × 25 km island with 11M+ foliage instances at 200+ km/h — with real-time ray tracing, 200 Hz vehicle physics and a full editor."
+  lead = "Twelve years, one engineer — not your typical open-source engine. Streams a 33 × 25 km island with 11M+ foliage instances at 200+ km/h, with real-time ray tracing, 200 Hz vehicle physics and a full editor."
 
 [[engine.features]]
   title = "Built for real scale"

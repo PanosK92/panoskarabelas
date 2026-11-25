@@ -34,7 +34,7 @@ disableKinds = ["taxonomy", "term"]
 [params]
   tagline = "Rendering & Engine Programmer"
   jobTitle = "Graphics / Engine Programmer"
-  description = "Panos Karabelas builds renderers and the engines around them. Creator of Spartan Engine, a bindless GPU-driven engine with real-time path-traced global illumination. Previously AMD, Codemasters and Sony."
+  description = "Panos Karabelas builds renderers and the engines around them. Creator of Spartan Engine, an open-source C++ engine streaming 33 × 25 km worlds and 11M+ foliage instances at 200+ km/h with real-time path tracing. Previously AMD, Codemasters and Sony."
   ogImage = "/media/engine/world_showroom_a.png"
   cvURL = "/media/cv.html"
   twitterHandle = "@panoskarabelas"

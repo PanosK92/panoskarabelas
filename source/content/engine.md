@@ -1,11 +1,11 @@
 +++
 title = "Spartan Engine"
 type = "engine"
-description = "Spartan Engine: a bindless, GPU-driven game engine with real-time path-traced global illumination, hardware ray tracing and 200 Hz vehicle dynamics, built solo over twelve years."
+description = "Spartan Engine: an open-source C++ engine built for AAA-scale worlds — streaming a 33 × 25 km island with 11M+ foliage instances at 200+ km/h, real-time path-traced GI, hardware ray tracing and 200 Hz vehicle physics."
 image = "/media/engine/showcase_ferrari.jpg"
 
 [hero]
-  lead = "A bindless, GPU-driven renderer with real-time path-traced global illumination, hardware ray tracing, and a vehicle simulation running at 200 Hz."
+  lead = "Not your typical open-source engine. Streams a seamless 33 × 25 km island carpeted in 11+ million instanced trees, undergrowth and rocks at 200+ km/h with zero traversal stutters — backed by real-time path tracing, GPU-driven virtualized geometry and 200 Hz vehicle physics."
 
 [live]
   title = "Live in your browser"
@@ -33,35 +33,35 @@ image = "/media/engine/showcase_ferrari.jpg"
   label = "Until your game earns $1M"
 
 [principle]
-  title = "The GPU owns the data"
-  body = "Every resource — geometry, materials, textures, lights, transforms, bounding volumes — lives in persistent, globally accessible buffers. Real-time over baked, dynamic over static, modern over safe."
+  title = "Not another demo-room engine"
+  body = "Most open-source engines break down the moment you leave a small test scene. Spartan moves scene management onto the GPU — persistent bindless buffers, virtualized geometry, Hi-Z occlusion culling and async streaming — so full open worlds stay locked at 60+ FPS even at highway speeds. Real-time over baked, dynamic over static, modern over safe."
+
+[[groups]]
+  name = "Open-world scale"
+  items = [
+    "33 × 25 km worlds streamed at 200+ km/h with zero hitching",
+    "11M+ instanced trees, scrub and rocks (7.5M+ full-3D trees)",
+  ]
 
 [[groups]]
   name = "Architecture"
   items = [
-    "Bindless, zero-binding draw path",
-    "GPU meshlet culling, one indirect draw per pass",
+    "Virtualized geometry with GPU meshlet & Hi-Z culling",
+    "Bindless zero-binding draw path, one indirect draw per pass",
   ]
 
 [[groups]]
   name = "Lighting"
   items = [
-    "ReSTIR path-traced global illumination",
-    "Ray-traced reflections and shadows",
-  ]
-
-[[groups]]
-  name = "Image"
-  items = [
-    "TAAU, XeSS 3 and dynamic resolution",
-    "Physical camera, lumens and kelvin",
+    "ReSTIR path-traced GI — no probes, no lightmaps, no bake",
+    "Hardware RT reflections & shadows, volumetric clouds & FFT ocean",
   ]
 
 [[groups]]
   name = "Beyond rendering"
   items = [
-    "Pacejka tyre model, PhysX physics",
-    "Lua 5.4 scripting, built-in profiler",
+    "200 Hz Pacejka vehicle dynamics, PhysX physics & live traffic",
+    "Editor, Lua 5.4 + visual scripting, game builder, WebGPU & Steam",
   ]
 
 [[usedby]]
@@ -91,8 +91,8 @@ image = "/media/engine/showcase_ferrari.jpg"
 
 [[gallery]]
   src = "/media/engine/showcase_island_town.jpg"
-  alt = "Sunset over Zakynthos Town, forests and a shallow turquoise bay"
-  caption = "zakynthos — an open island some 30 km across"
+  alt = "Aerial golden-hour view over Zakynthos: 11+ million instanced pines, cypresses and undergrowth carpeting mountain ridges down to the Ionian Sea in Spartan Engine"
+  caption = "zakynthos — 33 × 25 km island, 11M+ foliage instances, streamed at 200+ km/h at 60+ FPS"
 
 [[gallery]]
   src = "/media/engine/showcase_ferrari_close.jpg"

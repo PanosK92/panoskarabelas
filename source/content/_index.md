@@ -5,19 +5,19 @@ title = "Panos Karabelas"
   lines = ["Creator of Spartan Engine.", "Graphics programmer at BeamNG.", "Previously AMD, Codemasters, and Sony."]
 
 [engine]
-  lead = "A complete engine, built from the ground up. Rendering, physics, audio, an editor."
+  lead = "Not your typical open-source engine. Streams a 33 × 25 km island with 11M+ foliage instances at 200+ km/h — with real-time ray tracing, 200 Hz vehicle physics and a full editor."
 
 [[engine.features]]
-  title = "ReSTIR path tracing"
-  body = "Real-time multi-bounce global illumination. No bake step, no light probes."
+  title = "Built for real scale"
+  body = "Streams 33 × 25 km worlds and 11M+ instanced trees and rocks at 200+ km/h with zero traversal stutters at 60+ FPS."
 
 [[engine.features]]
-  title = "Zero-binding draw path"
-  body = "All per-draw data sits in a single bindless storage buffer."
+  title = "Path-traced, no bake"
+  body = "ReSTIR multi-bounce GI, hardware ray-traced reflections and shadows, volumetric clouds and an FFT ocean — every frame."
 
 [[engine.features]]
-  title = "Hardware ray tracing"
-  body = "Ray-queried reflections and shadows."
+  title = "GPU-driven architecture"
+  body = "Virtualized geometry, bindless buffers, Hi-Z meshlet culling and one indirect draw per pass across DX12, Vulkan, Metal and WebGPU."
 
 [[record]]
   org = "BeamNG"
@@ -49,7 +49,7 @@ title = "Panos Karabelas"
 [[scenes]]
   label = "The island"
   image = "/media/engine/showcase_island_town.jpg"
-  alt = "Sunset over a town, forests and a turquoise bay on the Zakynthos island world in Spartan Engine"
+  alt = "Aerial golden-hour view over 11+ million instanced pines and coastal mountains on the 33 × 25 km Zakynthos island world in Spartan Engine"
 [[scenes]]
   label = "Sponza"
   image = "/media/engine/showcase_sponza.jpg"

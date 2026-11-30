@@ -5,7 +5,7 @@ weight = 1
 aliases = ["/projects/sega-gt-online/"]
 date = 2026-11-30
 description = "Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 & Vulkan rendering, PBR, IBL, CORTAO SSAO + indirect bounce, HDR, DLSS/FSR/XeSS, DualSense, wheel support, System Link, auto-updater, and crash reporting."
-image = "/media/ports/sega-gt-online/compare-race-on.png"
+image = "/media/ports/sega-gt-online/compare-showroom-on.png"
 heroEyebrow = "PC Recompilation"
 lead = "The complete Xbox game, natively recompiled for Windows."
 summary = "Original Xbox game logic statically translated to C++, paired with a native Direct3D 12 & Vulkan renderer, spatial audio, DualSense & steering wheel support, and System Link multiplayer — all in one self-updating executable."
@@ -17,8 +17,8 @@ originalPublisher = "SEGA"
 heroLines = ["SEGA GT", "ONLINE"]
 identity = "sega-gt"
 rendererLabel = "Direct3D 12 / Vulkan"
-hero = "/media/ports/sega-gt-online/compare-race-on.png"
-heroAlt = "Sega GT Online running natively on Windows PC"
+hero = "/media/ports/sega-gt-online/compare-showroom-on.png"
+heroAlt = "Ford Mustang GT in the Sega GT Online showroom running natively on Windows PC"
 cardTags = ["PC Recompilation", "DX12 / Vulkan", "HDR & DLSS", "Self-Updating"]
 releaseEyebrow = "Download & Updates"
 readyTitle = "Download for Windows"
@@ -94,8 +94,7 @@ galleryLead = "Captured directly from the native Windows build."
     { name = "Sharpening & filtering", desc = "AMD FidelityFX CAS sharpening, 16× anisotropic filtering on 3D surfaces, and smooth UI filtering." }
   ]
   comparisons = [
-    { title = "Car showroom", before = "/media/ports/sega-gt-online/compare-showroom-off.png", after = "/media/ports/sega-gt-online/compare-showroom-on.png", caption = "Showroom with Enhanced Graphics off vs on (Ctrl+G)." },
-    { title = "Starting grid", before = "/media/ports/sega-gt-online/compare-race-off.png", after = "/media/ports/sega-gt-online/compare-race-on.png", caption = "Race start with Enhanced Graphics off vs on (Ctrl+G)." }
+    { title = "Car showroom", before = "/media/ports/sega-gt-online/compare-showroom-off.png", after = "/media/ports/sega-gt-online/compare-showroom-on.png", caption = "Ford Mustang GT in the showroom with Enhanced Graphics off vs on (Ctrl+G)." }
   ]
   comparisonEyebrow = "Before & After"
   comparisonTitle = "Compare with Ctrl+G"
@@ -144,13 +143,13 @@ galleryLead = "Captured directly from the native Windows build."
   ]
 
 [[gallery]]
-  src = "/media/ports/sega-gt-online/compare-race-on.png"
-  alt = "Race starting grid in Sega GT Online PC"
-  caption = "Race / Starting grid"
+  src = "/media/ports/sega-gt-online/unreleased-cars.png"
+  alt = "Unreleased & Unfinished maker icon unlocking 11 cut original car models in Car Maker Select"
+  caption = "Car Maker Select / 11 Unreleased & Unfinished cut models"
 [[gallery]]
-  src = "/media/ports/sega-gt-online/showroom.jpg"
-  alt = "Unreleased cut cars unlocked in the Car Shop showroom"
-  caption = "Car Shop / Unreleased cars"
+  src = "/media/ports/sega-gt-online/language-greek.png"
+  alt = "Full Greek localization and 4x HD fonts in the SEGA GT 2002 career menu"
+  caption = "Localization / Greek language & 4× HD fonts"
 
 [[faq]]
   question = "Are any original game files included?"

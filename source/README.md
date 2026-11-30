@@ -46,12 +46,6 @@ To enable a public download, fill the `[release]` `url`, `version`, `size` and `
 
 For another recompilation, create a bundle under `content/ports/` with `type = "native-port"`, a `weight` for its position and equivalent front matter. The layout takes the cover lines, original platform and publisher from that page; the category and cards pick it up automatically.
 
-## Bug reporting
-
-Recompilation pages include a shared bug-report form. With JavaScript it posts JSON to FormSubmit's AJAX endpoint for `panosconroe@hotmail.com`, without opening a mail app or leaving the page. Each email contains the game, canonical page, summary, build, optional reporter email/hardware and reproduction details. FormSubmit sets Reply-To from the optional email field. It requires one-time recipient activation from the confirmation email; before activation forwarding is not guaranteed. Submit one clearly labelled setup report and confirm the inbox link, then verify receipt of a report from the deployed site. AJAX localhost testing can be restricted by the relay.
-
-The UI locks duplicate submissions while a request is pending, times out after 20 seconds, announces results accessibly and clears the draft only after a successful response. Failure preserves the draft and offers direct email. A honeypot supplements provider spam filtering. No email passwords or SMTP credentials are stored in the site. Without JavaScript, the form submits through FormSubmit's hosted flow. Do not add logs or attachments containing private data; the current form sends only the visitor's explicit text fields.
-
 ### Renderer comparisons
 
 Sega GT Online's rendering section includes showroom and grid comparisons made by

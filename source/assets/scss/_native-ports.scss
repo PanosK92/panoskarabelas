@@ -143,28 +143,6 @@
 @media (max-width:880px) { .ports-method { grid-template-columns:1fr; gap:34px; } }
 @media (max-width:600px) { .ports-method ul { grid-template-columns:1fr; } }
 
-.port-report { display:grid; grid-template-columns:1fr 2.3fr; gap:8%; padding-block:60px 80px; border-top:1px solid var(--c-line-strong); }
-.port-report h2 { font-size:clamp(32px,4vw,50px); font-weight:500; letter-spacing:-.05em; margin-top:22px; }
-.port-report > div > p:not(.port-eyebrow) { margin-top:20px; font-size:14px; line-height:1.8; }
-.port-report__privacy { font-size:12px!important; overflow-wrap:anywhere; }
-.port-report__form { min-width:0; }
-.port-report__field { display:flex; flex-direction:column; gap:10px; margin-bottom:22px; }
-.port-report__field label { font-size:13px; color:var(--c-text); }
-.port-report__field label span { color:var(--c-text-mute); font-size:11px; }
-.port-report__field input,.port-report__field textarea { background:var(--c-bg-elev); color:var(--c-text); border:1px solid var(--c-line-strong); border-radius:2px; padding:13px 15px; font:14px/1.6 var(--f-sans); width:100%; min-width:0; }
-.port-report__field input::placeholder,.port-report__field textarea::placeholder { color:var(--c-text-mute); opacity:1; }
-.port-report__field textarea { resize:vertical; min-height:180px; }
-.port-report__pair { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
-.port-report__actions { display:flex; align-items:center; gap:22px; }
-.port-report__actions button { flex-shrink:0; }
-.port-report__actions button:disabled { cursor:wait; opacity:.65; }
-.port-report__status { font-size:13px; line-height:1.7; }
-.port-report__status[data-state=success] { color:#d5f49b; }
-.port-report__status[data-state=error] { color:#ffb67d; }
-.port-report__trap { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
-@media (max-width:880px) { .port-report { grid-template-columns:1fr; gap:30px; } }
-@media (max-width:600px) { .port-report { padding-block:45px 55px; } .port-report__pair { grid-template-columns:1fr; gap:0; } .port-report__actions { align-items:flex-start; flex-direction:column; gap:16px; } }
-
 .port-comparisons { scroll-margin-top:100px; margin-top:44px; padding-top:36px; border-top:1px solid var(--c-line-strong); }
 .port-comparisons h3 { font-size:clamp(24px,3vw,34px); font-weight:500; letter-spacing:-.035em; margin-top:14px; }
 .port-comparisons > p:not(.port-eyebrow) { font-size:13px; line-height:1.8; margin-top:16px; }

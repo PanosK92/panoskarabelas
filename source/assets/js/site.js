@@ -291,57 +291,6 @@
         dialog.addEventListener("click", function (event) { if (event.target === dialog) dialog.close(); });
         dialog.addEventListener("close", function () { document.documentElement.classList.remove("has-lightbox"); });
     }
-    /* Background bug reports: keep the draft until the relay accepts it. */
-    function initBugReports() {
-        document.querySelectorAll("[data-bug-report]").forEach(function (form) {
-            var button = form.querySelector("button[type=submit]");
-            var status = form.querySelector("[data-report-status]");
-            var sending = false;
-            form.addEventListener("submit", async function (event) {
-                event.preventDefault();
-                if (sending || !form.reportValidity()) return;
-                var fields = new FormData(form);
-                if (fields.get("_honey")) return;
-                var payload = {};
-                fields.forEach(function (value, key) { payload[key] = value; });
-                sending = true;
-                button.disabled = true;
-                form.setAttribute("aria-busy", "true");
-                status.textContent = "Sending your report…";
-                status.removeAttribute("data-state");
-                var controller = new AbortController();
-                var timer = window.setTimeout(function () { controller.abort(); }, 20000);
-                try {
-                    var response = await fetch(form.getAttribute("data-endpoint"), {
-                        method: "POST",
-                        headers: { "Content-Type": "application/json", "Accept": "application/json" },
-                        body: JSON.stringify(payload),
-                        signal: controller.signal
-                    });
-                    var result = await response.json();
-                    if (!response.ok || !(result.success === true || result.success === "true")) {
-                        if (/activat|confirm.*email|check.*email/i.test(String(result.message || ""))) {
-                            status.textContent = "Bug reporting is awaiting inbox activation. Your report is still here; you can also email Panos directly.";
-                            status.setAttribute("data-state", "error");
-                            return;
-                        }
-                        throw new Error("Relay did not accept the report");
-                    }
-                    form.reset();
-                    status.textContent = "Report submitted. Thank you for helping improve the port.";
-                    status.setAttribute("data-state", "success");
-                } catch (error) {
-                    status.textContent = "Could not confirm delivery. Your report is still here. Try again, or email Panos directly.";
-                    status.setAttribute("data-state", "error");
-                } finally {
-                    window.clearTimeout(timer);
-                    sending = false;
-                    button.disabled = false;
-                    form.removeAttribute("aria-busy");
-                }
-            });
-        });
-    }
 
     /* ---------- boot ---------- */
 
@@ -353,7 +302,6 @@
         initCompare();
         initCodeCopy();
         initGallery();
-        initBugReports();
         document.querySelectorAll("[data-scene-viewer]").forEach(function (viewer) {
             viewer.querySelectorAll("[data-scene]").forEach(function (button) {
                 button.addEventListener("click", function () {

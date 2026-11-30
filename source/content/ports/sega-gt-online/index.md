@@ -4,11 +4,11 @@ type = "native-port"
 weight = 1
 aliases = ["/projects/sega-gt-online/"]
 date = 2026-11-30
-description = "Sega GT Online for Windows: a complete hybrid static recompilation with native Direct3D 12 & Vulkan rendering, HDR, DLSS/FSR/XeSS, DualSense, wheel support and System Link multiplayer."
+description = "Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 & Vulkan rendering, PBR, IBL, CORTAO SSAO + indirect bounce, HDR, DLSS/FSR/XeSS, DualSense, wheel support, System Link, auto-updater, and crash reporting."
 image = "/media/ports/sega-gt-online/compare-race-on.png"
-heroEyebrow = "Hybrid recompilation"
-lead = "The complete Xbox game, recompiled for Windows."
-summary = "Original game logic translated ahead of time into C++, paired with a native Direct3D 12 and Vulkan renderer, native audio, DualSense and steering wheel support, and System Link multiplayer."
+heroEyebrow = "PC Recompilation"
+lead = "The complete Xbox game, natively recompiled for Windows."
+summary = "Original Xbox game logic statically translated to C++, paired with a native Direct3D 12 & Vulkan renderer, spatial audio, DualSense & steering wheel support, and System Link multiplayer — all in one self-updating executable."
 status = "Complete"
 updated = "30 November 2026"
 platform = "Windows PC"
@@ -18,143 +18,152 @@ heroLines = ["SEGA GT", "ONLINE"]
 identity = "sega-gt"
 rendererLabel = "Direct3D 12 / Vulkan"
 hero = "/media/ports/sega-gt-online/compare-race-on.png"
-heroAlt = "An Acura NSX on the Turquoise Sea Park starting grid in Sega GT Online on PC"
-cardTags = ["Hybrid recompilation", "DX12 / Vulkan", "HDR & DLSS", "Complete"]
-releaseEyebrow = "Release"
-readyTitle = "Release links coming soon"
+heroAlt = "Sega GT Online running natively on Windows PC"
+cardTags = ["PC Recompilation", "DX12 / Vulkan", "HDR & DLSS", "Self-Updating"]
+releaseEyebrow = "Download & Updates"
+readyTitle = "Download for Windows"
 setupHeading = "How to run it"
-requirements = "Windows PC · Direct3D 12 or Vulkan GPU · Your own legally owned European Xbox ISO required"
+requirements = "Windows 10/11 64-bit · Direct3D 12 or Vulkan GPU · Your own legally owned European Xbox ISO required"
 faqEyebrow = "Questions"
-comparisonNav = "Comparison"
-galleryLead = "Captured from the native Windows renderer. More high-resolution screenshots will be added shortly."
+comparisonNav = "Before / After"
+galleryLead = "Captured directly from the native Windows build."
 
 [legal]
   eyebrow = "Legal notice"
-  body = "This project does not distribute Sega GT Online, any disc image, or any original game files, artwork, or audio. It provides only a standalone Windows executable — an unofficial, non-commercial tool that lets you run and get more out of your own legally owned European Xbox copy on PC. Not affiliated with or endorsed by SEGA or WOW Entertainment; all original trademarks and game assets belong to their respective owners."
+  body = "This project does not include Sega GT Online, any disc image, or any original game files, artwork, or audio. It provides only a standalone Windows executable — an unofficial, non-commercial tool that lets you run your own legally owned European Xbox copy on PC. Not affiliated with or endorsed by SEGA or WOW Entertainment; all original trademarks and assets belong to their respective owners."
 
 [intro]
-  eyebrow = "Hybrid architecture"
-  title = "Original game logic, native Windows hardware"
+  eyebrow = "How it works"
+  title = "Original game logic, native PC hardware"
   paragraphs = [
-    "The original European Xbox executable is translated ahead of time into C++ and compiled into the PC binary. Game logic costs very little to run on a modern CPU, and keeping the original instructions ensures the physics, AI, rules, menus, and progression behave like the real game.",
-    "Everything expensive is native Windows code on SDL3: Direct3D 12 and Vulkan rendering, lighting and post-processing, audio mixing, controller and wheel input, storage, and System Link networking. The entire game is complete, fast, and ships in one self-contained executable with a built-in launcher."
+    "The original European Xbox executable is statically translated ahead of time into C++ and compiled into a native Windows binary. Keeping the original instructions preserves exact handling, physics, AI, rules, menus, and career progression at negligible CPU cost.",
+    "Everything else runs natively on Windows and SDL3: Direct3D 12 & Vulkan rendering, PBR lighting and post-processing, spatial 3D audio, DualSense & sim-wheel input, local saves, and System Link networking. Everything ships inside one self-updating executable — grab it once and point it at your own European ISO."
   ]
 
 [release]
-  url = ""
-  heading = "Release links coming soon"
-  version = ""
-  size = ""
-  sha256 = ""
-  label = "GitHub and download links will be added shortly"
-  note = "The recompilation is finished. Links to the GitHub repository and Windows executable will appear here once published."
+  url = "https://github.com/PanosK92/sega_gt_online_recompilation/releases/latest"
+  repo = "https://github.com/PanosK92/sega_gt_online_recompilation"
+  issues = "https://github.com/PanosK92/sega_gt_online_recompilation/issues"
+  buttonLabel = "Download on GitHub Releases"
+  heading = "Download for Windows"
+  note = "Single standalone executable (~145 MB) with the launcher, compiled shaders, SDL3, DLSS, FSR, and XeSS bundled inside."
+  highlights = [
+    "Self-updating: checks GitHub Releases on launch, downloads new builds with SHA-256 verification, launches the update, and cleans up the old executable automatically — grab it once.",
+    "Built-in crash reporter: if anything crashes, it saves a crash dump and opens a 2-step window to grab the dump folder and report it on GitHub.",
+    "Bugs or ideas? Open an issue anytime on GitHub Issues with your crash dump or feature suggestion."
+  ]
 
 [[setup]]
-  title = "Put the executable in a folder"
-  body = "Place sega_gt_online.exe in any writable folder. The launcher, shaders, and upscaler runtimes are bundled inside."
+  title = "Download once"
+  body = "Grab the latest sega_gt_online.exe from GitHub Releases and place it in any writable folder. No installer or extra DLLs needed — future updates install themselves."
 [[setup]]
   title = "Select your European Xbox ISO"
-  body = "Launch the executable and point it to your own legally owned European Sega GT Online disc image. First launch validates the disc and builds a local cache without modifying your ISO."
+  body = "Run the executable and point the launcher to your own legally owned European Sega GT Online ISO. First run validates the disc and prepares a local cache without modifying your ISO."
 [[setup]]
-  title = "Configure and play"
-  body = "Adjust graphics, aspect ratio, controls, wheel calibration, or System Link peers in the launcher and start the game. Press Ctrl+G anytime in-game to toggle visual upgrades on or off."
+  title = "Configure & play"
+  body = "Pick your resolution, upscaler, graphics upgrades, controls, or wheel calibration in the launcher and hit Play. Press Ctrl+G anytime in-game to toggle all visual upgrades live."
 
 [[highlights]]
-  value = "Hybrid"
-  label = "Translated logic, native platform"
+  value = "1 EXE"
+  label = "Standalone & self-updating"
 [[highlights]]
-  value = "Complete"
-  label = "Full career, modes & System Link"
+  value = "DX12 / VK"
+  label = "PBR, IBL, SSGI & HDR"
 [[highlights]]
   value = "Up to 12×"
-  label = "Render scale + HDR & DLSS"
+  label = "Render scale + DLSS/FSR/XeSS"
 [[highlights]]
   value = "1000 FPS"
   label = "Unlocked rendering, 60 Hz logic"
 
 [[features]]
   number = "01"
-  label = "Rendering"
-  title = "Modern graphics pipeline, completely optional"
-  body = "A native Direct3D 12 and Vulkan renderer replaces Xbox Direct3D 8 while keeping all original meshes and textures on the GPU. Every effect has its own switch in the launcher, and most update live."
-  points = [
-    "PBR materials with inferred roughness and metalness, clear-coated car paint, and live car reflection updates.",
-    "CORTAO ambient occlusion from Spartan Engine, screen-space global illumination (SSGI), screen-space reflections (SSR), and directional contact shadows.",
-    "Volumetric sun shafts during races, recovered per-pixel track lighting, and projected headlight beams at evening and night.",
-    "Linear HDR display output, percentile-histogram auto exposure, GT7-style tone mapping, multiscale bloom, and depth-aware motion blur with a sharp HUD.",
-    "Press Ctrl+G mid-game to compare the enhanced renderer against the untouched original look without losing your settings."
+  label = "Graphics"
+  title = "Modern renderer, every effect optional"
+  body = "Native Direct3D 12 and Vulkan replacement for Xbox Direct3D 8. Toggle individual effects in the launcher or press Ctrl+G mid-game to compare instantly against the original look."
+  items = [
+    { name = "Enhanced graphics (Ctrl+G)", desc = "Master live toggle comparing the enhanced renderer against untouched original visuals." },
+    { name = "PBR & car paint", desc = "Inferred roughness/metalness, clear-coated car paint, per-pixel course lighting, and dynamic headlights." },
+    { name = "Image-based lighting (IBL)", desc = "Live sky & environment cube-map lighting and real-time car reflection updates." },
+    { name = "SSAO & indirect bounce", desc = "CORTAO screen-space ambient occlusion with one diffuse indirect light bounce (SSGI)." },
+    { name = "Shadows", desc = "Cascaded sun shadow maps, dedicated player-car shadow map, headlight shadows, and screen-space contact shadows." },
+    { name = "Reflections (SSR)", desc = "Live car environment reflections plus screen-space reflections of track scenery and nearby cars." },
+    { name = "Volumetric sun shafts", desc = "Filtered, shadowed volumetric sunlight shafts during races." },
+    { name = "HDR & GT7 tone mapping", desc = "16-bit linear HDR rendering & Windows HDR output, Gran Turismo 7 highlight roll-off curve, and percentile auto-exposure." },
+    { name = "Bloom & motion blur", desc = "Multiscale glow on headlights/highlights plus depth-aware camera, car, and wheel motion blur (keeping HUD sharp)." },
+    { name = "Sharpening & filtering", desc = "AMD FidelityFX CAS sharpening, 16× anisotropic filtering on 3D surfaces, and smooth UI filtering." }
   ]
   comparisons = [
-    { title = "Car showroom", before = "/media/ports/sega-gt-online/compare-showroom-off.png", after = "/media/ports/sega-gt-online/compare-showroom-on.png", caption = "Acura NSX in the showroom with Enhanced Graphics off vs on." },
-    { title = "Starting grid", before = "/media/ports/sega-gt-online/compare-race-off.png", after = "/media/ports/sega-gt-online/compare-race-on.png", caption = "Turquoise Sea Park grid with Enhanced Graphics off vs on." }
+    { title = "Car showroom", before = "/media/ports/sega-gt-online/compare-showroom-off.png", after = "/media/ports/sega-gt-online/compare-showroom-on.png", caption = "Showroom with Enhanced Graphics off vs on (Ctrl+G)." },
+    { title = "Starting grid", before = "/media/ports/sega-gt-online/compare-race-off.png", after = "/media/ports/sega-gt-online/compare-race-on.png", caption = "Race start with Enhanced Graphics off vs on (Ctrl+G)." }
   ]
-  comparisonEyebrow = "Before and after"
+  comparisonEyebrow = "Before & After"
   comparisonTitle = "Compare with Ctrl+G"
-  comparisonIntro = "Drag the divider, or use the arrow keys when focused, to compare original visuals against the enhanced renderer."
-  comparisonNote = "Captured directly from the native renderer. Still SDR screenshots cannot demonstrate HDR headroom or motion blur."
+  comparisonIntro = "Drag the divider (or use arrow keys when focused) to compare original Xbox visuals against the enhanced PC renderer."
+  comparisonNote = "Still SDR captures cannot show 16-bit HDR headroom or motion blur in motion."
 
 [[features]]
   number = "02"
-  label = "Display & clarity"
-  title = "High resolution, widescreen, and unlocked frame rates"
-  body = "Run the game cleanly on modern high-refresh and ultrawide monitors while keeping the HUD, menus, and text legible."
-  points = [
-    "Scale the 640×480 render buffer up to 12× (7680×5760), plus separate 1× to 8× resolution scaling for the rear-view mirror.",
-    "4:3 original framing, 16:9 widescreen, and 21:9 ultrawide with automatic HUD and menu anchoring.",
-    "Global frame limit from 30 to 1000 FPS (or 0 for uncapped) and live V-Sync; game simulation stays locked at 60 Hz.",
-    "NVIDIA DLSS/DLAA, AMD FSR (4.x where supported, 3.1 fallback), and Intel XeSS on Direct3D 12, plus FXAA, AMD CAS sharpening, 16× anisotropic filtering, and 4× re-rasterized crisp fonts."
+  label = "Display & Audio"
+  title = "Resolution, upscaling, frame rate & 3D sound"
+  items = [
+    { name = "Graphics API", desc = "Direct3D 12 (default) or Vulkan." },
+    { name = "Render & mirror scale", desc = "Scale 3D rendering up to 12× (7680×5760) plus independent 1×–8× rear-view mirror scaling." },
+    { name = "Upscalers & AA", desc = "NVIDIA DLSS / DLAA, AMD FSR, and Intel XeSS on Direct3D 12 (with Quality–Ultra Performance / Native modes), plus FXAA." },
+    { name = "Aspect ratio", desc = "4:3 original, 16:9 widescreen, and 21:9 ultrawide with automatic HUD and menu anchoring." },
+    { name = "Frame rate & V-Sync", desc = "Global limit from 30 to 1000 FPS (or 0 = uncapped) with live V-Sync; simulation stays locked at 60 Hz." },
+    { name = "HD fonts", desc = "4× traced and re-rasterized bitmap UI fonts for crisp high-DPI text." },
+    { name = "Spatial 3D audio", desc = "Native SDL3 audio mixer with HRTF 3D spatialization and Xbox custom soundtrack (MUSIC / ST.DB) support." }
   ]
-  note = "DLSS, FSR, and XeSS require Direct3D 12 (DLSS requires an NVIDIA RTX GPU). Vulkan uses spatial anti-aliasing and CAS."
 
 [[features]]
   number = "03"
   label = "Controls"
   anchor = "input"
-  title = "DualSense, steering wheels, and gamepads"
-  body = "Supports standard controllers, PlayStation 5 DualSense features, and multi-device sim rigs out of the box."
-  points = [
-    "Native PS5 DualSense support with adaptive trigger resistance for throttle and brake, grip-loss trigger pulses, enhanced vibration, and PlayStation button icons.",
-    "Built-in wheel calibration (Wheel > Calibrate controls) for steering wheels, separate USB pedals, clutch, analog handbrake, paddles, and H-pattern shifters across mixed USB devices.",
-    "Configurable steering deadzone and linearity, wheel menu navigation bindings, and force feedback driven by the game's original Xbox motor commands.",
-    "Keyboard and standard gamepads always work alongside or as fallback."
+  title = "DualSense, steering wheels & modern layouts"
+  items = [
+    { name = "Modern controls", desc = "Gran Turismo 7-style gamepad layout (RT gas, LT brake/auto-reverse, quick camera & shifting) or classic Xbox layout." },
+    { name = "PS5 DualSense", desc = "Adaptive trigger throttle/brake resistance, grip-loss trigger pulses, enhanced haptics, and PlayStation glass button icons." },
+    { name = "Steering wheel & sim rig", desc = "Built-in calibration for wheels, separate USB pedals, clutch, analog handbrake, paddles, and H-pattern shifters across mixed USB devices." },
+    { name = "Force feedback & tuning", desc = "Wheel force feedback driven by Xbox motor commands, adjustable gain, deadzone, linearity, and full wheel menu navigation." },
+    { name = "Keyboard & gamepads", desc = "Standard XInput/DirectInput controllers and keyboard work out of the box." }
   ]
 
 [[features]]
   number = "04"
-  label = "Game & extras"
-  title = "Complete game with quality-of-life options"
-  body = "Every mode from the European Xbox release is playable from start to finish, alongside a collection of optional extras in the launcher."
-  points = [
-    "Full SEGA GT 2002 career (all 38 Official Events, 5 licenses, Event Races, 29 manufacturers, 148 showroom cars, My Garage, and ending), plus Quick Battle (1–4 player split-screen and Watch), Chronicle (66 stages), Gathering (30 challenges), Time Attack with ghosts, and Replay Studio.",
-    "System Link multiplayer over UDP (port 37680) for up to 6 PCs, all 6 European languages, custom Xbox soundtracks (MUSIC / ST.DB), and Sega GT 2002 save import.",
-    "Optional unlocks and cameras: 11 unreleased cars cut from the original shop, chassis-mounted hood camera, and smooth 360° right-stick camera orbit.",
-    "Showroom and race polish: car shop turntable, showroom inspection controls, idle UI hiding, stock car comparison, garage sorting and favourites, quick race retry, adjustable AI difficulty, grounded road markings, Skip Intro, and automatic 3-slot save backups."
+  label = "Game, Online & QoL"
+  title = "Every mode, unreleased cars & quality of life"
+  items = [
+    { name = "Complete game", desc = "Full SEGA GT 2002 career (38 Official Events, 5 licenses, 29 makers, 148 showroom cars, My Garage, ending), Quick Battle (1–4P split-screen & Watch), Chronicle (66 stages), Gathering (30 challenges), Time Attack with ghosts, and Replay Studio." },
+    { name = "11 unreleased cars", desc = "Optional toggle unlocking 11 cut cars in the shop (press U / X / Square on the manufacturer list to browse Unreleased & unfinished)." },
+    { name = "Cameras", desc = "Chassis-mounted hood camera added to the camera cycle plus smooth 360° right-stick exterior orbit." },
+    { name = "Showroom & garage", desc = "Car shop turntable, pause/rotate/zoom/hide-UI inspect controls, stock spec comparison, 360° goods previews, garage sorting & favourites, and idle UI auto-hide." },
+    { name = "Race & career QoL", desc = "Quick race retry from results, adjustable AI difficulty (Auto or 1–5), Skip Intro, 3-slot rotating save backups, Sega GT 2002 save import, and optional developer race cheats." },
+    { name = "System Link multiplayer", desc = "UDP multiplayer (port 37680) for up to 6 PCs over LAN, direct IPv4 peers, or an optional room directory server." },
+    { name = "Languages", desc = "All 6 original European languages plus Greek localization." }
   ]
 
 [[gallery]]
   src = "/media/ports/sega-gt-online/compare-race-on.png"
-  alt = "Six-car starting grid at Turquoise Sea Park with enhanced lighting"
-  caption = "Turquoise Sea Park / Starting grid"
+  alt = "Race starting grid in Sega GT Online PC"
+  caption = "Race / Starting grid"
 [[gallery]]
-  src = "/media/ports/sega-gt-online/compare-showroom-on.png"
-  alt = "Acura NSX in the Car Shop showroom"
-  caption = "Car Shop / Showroom"
+  src = "/media/ports/sega-gt-online/showroom.jpg"
+  alt = "Unreleased cut cars unlocked in the Car Shop showroom"
+  caption = "Car Shop / Unreleased cars"
 
 [[faq]]
   question = "Are any original game files included?"
-  answer = "No. This project does not distribute Sega GT Online, any ISO, or any original game files, artwork, or audio. It provides only a standalone Windows executable so you can run your own legally owned European Xbox copy on PC."
+  answer = "No. You must supply your own legally owned European Sega GT Online Xbox ISO. Zero copyrighted game assets are distributed."
 [[faq]]
-  question = "What is a hybrid recompilation?"
-  answer = "The original Xbox executable is translated ahead of time into C++ and compiled into the Windows binary, so game logic runs with authentic behaviour at very low CPU cost. The heavy subsystems — Direct3D 12/Vulkan graphics, audio mixing, input, storage, and networking — are native Windows code."
+  question = "How do updates work?"
+  answer = "The executable is self-updating. On launch it checks GitHub Releases, prompts if a newer version is available, downloads and SHA-256 verifies it, launches the new EXE, and deletes the old one automatically."
 [[faq]]
-  question = "Do I need an emulator or extra tools?"
-  answer = "No. Everything needed to launch, prepare your disc cache, and play is packed into the single sega_gt_online.exe binary."
+  question = "What if the game crashes or I find a bug?"
+  answer = "If it crashes, a 2-step crash dialog lets you open the crash dump folder and jump straight to GitHub Issues. Attach the .dmp/.txt files — or open an issue anytime for bugs and feature suggestions."
 [[faq]]
   question = "Does multiplayer work?"
-  answer = "Yes. Enter peer IPv4 addresses under Online > System Link peers in the launcher to connect up to 6 PCs over UDP port 37680 through the game's original System Link lobbies."
-[[faq]]
-  question = "How do saves and Sega GT 2002 import work?"
-  answer = "Saves live locally under cache/userdata/ with optional 3-slot backup rotation selectable from Load Game. For the Sega GT 2002 bonus, place your original UDATA/4947002c save and matching console key on the virtual Xbox disk and use the in-game import option."
+  answer = "Yes. Add peer IPv4 addresses under Online > System Link peers in the launcher (or point to a room directory server) to race up to 6 PCs over UDP port 37680."
 +++
 
-Sega GT Online for Windows: a complete hybrid static recompilation with native Direct3D 12 & Vulkan rendering, HDR, DLSS/FSR/XeSS, DualSense, steering wheel support, and System Link multiplayer. [View details](/ports/sega-gt-online/).
+Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 & Vulkan rendering, PBR, IBL, CORTAO SSAO + indirect bounce, HDR, DLSS/FSR/XeSS, DualSense, steering wheel support, System Link multiplayer, and in-app auto-updating. [View details](/ports/sega-gt-online/).

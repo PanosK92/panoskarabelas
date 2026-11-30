@@ -43,6 +43,19 @@
 .port-feature__points { list-style:none; margin-top:26px; }
 .port-feature__points li { position:relative; padding:12px 0 12px 23px; border-top:1px solid var(--c-line); font-size:14px; line-height:1.7; }
 .port-feature__points li::before { content:"+"; position:absolute; left:0; color:var(--c-accent); font-family:var(--f-mono); }
+.port-specs { margin:20px 0 0; }
+.port-specs__row { display:grid; grid-template-columns:minmax(175px, 240px) 1fr; gap:8px 24px; padding:10px 0; border-top:1px solid var(--c-line); align-items:baseline; }
+.port-specs__row:last-child { border-bottom:1px solid var(--c-line); }
+.port-specs dt { font-size:13px; font-weight:600; color:var(--c-text); position:relative; padding-left:16px; }
+.port-specs dt::before { content:"•"; position:absolute; left:0; color:var(--c-accent); }
+.port-specs dd { margin:0; font-size:13px; line-height:1.6; color:var(--c-text-dim); }
+.port-release__actions { margin-top:24px; flex-wrap:wrap; gap:12px; }
+.port-release__actions .btn { margin-top:0; }
+.port-release__meta { margin-top:16px; font-size:11px; color:var(--c-text-mute); }
+.port-release__notes { margin-top:20px; }
+@media (max-width:600px) {
+    .port-specs__row { grid-template-columns:1fr; gap:4px; }
+}
 .port-note { font-size:12px; border-left:2px solid var(--c-accent-line); padding-left:16px; margin-top:22px; color:var(--c-text-mute); line-height:1.8; }
 .port-gallery-section { background:#171815; border-block:1px solid var(--c-line); padding:64px 0; }
 .port-gallery { display:grid; grid-template-columns:1fr 1fr; gap:32px; margin-top:40px; }

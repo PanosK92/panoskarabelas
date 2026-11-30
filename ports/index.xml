@@ -1,14 +1,21 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 	<channel>
-		<title>Native Ports on Panos Karabelas</title>
+		<title>Recompilations on Panos Karabelas</title>
 		<link>https://panoskarabelas.com/ports/</link>
-		<description>Recent content in Native Ports on Panos Karabelas</description>
+		<description>Recent content in Recompilations on Panos Karabelas</description>
 		<generator>Hugo -- 0.164.0</generator>
 		<language>en</language>
 		<copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright>
-		<lastBuildDate>Sun, 04 Oct 2026 00:00:00 +0000</lastBuildDate>
+		<lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
 		<atom:link href="https://panoskarabelas.com/ports/index.xml" rel="self" type="application/rss+xml" />
 		
+		<item>
+			<title>Sega GT Online</title>
+			<link>https://panoskarabelas.com/ports/sega-gt-online/</link>
+			<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate><author>Panos Karabelas</author><guid>https://panoskarabelas.com/ports/sega-gt-online/</guid>
+			<description><![CDATA[Sega GT Online for Windows: a complete hybrid static recompilation with native Direct3D 12 &amp; Vulkan rendering, HDR, DLSS/FSR/XeSS, DualSense, wheel support and System Link multiplayer.]]></description><content type="text/html" mode="escaped"><![CDATA[<p>Sega GT Online for Windows: a complete hybrid static recompilation with native Direct3D 12 &amp; Vulkan rendering, HDR, DLSS/FSR/XeSS, DualSense, steering wheel support, and System Link multiplayer. <a href="/ports/sega-gt-online/">View details</a>.</p>
+]]></content>
+		</item>
 	</channel>
 </rss>

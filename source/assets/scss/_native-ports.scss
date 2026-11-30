@@ -64,6 +64,8 @@
 .port-setup p { font-size:13px; margin-top:10px; line-height:1.8; }
 .port-checksum { margin-top:20px; font-size:12px; }
 .port-checksum code { display:block; overflow-wrap:anywhere; margin-top:12px; }
+.port-legal { grid-column:1 / -1; margin-top:16px; padding:22px 24px; border:1px solid var(--c-line-strong); border-left:2px solid var(--c-accent-line); background:var(--c-bg-elev); }
+.port-legal p:not(.port-eyebrow) { font-size:13px; line-height:1.8; color:var(--c-text-dim); margin-top:10px; max-width:92ch; }
 .port-development { padding-block:65px; border-block:1px solid var(--c-line-strong); }
 .port-development .port-eyebrow { margin-bottom:24px; }
 .port-changelog { margin-top:55px; display:grid; grid-template-columns:1fr 2.3fr; gap:8%; }
@@ -140,10 +142,6 @@
 .ports-method p { font-size:14px; line-height:1.8; margin-top:10px; }
 @media (max-width:880px) { .ports-method { grid-template-columns:1fr; gap:34px; } }
 @media (max-width:600px) { .ports-method ul { grid-template-columns:1fr; } }
-.port-page--dino-crisis-2 { --port-accent:#ffb67d; --port-aspect:4/3; }
-.port-page--dino-crisis-2 .port-hero__image img { object-position:64% 38%; }
-.port-page--dino-crisis-2 .port-release__status { border-color:#ffb67d40; background:#ffb67d08; }
-.port-page--dino-crisis-2 .port-hero .btn--primary:hover { background:#ffd0a9; }
 
 .port-report { display:grid; grid-template-columns:1fr 2.3fr; gap:8%; padding-block:60px 80px; border-top:1px solid var(--c-line-strong); }
 .port-report h2 { font-size:clamp(32px,4vw,50px); font-weight:500; letter-spacing:-.05em; margin-top:22px; }

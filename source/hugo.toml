@@ -90,6 +90,11 @@ disableKinds = ["taxonomy", "term"]
   weight = 20
 
 [[menu.main]]
+  name = "Recompilations"
+  url = "/ports/"
+  weight = 25
+
+[[menu.main]]
   name = "Writing"
   url = "/blog/"
   weight = 30

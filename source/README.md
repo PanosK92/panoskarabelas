@@ -34,25 +34,21 @@ The engine page embeds Spartan running in the browser (WebGPU, WebAssembly). The
 
 To update it, build the package in the SpartanEngine repository with `python tools/web_build.py engine --world human_example.world --game`, then copy `binaries/web/spartan.js`, `spartan.wasm` and `spartan.data` into `static/engine/live/`, and `spartan.html` as `index.html`.
 
-## Native port pages
+## Recompilations
 
-The ports are a section of their own: `/ports/` (`content/ports/_index.md`, `layouts/ports/list.html`) lists every port and is the link the native launchers open. The main menu has a Ports entry, and the homepage shows the same cards through `layouts/_partials/native-ports.html`, which ranges over the section's pages by `weight`. The old `/projects/sega-gt-online/` and `/projects/dino-crisis-2/` addresses are kept as aliases.
+The recompilations live at `/ports/` (`content/ports/_index.md`, `layouts/ports/list.html`), which is also the URL opened by the shared Windows launcher. The main menu includes a Recompilations entry, and the homepage shows the section cards through `layouts/_partials/native-ports.html`, which ranges over the section's pages by `weight`. The old `/projects/sega-gt-online/` address is kept as an alias.
 
 Sega GT Online lives at `/ports/sega-gt-online/`. The reusable page layout is `layouts/native-port/single.html`; its styles are in `assets/scss/_native-ports.scss`. The game's descriptions, feature groups, FAQ and release state live in `content/ports/sega-gt-online/index.md`.
 
 A feature can carry before/after sliders: `comparisons` (each with `title`, `before`, `after`, `caption` and optional `beforeLabel`/`afterLabel`, default "Upgrades off"/"Upgrades on") plus `comparisonEyebrow`, `comparisonTitle`, `comparisonIntro` and `comparisonNote`. The page nav links to the first such feature, labelled by the page's `comparisonNav`. Sliders use the page's `--port-aspect`.
 
-To enable a public download, fill the `[release]` `url`, `version`, `size` and `sha256` fields, and update `note` to describe that release. An empty URL shows the coming-soon state. Update the development snapshot and recent work when releasing a new build. Do not label an unfinished feature as restored.
+To enable a public download, fill the `[release]` `url`, `version`, `size` and `sha256` fields, and update `note` to describe that release. An empty URL shows the coming-soon state.
 
-Images under `assets/media/ports/sega-gt-online/` are actual screenshots from the native build, captured on 4 October 2026. They retain the capture's native 640×360 dimensions; they are not AI-generated or enlarged. The original game's assets belong to their respective owners. Hugo generates responsive assets and the social preview image from these originals.
-
-For another port, create a bundle under `content/ports/` with `type = "native-port"`, a `weight` for its position and equivalent front matter. The layout takes the cover lines, original platform and publisher from that page; the category and cards pick it up automatically.
-
-Dino Crisis 2 uses the same layout at `/ports/dino-crisis-2/`. Its content describes the SourceNext PC reference, 4:3 framing, prepared AI artwork, character upgrades and the current opening-gameplay milestone. Its screenshots come from the native project's existing verification captures and retain their 960×720 dimensions. Its comparisons are the port's own outputs: `compare-title-original.png` is the disc's 320×240 title image from `--export-images`, enlarged 4× with nearest-neighbour filtering, against the pack's 1280×960 file; the Dylan and Regina pairs are the 960×720 `--verify-models` captures (`*_original_*` / `*_enhanced_*`). Release/setup/development copy and card tags are per-project front matter; do not carry Sega GT's renderer, disc requirements or wheel support into another port.
+For another recompilation, create a bundle under `content/ports/` with `type = "native-port"`, a `weight` for its position and equivalent front matter. The layout takes the cover lines, original platform and publisher from that page; the category and cards pick it up automatically.
 
 ## Bug reporting
 
-Both native-port pages include a shared bug-report form. With JavaScript it posts JSON to FormSubmit's AJAX endpoint for `panosconroe@hotmail.com`, without opening a mail app or leaving the page. Each email contains the game, canonical page, summary, build, optional reporter email/hardware and reproduction details. FormSubmit sets Reply-To from the optional email field. It requires one-time recipient activation from the confirmation email; before activation forwarding is not guaranteed. Submit one clearly labelled setup report and confirm the inbox link, then verify receipt of a report from the deployed site. AJAX localhost testing can be restricted by the relay.
+Recompilation pages include a shared bug-report form. With JavaScript it posts JSON to FormSubmit's AJAX endpoint for `panosconroe@hotmail.com`, without opening a mail app or leaving the page. Each email contains the game, canonical page, summary, build, optional reporter email/hardware and reproduction details. FormSubmit sets Reply-To from the optional email field. It requires one-time recipient activation from the confirmation email; before activation forwarding is not guaranteed. Submit one clearly labelled setup report and confirm the inbox link, then verify receipt of a report from the deployed site. AJAX localhost testing can be restricted by the relay.
 
 The UI locks duplicate submissions while a request is pending, times out after 20 seconds, announces results accessibly and clears the draft only after a successful response. Failure preserves the draft and offers direct email. A honeypot supplements provider spam filtering. No email passwords or SMTP credentials are stored in the site. Without JavaScript, the form submits through FormSubmit's hosted flow. Do not add logs or attachments containing private data; the current form sends only the visitor's explicit text fields.
 

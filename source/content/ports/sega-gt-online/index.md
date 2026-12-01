@@ -135,6 +135,7 @@ galleryLead = "Captured directly from the native Windows build."
   title = "Every mode, unreleased cars & quality of life"
   items = [
     { name = "Complete game", desc = "Full SEGA GT 2002 career (38 Official Events, 5 licenses, 29 makers, 148 showroom cars, My Garage, ending), Quick Battle (1–4P split-screen & Watch), Chronicle (66 stages), Gathering (30 challenges), Time Attack with ghosts, and Replay Studio." },
+    { name = "9 Xbox Live prize cars", desc = "The 9 cars originally locked behind discontinued Xbox Live competitions (Mustang GT Coupe Concept, Corvette C1, '69 Camaro Z28, Silvia Spec.R S15, Lancer Evo VIII GSR, Alfa Romeo 156 GTA, Mercedes-Benz SSK, Jaguar XKR, and Firebird Trans Am Ram Air) are now purchasable inside their original retail manufacturers by default (toggleable live in the launcher)." },
     { name = "11 unreleased cars", desc = "Optional toggle unlocking 11 cut cars in the shop (press U / X / Square on the manufacturer list to browse Unreleased & unfinished)." },
     { name = "Cameras", desc = "Chassis-mounted hood camera added to the camera cycle plus smooth 360° right-stick exterior orbit." },
     { name = "Showroom & garage", desc = "Car shop turntable, pause/rotate/zoom/hide-UI inspect controls, stock spec comparison, 360° goods previews, garage sorting & favourites, and idle UI auto-hide." },

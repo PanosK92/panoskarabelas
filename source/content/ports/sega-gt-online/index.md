@@ -94,7 +94,8 @@ galleryLead = "Captured directly from the native Windows build."
     { name = "Sharpening & filtering", desc = "AMD FidelityFX CAS sharpening, 16× anisotropic filtering on 3D surfaces, and smooth UI filtering." }
   ]
   comparisons = [
-    { title = "Car showroom", before = "/media/ports/sega-gt-online/compare-showroom-off.png", after = "/media/ports/sega-gt-online/compare-showroom-on.png", caption = "Ford Mustang GT in the showroom with Enhanced Graphics off vs on (Ctrl+G)." }
+    { title = "Car showroom — PBR paint, IBL & ambient occlusion", before = "/media/ports/sega-gt-online/compare-showroom-off.png", after = "/media/ports/sega-gt-online/compare-showroom-on.png", caption = "Ford Mustang GT in the showroom (Ctrl+G off vs on): clear-coated PBR car paint, CORTAO ambient occlusion, indirect bounce, and grounded floor reflections." },
+    { title = "Starting grid — volumetric sun shafts, shadows & tone mapping", before = "/media/ports/sega-gt-online/compare-race-off.png", after = "/media/ports/sega-gt-online/compare-race-on.png", caption = "Toyota Levin TE27 on the starting grid (Ctrl+G off vs on): volumetric sunset sun shafts, cascaded sun shadows, PBR car lighting, and GT7 highlight roll-off." }
   ]
   comparisonEyebrow = "Before & After"
   comparisonTitle = "Compare with Ctrl+G"
@@ -143,13 +144,21 @@ galleryLead = "Captured directly from the native Windows build."
   ]
 
 [[gallery]]
+  src = "/media/ports/sega-gt-online/hood-camera.png"
+  alt = "New chassis-mounted hood camera showing cascaded overpass shadows, volumetric sun shafts, and high-res rear-view mirror"
+  caption = "New Hood Camera — Chassis-mounted hood view added to the camera cycle, with cascaded bridge/tree shadows, volumetric sun shafts, and scaled rear-view mirror"
+[[gallery]]
+  src = "/media/ports/sega-gt-online/compare-race-on.png"
+  alt = "Golden-hour starting grid with volumetric sunlight, cascaded shadows, and PBR lighting"
+  caption = "Enhanced Race Lighting — Volumetric sun shafts, cascaded shadows, PBR materials, and GT7 tone mapping at 16:9 widescreen"
+[[gallery]]
   src = "/media/ports/sega-gt-online/unreleased-cars.png"
   alt = "Unreleased & Unfinished maker icon unlocking 11 cut original car models in Car Maker Select"
-  caption = "Car Maker Select / 11 Unreleased & Unfinished cut models"
+  caption = "11 Unreleased Cars Restored — Optional Unreleased & Unfinished manufacturer unlocking 11 cut original models left on the Xbox disc"
 [[gallery]]
   src = "/media/ports/sega-gt-online/language-greek.png"
   alt = "Full Greek localization and 4x HD fonts in the SEGA GT 2002 career menu"
-  caption = "Localization / Greek language & 4× HD fonts"
+  caption = "Greek Localization & 4× HD Fonts — Full Greek language translation added alongside all 6 original European languages, rendered with crisp 4× re-rasterized UI fonts"
 
 [[faq]]
   question = "Are any original game files included?"

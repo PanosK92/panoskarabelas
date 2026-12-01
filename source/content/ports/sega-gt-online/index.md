@@ -3,14 +3,14 @@ title = "Sega GT Online"
 type = "native-port"
 weight = 1
 aliases = ["/projects/sega-gt-online/"]
-date = 2026-11-30
-description = "Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 & Vulkan rendering, PBR, IBL, CORTAO SSAO + indirect bounce, HDR, DLSS/FSR/XeSS, DualSense, wheel support, System Link, auto-updater, and crash reporting."
+date = 2026-12-01
+description = "Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 & Vulkan rendering, PBR, IBL, CORTAO SSAO + indirect bounce, HDR, DLSS/FSR/XeSS, frame generation, windowed/borderless/fullscreen display modes, DualSense, wheel support, System Link, auto-updater, and crash reporting."
 image = "/media/ports/sega-gt-online/compare-showroom-on.png"
 heroEyebrow = "PC Recompilation"
 lead = "The complete Xbox game, natively recompiled for Windows."
-summary = "Original Xbox game logic statically translated to C++, paired with a native Direct3D 12 & Vulkan renderer, spatial audio, DualSense & steering wheel support, and System Link multiplayer — all in one self-updating executable."
+summary = "Original Xbox game logic statically translated to C++, paired with a native Direct3D 12 & Vulkan renderer, frame generation, spatial audio, DualSense & steering wheel support, and System Link multiplayer — all in one self-updating executable."
 status = "Complete"
-updated = "30 November 2026"
+updated = "1 December 2026"
 platform = "Windows PC"
 origin = "Xbox"
 originalPublisher = "SEGA"
@@ -46,7 +46,7 @@ galleryLead = "Captured directly from the native Windows build."
   issues = "https://github.com/PanosK92/sega_gt_online_recompilation/issues"
   buttonLabel = "Download on GitHub Releases"
   heading = "Download for Windows"
-  note = "Single standalone executable (~145 MB) with the launcher, compiled shaders, SDL3, DLSS, FSR, and XeSS bundled inside."
+  note = "Single standalone executable (~150 MB) with the launcher, compiled shaders, SDL3, DLSS, FSR, XeSS, and frame generation bundled inside."
   highlights = [
     "Self-updating: checks GitHub Releases on launch, downloads new builds with SHA-256 verification, launches the update, and cleans up the old executable automatically — grab it once.",
     "Built-in crash reporter: if anything crashes, it saves a crash dump and opens a 2-step window to grab the dump folder and report it on GitHub.",
@@ -105,11 +105,13 @@ galleryLead = "Captured directly from the native Windows build."
 [[features]]
   number = "02"
   label = "Display & Audio"
-  title = "Resolution, upscaling, frame rate & 3D sound"
+  title = "Display modes, upscaling, frame generation & 3D sound"
   items = [
     { name = "Graphics API", desc = "Direct3D 12 (default) or Vulkan." },
+    { name = "Display modes", desc = "Windowed, Borderless Windowed, and Fullscreen — switchable live in the launcher or toggled anytime with Alt+Enter." },
     { name = "Render & mirror scale", desc = "Scale 3D rendering up to 12× (7680×5760) plus independent 1×–8× rear-view mirror scaling." },
-    { name = "Upscalers & AA", desc = "NVIDIA DLSS / DLAA, AMD FSR, and Intel XeSS on Direct3D 12 (with Quality–Ultra Performance / Native modes), plus FXAA." },
+    { name = "Upscalers", desc = "NVIDIA DLSS / DLAA, AMD FSR, and Intel XeSS on Direct3D 12 (Quality–Ultra Performance / Native)." },
+    { name = "Frame generation", desc = "Vendor-agnostic 2× FPS doubling on Direct3D 12 across NVIDIA, AMD, and Intel GPUs with HUD-less separation." },
     { name = "Aspect ratio", desc = "4:3 original, 16:9 widescreen, and 21:9 ultrawide with automatic HUD and menu anchoring." },
     { name = "Frame rate & V-Sync", desc = "Global limit from 30 to 1000 FPS (or 0 = uncapped) with live V-Sync; simulation stays locked at 60 Hz." },
     { name = "HD fonts", desc = "4× traced and re-rasterized bitmap UI fonts for crisp high-DPI text." },
@@ -175,4 +177,4 @@ galleryLead = "Captured directly from the native Windows build."
   answer = "Yes. Add peer IPv4 addresses under Online > System Link peers in the launcher (or point to a room directory server) to race up to 6 PCs over UDP port 37680."
 +++
 
-Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 & Vulkan rendering, PBR, IBL, CORTAO SSAO + indirect bounce, HDR, DLSS/FSR/XeSS, DualSense, steering wheel support, System Link multiplayer, and in-app auto-updating. [View details](/ports/sega-gt-online/).
+Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 & Vulkan rendering, PBR, IBL, CORTAO SSAO + indirect bounce, HDR, DLSS/FSR/XeSS, frame generation, windowed/borderless/fullscreen display modes, DualSense, steering wheel support, System Link multiplayer, and in-app auto-updating. [View details](/ports/sega-gt-online/).

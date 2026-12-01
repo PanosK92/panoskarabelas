@@ -4,7 +4,7 @@
     <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sega GT Online · Panos Karabelas</title>
-<meta name="description" content="Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 &amp; Vulkan rendering, PBR, IBL, CORTAO SSAO &#43; indirect bounce, HDR, DLSS/FSR/XeSS, …">
+<meta name="description" content="Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 &amp; Vulkan rendering, PBR, IBL, CORTAO SSAO &#43; indirect bounce, HDR, DLSS/FSR/XeSS, frame …">
 <meta name="author" content="Panos Karabelas">
 <meta name="theme-color" content="#10110f">
 <link rel="canonical" href="https://panoskarabelas.com/ports/sega-gt-online/">
@@ -12,15 +12,15 @@
 <meta property="og:site_name" content="Panos Karabelas">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Sega GT Online · Panos Karabelas">
-<meta property="og:description" content="Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 &amp; Vulkan rendering, PBR, IBL, CORTAO SSAO &#43; indirect bounce, HDR, DLSS/FSR/XeSS, …">
+<meta property="og:description" content="Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 &amp; Vulkan rendering, PBR, IBL, CORTAO SSAO &#43; indirect bounce, HDR, DLSS/FSR/XeSS, frame …">
 <meta property="og:url" content="https://panoskarabelas.com/ports/sega-gt-online/">
 <meta property="og:image" content="https://panoskarabelas.com/media/ports/sega-gt-online/compare-showroom-on_hu_a1bea22cb8ef30ec.jpg">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630"><meta property="article:published_time" content="2026-11-30T00:00:00Z">
+<meta property="og:image:height" content="630"><meta property="article:published_time" content="2026-12-01T00:00:00Z">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Sega GT Online · Panos Karabelas">
-<meta name="twitter:description" content="Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 &amp; Vulkan rendering, PBR, IBL, CORTAO SSAO &#43; indirect bounce, HDR, DLSS/FSR/XeSS, …">
+<meta name="twitter:description" content="Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 &amp; Vulkan rendering, PBR, IBL, CORTAO SSAO &#43; indirect bounce, HDR, DLSS/FSR/XeSS, frame …">
 <meta name="twitter:creator" content="@panoskarabelas">
 <meta name="twitter:image" content="https://panoskarabelas.com/media/ports/sega-gt-online/compare-showroom-on_hu_a1bea22cb8ef30ec.jpg">
 
@@ -209,7 +209,7 @@
             <p class="port-eyebrow mono">PC Recompilation <span>Xbox → Windows</span></p>
             <h1 id="port-title"><span>SEGA GT</span><span>ONLINE<span class="port-period">.</span></span></h1>
             <p class="port-hero__lead">The complete Xbox game, natively recompiled for Windows.</p>
-            <p class="port-hero__summary">Original Xbox game logic statically translated to C&#43;&#43;, paired with a native Direct3D 12 &amp; Vulkan renderer, spatial audio, DualSense &amp; steering wheel support, and System Link multiplayer — all in one self-updating executable.</p>
+            <p class="port-hero__summary">Original Xbox game logic statically translated to C&#43;&#43;, paired with a native Direct3D 12 &amp; Vulkan renderer, frame generation, spatial audio, DualSense &amp; steering wheel support, and System Link multiplayer — all in one self-updating executable.</p>
             <div class="btn-row port-hero__actions">
                 <a class="btn btn--primary" href="https://github.com/PanosK92/sega_gt_online_recompilation/releases/latest" target="_blank" rel="noopener">Download latest release <span aria-hidden="true">↗</span></a>
                 <a class="port-inline" href="https://github.com/PanosK92/sega_gt_online_recompilation" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
@@ -370,7 +370,7 @@
         <article class="port-feature">
             <div class="port-feature__rail mono"><span>02</span><span>Display &amp; Audio</span></div>
             <div class="port-feature__body">
-                <h2>Resolution, upscaling, frame rate &amp; 3D sound</h2>
+                <h2>Display modes, upscaling, frame generation &amp; 3D sound</h2>
                 
                 
                 
@@ -382,13 +382,23 @@
                     </div>
                     
                     <div class="port-specs__row">
+                        <dt>Display modes</dt>
+                        <dd>Windowed, Borderless Windowed, and Fullscreen — switchable live in the launcher or toggled anytime with Alt&#43;Enter.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
                         <dt>Render &amp; mirror scale</dt>
                         <dd>Scale 3D rendering up to 12× (7680×5760) plus independent 1×–8× rear-view mirror scaling.</dd>
                     </div>
                     
                     <div class="port-specs__row">
-                        <dt>Upscalers &amp; AA</dt>
-                        <dd>NVIDIA DLSS / DLAA, AMD FSR, and Intel XeSS on Direct3D 12 (with Quality–Ultra Performance / Native modes), plus FXAA.</dd>
+                        <dt>Upscalers</dt>
+                        <dd>NVIDIA DLSS / DLAA, AMD FSR, and Intel XeSS on Direct3D 12 (Quality–Ultra Performance / Native).</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>Frame generation</dt>
+                        <dd>Vendor-agnostic 2× FPS doubling on Direct3D 12 across NVIDIA, AMD, and Intel GPUs with HUD-less separation.</dd>
                     </div>
                     
                     <div class="port-specs__row">
@@ -570,7 +580,7 @@
         <div class="port-release__head">
             <p class="port-eyebrow mono">Download &amp; Updates</p>
             <h2>Download for Windows</h2>
-            <p>Single standalone executable (~145 MB) with the launcher, compiled shaders, SDL3, DLSS, FSR, and XeSS bundled inside.</p>
+            <p>Single standalone executable (~150 MB) with the launcher, compiled shaders, SDL3, DLSS, FSR, XeSS, and frame generation bundled inside.</p>
             <div class="btn-row port-release__actions">
                 <a class="btn btn--primary" href="https://github.com/PanosK92/sega_gt_online_recompilation/releases/latest" target="_blank" rel="noopener">Download on GitHub Releases ↗</a>
                 <a class="btn" href="https://github.com/PanosK92/sega_gt_online_recompilation/issues" target="_blank" rel="noopener">Report bug / suggest feature ↗</a>

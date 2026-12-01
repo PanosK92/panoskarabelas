@@ -7,14 +7,14 @@
 		<generator>Hugo -- 0.164.0</generator>
 		<language>en</language>
 		<copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright>
-		<lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+		<lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
 		<atom:link href="https://panoskarabelas.com/index.xml" rel="self" type="application/rss+xml" />
 		
 		<item>
 			<title>Sega GT Online</title>
 			<link>https://panoskarabelas.com/ports/sega-gt-online/</link>
-			<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate><author>Panos Karabelas</author><guid>https://panoskarabelas.com/ports/sega-gt-online/</guid>
-			<description><![CDATA[Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 &amp; Vulkan rendering, PBR, IBL, CORTAO SSAO + indirect bounce, HDR, DLSS/FSR/XeSS, DualSense, wheel support, System Link, auto-updater, and crash reporting.]]></description><content type="text/html" mode="escaped"><![CDATA[<p>Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 &amp; Vulkan rendering, PBR, IBL, CORTAO SSAO + indirect bounce, HDR, DLSS/FSR/XeSS, DualSense, steering wheel support, System Link multiplayer, and in-app auto-updating. <a href="/ports/sega-gt-online/">View details</a>.</p>
+			<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><author>Panos Karabelas</author><guid>https://panoskarabelas.com/ports/sega-gt-online/</guid>
+			<description><![CDATA[Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 &amp; Vulkan rendering, PBR, IBL, CORTAO SSAO + indirect bounce, HDR, DLSS/FSR/XeSS, frame generation, windowed/borderless/fullscreen display modes, DualSense, wheel support, System Link, auto-updater, and crash reporting.]]></description><content type="text/html" mode="escaped"><![CDATA[<p>Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 &amp; Vulkan rendering, PBR, IBL, CORTAO SSAO + indirect bounce, HDR, DLSS/FSR/XeSS, frame generation, windowed/borderless/fullscreen display modes, DualSense, steering wheel support, System Link multiplayer, and in-app auto-updating. <a href="/ports/sega-gt-online/">View details</a>.</p>
 ]]></content>
 		</item>
 		<item>

@@ -152,6 +152,10 @@ galleryLead = "Captured directly from the native Windows build."
   alt = "New chassis-mounted hood camera showing cascaded overpass shadows, volumetric sun shafts, and high-res rear-view mirror"
   caption = "New Hood Camera — Chassis-mounted hood view added to the camera cycle, with cascaded bridge/tree shadows, volumetric sun shafts, and scaled rear-view mirror"
 [[gallery]]
+  src = "/media/ports/sega-gt-online/radial-wheel-motion-blur.png"
+  alt = "Toyota Celica 1600GT in motion showing depth-aware motion blur with curved radial blur on both spinning wheels"
+  caption = "Motion Blur (Even Radial for Wheels) — Depth-aware camera and object motion blur with curved radial sampling around each spinning wheel's 3D hub, keeping tires, fenders, calipers, and HUD sharp"
+[[gallery]]
   src = "/media/ports/sega-gt-online/compare-race-on.png"
   alt = "Toyota Celica 1600GT on the golden-hour starting grid with volumetric sunlight, cascaded shadows, and PBR lighting"
   caption = "Enhanced Race Lighting — Volumetric sun shafts, cascaded shadows, PBR materials, and GT7 tone mapping at 16:9 widescreen"

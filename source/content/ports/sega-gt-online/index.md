@@ -90,7 +90,7 @@ galleryLead = "Captured directly from the native Windows build."
     { name = "Reflections (SSR)", desc = "Live car environment reflections plus screen-space reflections of track scenery and nearby cars." },
     { name = "Volumetric sun shafts", desc = "Filtered, shadowed volumetric sunlight shafts during races." },
     { name = "HDR & GT7 tone mapping", desc = "16-bit linear HDR rendering & Windows HDR output, Gran Turismo 7 highlight roll-off curve, and percentile auto-exposure." },
-    { name = "Bloom & motion blur", desc = "Multiscale glow on headlights/highlights plus depth-aware camera, car, and wheel motion blur (keeping HUD sharp)." },
+    { name = "Bloom & motion blur", desc = "Multiscale glow on headlights/highlights plus depth-aware camera/car motion blur and curved radial wheel motion blur around each spinning wheel's 3D hub (keeping tires, fenders, calipers, and HUD sharp)." },
     { name = "Sharpening & filtering", desc = "AMD FidelityFX CAS sharpening, 16× anisotropic filtering on 3D surfaces, and smooth UI filtering." }
   ]
   comparisons = [
@@ -115,6 +115,7 @@ galleryLead = "Captured directly from the native Windows build."
     { name = "Aspect ratio", desc = "4:3 original, 16:9 widescreen, and 21:9 ultrawide with automatic HUD and menu anchoring." },
     { name = "Frame rate & V-Sync", desc = "Global limit from 30 to 1000 FPS (or 0 = uncapped) with live V-Sync; simulation stays locked at 60 Hz." },
     { name = "HD fonts", desc = "4× traced and re-rasterized bitmap UI fonts for crisp high-DPI text." },
+    { name = "HD UI textures", desc = "Live-toggleable 4× GPU AI super-resolution (Real-ESRGAN AnimeVideo-v3 + neural alpha reconstruction) for menus, badges, logos, panels, and HUD." },
     { name = "Spatial 3D audio", desc = "Native SDL3 audio mixer with HRTF 3D spatialization and Xbox custom soundtrack (MUSIC / ST.DB) support." }
   ]
 

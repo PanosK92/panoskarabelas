@@ -141,7 +141,7 @@ galleryLead = "Captured directly from the native Windows build."
     { name = "11 unreleased cars", desc = "Optional toggle unlocking 11 cut cars in the shop (press U / X / Square on the manufacturer list to browse Unreleased & unfinished)." },
     { name = "Cameras", desc = "Chassis-mounted hood camera added to the camera cycle plus smooth 360° right-stick exterior orbit." },
     { name = "Showroom & garage", desc = "Car shop turntable, pause/rotate/zoom/hide-UI inspect controls, stock spec comparison, 360° goods previews, garage sorting & favourites, and idle UI auto-hide." },
-    { name = "Race & career QoL", desc = "Quick race retry from results, adjustable AI difficulty (Auto or 1–5), Skip Intro, 3-slot rotating save backups, Sega GT 2002 save import, and optional developer race cheats." },
+    { name = "Race & career QoL", desc = "Live km/h ↔ MPH speedometer toggle (using the disc's original mph HUD sprite), quick race retry from results, adjustable AI difficulty (Auto or 1–5), Skip Intro, 3-slot rotating save backups, Sega GT 2002 save import, and optional developer race cheats." },
     { name = "System Link multiplayer", desc = "UDP multiplayer (port 37680) for up to 6 PCs over LAN, direct IPv4 peers, or an optional room directory server." },
     { name = "Languages", desc = "All 6 original European languages plus Greek localization." }
   ]

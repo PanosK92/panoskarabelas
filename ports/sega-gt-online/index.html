@@ -31,7 +31,7 @@
 <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#8fceff">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/main.55ff20634950da782eded3300617de4283fb4a858c5f2dc5e27349fb0e109f96.css" integrity="sha256-Vf8gY0lQ2ngu3tMwBhfeQoP7SoWMXy3F4nNJ&#43;w4Qn5Y=">
+<link rel="stylesheet" href="/css/main.7d0ff4035e525d6a9a6a710bb449b95f05d922084833708d6d5b44092a26da63.css" integrity="sha256-fQ/0A15SXWqaanELtEm5XwXZIghIM3CNbVtECSom2mM=">
 
     
 </head>
@@ -228,16 +228,22 @@
         <a href="#faq">FAQ</a>
     </nav>
     <section class="container port-intro" id="improvements">
-        <p class="port-eyebrow mono">How it works</p>
-        <div class="port-editorial"><h2>Original game logic, native PC hardware</h2><div><p>The original European Xbox executable is statically translated ahead of time into C&#43;&#43; and compiled into a native Windows binary. Keeping the original instructions preserves exact handling, physics, AI, rules, menus, and career progression at negligible CPU cost.</p><p>Everything else runs natively on Windows and SDL3: Direct3D 12 &amp; Vulkan rendering, PBR lighting and post-processing, spatial 3D audio, DualSense &amp; sim-wheel input, local saves, and System Link networking. Everything ships inside one self-updating executable — grab it once and point it at your own European ISO.</p></div></div>
+        <div class="port-editorial">
+            <div><p class="port-eyebrow mono">How it works</p><h2>Original game logic, native PC hardware</h2></div>
+            <div class="port-intro__copy"><p>The original European Xbox executable is statically translated ahead of time into C&#43;&#43; and compiled into a native Windows binary. Keeping the original instructions preserves exact handling, physics, AI, rules, menus, and career progression at negligible CPU cost.</p><p>Everything else runs natively on Windows and SDL3: Direct3D 12 &amp; Vulkan rendering, PBR lighting and post-processing, spatial 3D audio, DualSense &amp; sim-wheel input, local saves, and System Link networking. Everything ships inside one self-updating executable — grab it once and point it at your own European ISO.</p></div>
+        </div>
     </section>
     <section class="container port-features" id="features" aria-label="Features">
         
         <article class="port-feature">
-            <div class="port-feature__rail mono"><span>01</span><span>Graphics</span></div>
+            <header class="port-feature__head">
+                <div class="port-feature__rail mono"><span>01</span><span>Graphics</span></div>
+                <div class="port-feature__title">
+                    <h2>Modern renderer, every effect optional</h2>
+                    <p class="port-feature__lead">Native Direct3D 12 and Vulkan replacement for Xbox Direct3D 8. Toggle individual effects in the launcher or press Ctrl&#43;G mid-game to compare instantly against the original look.</p>
+                </div>
+            </header>
             <div class="port-feature__body">
-                <h2>Modern renderer, every effect optional</h2>
-                <p class="port-feature__lead">Native Direct3D 12 and Vulkan replacement for Xbox Direct3D 8. Toggle individual effects in the launcher or press Ctrl&#43;G mid-game to compare instantly against the original look.</p>
                 
                 
                 <dl class="port-specs">
@@ -298,9 +304,11 @@
                 
                 
                 <section class="port-comparisons" id="comparison-01" aria-labelledby="comparison-title-01">
-                    <p class="port-eyebrow mono">Before &amp; After</p><h3 id="comparison-title-01">Compare with Ctrl&#43;G</h3>
-                    <p>Drag the divider (or use arrow keys when focused) to compare original Xbox visuals against the enhanced PC renderer.</p>
-                    <figure class="port-comparison">
+                    <div class="port-comparisons__head">
+                        <div><p class="port-eyebrow mono">Before &amp; After</p><h3 id="comparison-title-01">Compare with Ctrl&#43;G</h3></div>
+                        <p>Drag the divider (or use arrow keys when focused) to compare original Xbox visuals against the enhanced PC renderer.</p>
+                    </div>
+                    <div class="port-comparisons__grid"><figure class="port-comparison">
     <h4>Car showroom — true paint color, clear-coat PBR &amp; IBL</h4>
     <div class="compare" tabindex="0" role="slider" aria-label="Car showroom — true paint color, clear-coat PBR &amp; IBL: compare original (ctrl&#43;g off) and enhanced (ctrl&#43;g on)" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% original (ctrl&#43;g off), 50% enhanced (ctrl&#43;g on)" data-before-label="original (ctrl&#43;g off)" data-after-label="enhanced (ctrl&#43;g on)">
         <img
@@ -360,7 +368,7 @@
     </div>
     <figcaption>Toyota Celica 1600GT on the starting grid (Ctrl&#43;G off vs on): volumetric sunset sun shafts, full-track cascaded sun shadows, PBR car paint &amp; chrome reflections, and GT7 highlight roll-off.</figcaption>
 </figure>
-
+</div>
                     <p class="port-note">Still SDR captures cannot show 16-bit HDR headroom or motion blur in motion.</p>
                 </section>
                 
@@ -368,10 +376,14 @@
         </article>
         
         <article class="port-feature">
-            <div class="port-feature__rail mono"><span>02</span><span>Display &amp; Audio</span></div>
+            <header class="port-feature__head">
+                <div class="port-feature__rail mono"><span>02</span><span>Display &amp; Audio</span></div>
+                <div class="port-feature__title">
+                    <h2>Display modes, upscaling, frame generation &amp; 3D sound</h2>
+                    
+                </div>
+            </header>
             <div class="port-feature__body">
-                <h2>Display modes, upscaling, frame generation &amp; 3D sound</h2>
-                
                 
                 
                 <dl class="port-specs">
@@ -435,10 +447,14 @@
         </article>
         
         <article class="port-feature" id="input">
-            <div class="port-feature__rail mono"><span>03</span><span>Controls</span></div>
+            <header class="port-feature__head">
+                <div class="port-feature__rail mono"><span>03</span><span>Controls</span></div>
+                <div class="port-feature__title">
+                    <h2>DualSense, steering wheels &amp; modern layouts</h2>
+                    
+                </div>
+            </header>
             <div class="port-feature__body">
-                <h2>DualSense, steering wheels &amp; modern layouts</h2>
-                
                 
                 
                 <dl class="port-specs">
@@ -477,10 +493,14 @@
         </article>
         
         <article class="port-feature">
-            <div class="port-feature__rail mono"><span>04</span><span>Game, Online &amp; QoL</span></div>
+            <header class="port-feature__head">
+                <div class="port-feature__rail mono"><span>04</span><span>Game, Online &amp; QoL</span></div>
+                <div class="port-feature__title">
+                    <h2>Every mode, unreleased cars &amp; quality of life</h2>
+                    
+                </div>
+            </header>
             <div class="port-feature__body">
-                <h2>Every mode, unreleased cars &amp; quality of life</h2>
-                
                 
                 
                 <dl class="port-specs">
@@ -616,7 +636,7 @@
         </aside>
     </section>
     
-    <section class="container port-faq" id="faq"><div><p class="port-eyebrow mono">Questions</p><h2>FAQ</h2></div><div><details><summary>Are any original game files included?<span aria-hidden="true">+</span></summary><p>No. You must supply your own legally owned European Sega GT Online Xbox ISO. Zero copyrighted game assets are distributed.</p></details><details><summary>How do updates work?<span aria-hidden="true">+</span></summary><p>The executable is self-updating. On launch it checks GitHub Releases, prompts if a newer version is available, downloads and SHA-256 verifies it, launches the new EXE, and deletes the old one automatically.</p></details><details><summary>What if the game crashes or I find a bug?<span aria-hidden="true">+</span></summary><p>If it crashes, a 2-step crash dialog lets you open the crash dump folder and jump straight to GitHub Issues. Attach the .dmp/.txt files — or open an issue anytime for bugs and feature suggestions.</p></details><details><summary>Does multiplayer work?<span aria-hidden="true">+</span></summary><p>Yes. Add peer IPv4 addresses under Online &gt; System Link peers in the launcher (or point to a room directory server) to race up to 6 PCs over UDP port 37680.</p></details></div></section>
+    <section class="container port-faq" id="faq"><div class="port-faq__head"><p class="port-eyebrow mono">Questions</p><h2>FAQ</h2></div><div class="port-faq__grid"><details><summary>Are any original game files included?<span aria-hidden="true">+</span></summary><p>No. You must supply your own legally owned European Sega GT Online Xbox ISO. Zero copyrighted game assets are distributed.</p></details><details><summary>How do updates work?<span aria-hidden="true">+</span></summary><p>The executable is self-updating. On launch it checks GitHub Releases, prompts if a newer version is available, downloads and SHA-256 verifies it, launches the new EXE, and deletes the old one automatically.</p></details><details><summary>What if the game crashes or I find a bug?<span aria-hidden="true">+</span></summary><p>If it crashes, a 2-step crash dialog lets you open the crash dump folder and jump straight to GitHub Issues. Attach the .dmp/.txt files — or open an issue anytime for bugs and feature suggestions.</p></details><details><summary>Does multiplayer work?<span aria-hidden="true">+</span></summary><p>Yes. Add peer IPv4 addresses under Online &gt; System Link peers in the launcher (or point to a room directory server) to race up to 6 PCs over UDP port 37680.</p></details></div></section>
     
     <div class="container port-bottom mono"><a href="/ports/">← All recompilations</a><span>Unofficial project / Original game by SEGA</span></div>
 </article>

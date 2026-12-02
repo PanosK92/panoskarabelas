@@ -28,16 +28,22 @@
         {{ with $p.faq }}<a href="#faq">FAQ</a>{{ end }}
     </nav>
     <section class="container port-intro" id="improvements">
-        <p class="port-eyebrow mono">{{ $p.intro.eyebrow | default "How it works" }}</p>
-        <div class="port-editorial"><h2>{{ $p.intro.title }}</h2><div>{{ range $p.intro.paragraphs }}<p>{{ . }}</p>{{ end }}</div></div>
+        <div class="port-editorial">
+            <div><p class="port-eyebrow mono">{{ $p.intro.eyebrow | default "How it works" }}</p><h2>{{ $p.intro.title }}</h2></div>
+            <div class="port-intro__copy">{{ range $p.intro.paragraphs }}<p>{{ . }}</p>{{ end }}</div>
+        </div>
     </section>
     <section class="container port-features" id="features" aria-label="Features">
         {{ range $p.features }}
         <article class="port-feature"{{ with .anchor }} id="{{ . }}"{{ end }}>
-            <div class="port-feature__rail mono"><span>{{ .number }}</span><span>{{ .label }}</span></div>
+            <header class="port-feature__head">
+                <div class="port-feature__rail mono"><span>{{ .number }}</span><span>{{ .label }}</span></div>
+                <div class="port-feature__title">
+                    <h2>{{ .title }}</h2>
+                    {{ with .body }}<p class="port-feature__lead">{{ . }}</p>{{ end }}
+                </div>
+            </header>
             <div class="port-feature__body">
-                <h2>{{ .title }}</h2>
-                {{ with .body }}<p class="port-feature__lead">{{ . }}</p>{{ end }}
                 {{ $feature := . }}{{ with .image }}{{ $img := resources.Get (strings.TrimPrefix "/" .) }}<a class="port-feature__image gallery-zoom" href="{{ $img.RelPermalink }}" data-gallery-image data-caption="{{ $feature.label }} / {{ $feature.title }}" aria-label="Enlarge screenshot">{{ partial "image.html" (dict "src" . "alt" $feature.alt "widths" (slice 640 1280 1920) "sizes" "(max-width: 760px) 100vw, 960px") }}<span class="gallery-zoom__icon" aria-hidden="true">↗</span></a>{{ end }}
                 {{ with .items }}
                 <dl class="port-specs">
@@ -53,9 +59,11 @@
                 {{ with .note }}<p class="port-note">{{ . }}</p>{{ end }}
                 {{ with .comparisons }}
                 <section class="port-comparisons" id="comparison-{{ $feature.number }}" aria-labelledby="comparison-title-{{ $feature.number }}">
-                    <p class="port-eyebrow mono">{{ $feature.comparisonEyebrow }}</p><h3 id="comparison-title-{{ $feature.number }}">{{ $feature.comparisonTitle }}</h3>
-                    <p>{{ $feature.comparisonIntro }}</p>
-                    {{ range . }}{{ partial "native-port-compare.html" . }}{{ end }}
+                    <div class="port-comparisons__head">
+                        <div><p class="port-eyebrow mono">{{ $feature.comparisonEyebrow }}</p><h3 id="comparison-title-{{ $feature.number }}">{{ $feature.comparisonTitle }}</h3></div>
+                        <p>{{ $feature.comparisonIntro }}</p>
+                    </div>
+                    <div class="port-comparisons__grid">{{ range . }}{{ partial "native-port-compare.html" . }}{{ end }}</div>
                     {{ with $feature.comparisonNote }}<p class="port-note">{{ . }}</p>{{ end }}
                 </section>
                 {{ end }}
@@ -97,7 +105,7 @@
         {{- end }}
     </section>
     {{ with $p.faq }}
-    <section class="container port-faq" id="faq"><div><p class="port-eyebrow mono">{{ $p.faqEyebrow }}</p><h2>FAQ</h2></div><div>{{ range . }}<details><summary>{{ .question }}<span aria-hidden="true">+</span></summary><p>{{ .answer }}</p></details>{{ end }}</div></section>
+    <section class="container port-faq" id="faq"><div class="port-faq__head"><p class="port-eyebrow mono">{{ $p.faqEyebrow }}</p><h2>FAQ</h2></div><div class="port-faq__grid">{{ range . }}<details><summary>{{ .question }}<span aria-hidden="true">+</span></summary><p>{{ .answer }}</p></details>{{ end }}</div></section>
     {{ end }}
     <div class="container port-bottom mono"><a href="{{ "/ports/" | relURL }}">← All recompilations</a><span>Unofficial project / Original game by {{ $p.originalPublisher }}</span></div>
 </article>

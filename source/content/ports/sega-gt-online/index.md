@@ -3,14 +3,14 @@ title = "Sega GT Online"
 type = "native-port"
 weight = 1
 aliases = ["/projects/sega-gt-online/"]
-date = 2026-12-01
+date = 2026-12-02
 description = "Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 & Vulkan rendering, PBR, IBL, CORTAO SSAO + indirect bounce, HDR, DLSS/FSR/XeSS, frame generation, windowed/borderless/fullscreen display modes, DualSense, wheel support, System Link, auto-updater, and crash reporting."
 image = "/media/ports/sega-gt-online/compare-showroom-on.png"
 heroEyebrow = "PC Recompilation"
 lead = "The complete Xbox game, natively recompiled for Windows."
 summary = "Original Xbox game logic statically translated to C++, paired with a native Direct3D 12 & Vulkan renderer, frame generation, spatial audio, DualSense & steering wheel support, and System Link multiplayer — all in one self-updating executable."
 status = "Complete"
-updated = "1 December 2026"
+updated = "2 December 2026"
 platform = "Windows PC"
 origin = "Xbox"
 originalPublisher = "SEGA"
@@ -18,7 +18,7 @@ heroLines = ["SEGA GT", "ONLINE"]
 identity = "sega-gt"
 rendererLabel = "Direct3D 12 / Vulkan"
 hero = "/media/ports/sega-gt-online/compare-showroom-on.png"
-heroAlt = "Ford Mustang GT in the Sega GT Online showroom running natively on Windows PC"
+heroAlt = "Mitsubishi Lancer Evolution VI in the Sega GT Online showroom running natively on Windows PC"
 cardTags = ["PC Recompilation", "DX12 / Vulkan", "HDR & DLSS", "Self-Updating"]
 releaseEyebrow = "Download & Updates"
 readyTitle = "Download for Windows"
@@ -94,8 +94,8 @@ galleryLead = "Captured directly from the native Windows build."
     { name = "Sharpening & filtering", desc = "AMD FidelityFX CAS sharpening, 16× anisotropic filtering on 3D surfaces, and smooth UI filtering." }
   ]
   comparisons = [
-    { title = "Car showroom — PBR paint, IBL & ambient occlusion", before = "/media/ports/sega-gt-online/compare-showroom-off.png", after = "/media/ports/sega-gt-online/compare-showroom-on.png", caption = "Ford Mustang GT in the showroom (Ctrl+G off vs on): clear-coated PBR car paint, CORTAO ambient occlusion, indirect bounce, and grounded floor reflections." },
-    { title = "Starting grid — volumetric sun shafts, shadows & tone mapping", before = "/media/ports/sega-gt-online/compare-race-off.png", after = "/media/ports/sega-gt-online/compare-race-on.png", caption = "Toyota Levin TE27 on the starting grid (Ctrl+G off vs on): volumetric sunset sun shafts, cascaded sun shadows, PBR car lighting, and GT7 highlight roll-off." }
+    { title = "Car showroom — true paint color, clear-coat PBR & IBL", before = "/media/ports/sega-gt-online/compare-showroom-off.png", after = "/media/ports/sega-gt-online/compare-showroom-on.png", caption = "Mitsubishi Lancer Evolution VI in the showroom (Ctrl+G off vs on): look at the selected violet-blue swatch on the left — the original renderer washes the car out into dull slate-teal, while our PBR renderer restores its true intended metallic paint color alongside clear-coat highlights, live IBL, CORTAO ambient occlusion with indirect bounce, and grounded floor reflections." },
+    { title = "Starting grid — volumetric sun shafts, cascaded shadows & GT7 tone mapping", before = "/media/ports/sega-gt-online/compare-race-off.png", after = "/media/ports/sega-gt-online/compare-race-on.png", caption = "Toyota Celica 1600GT on the starting grid (Ctrl+G off vs on): volumetric sunset sun shafts, full-track cascaded sun shadows, PBR car paint & chrome reflections, and GT7 highlight roll-off." }
   ]
   comparisonEyebrow = "Before & After"
   comparisonTitle = "Compare with Ctrl+G"
@@ -152,7 +152,7 @@ galleryLead = "Captured directly from the native Windows build."
   caption = "New Hood Camera — Chassis-mounted hood view added to the camera cycle, with cascaded bridge/tree shadows, volumetric sun shafts, and scaled rear-view mirror"
 [[gallery]]
   src = "/media/ports/sega-gt-online/compare-race-on.png"
-  alt = "Golden-hour starting grid with volumetric sunlight, cascaded shadows, and PBR lighting"
+  alt = "Toyota Celica 1600GT on the golden-hour starting grid with volumetric sunlight, cascaded shadows, and PBR lighting"
   caption = "Enhanced Race Lighting — Volumetric sun shafts, cascaded shadows, PBR materials, and GT7 tone mapping at 16:9 widescreen"
 [[gallery]]
   src = "/media/ports/sega-gt-online/unreleased-cars.png"

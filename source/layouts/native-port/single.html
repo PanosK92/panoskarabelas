@@ -46,10 +46,10 @@
             <div class="port-feature__body">
                 {{ $feature := . }}{{ with .image }}{{ $img := resources.Get (strings.TrimPrefix "/" .) }}<a class="port-feature__image gallery-zoom" href="{{ $img.RelPermalink }}" data-gallery-image data-caption="{{ $feature.label }} / {{ $feature.title }}" aria-label="Enlarge screenshot">{{ partial "image.html" (dict "src" . "alt" $feature.alt "widths" (slice 640 1280 1920) "sizes" "(max-width: 760px) 100vw, 960px") }}<span class="gallery-zoom__icon" aria-hidden="true">↗</span></a>{{ end }}
                 {{ with .items }}
-                <dl class="port-specs">
+                <dl class="port-specs{{ with $feature.anchor }} port-specs--{{ . }}{{ end }}">
                     {{ range . }}
                     <div class="port-specs__row">
-                        <dt>{{ .name }}</dt>
+                        <dt{{ with .icon }} class="has-icon"{{ end }}>{{ with .icon }}<span class="port-spec-icon">{{ partial "icon.html" . }}</span>{{ end }}{{ .name }}</dt>
                         <dd>{{ .desc }}</dd>
                     </div>
                     {{ end }}

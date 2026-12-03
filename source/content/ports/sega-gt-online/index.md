@@ -154,13 +154,22 @@ galleryLead = "Captured directly from the native PC build."
 
 [[features]]
   number = "05"
+  label = "Original Bug Fixes"
+  anchor = "bug-fixes"
+  title = "Patching bugs from the original Xbox release"
+  body = "Alongside graphics and quality-of-life upgrades, the recompilation patches bugs present in the original retail Xbox game while preserving authentic physics and rules."
+  items = [
+    { name = "Same-frame photo-finish ties", desc = "On original Xbox hardware, finish order was ranked solely by integer 60 Hz frame ticks, awarding duplicate 1st places (and skipping 2nd) when two cars crossed the finish line on the same 1/60 s frame. Same-frame finishes are now broken by each car's exact floating-point track progress past the finish line." }
+  ]
+
+[[features]]
+  number = "06"
   label = "Platforms"
   anchor = "platforms"
-  title = "Native Windows & Linux builds"
-  body = "Both platforms ship as a single self-contained, self-updating binary with shaders, assets, and SDL3 built in."
+  title = "Windows & Linux"
   items = [
-    { name = "Windows (x64)", desc = "sega_gt_online_windows.exe — Native Direct3D 12 (default) and Vulkan, full visual upgrades, 4× HD fonts & AI UI textures, DLSS/FSR/XeSS upscaling, 2× Frame Generation, DualSense, steering wheels, System Link, and crash reporting." },
-    { name = "Linux (x64)", desc = "sega_gt_online_linux — Standalone ELF binary built on Ubuntu 22.04 with native Vulkan rendering, full visual upgrades (PBR, IBL, CORTAO SSAO + SSGI, shadows, SSR, volumetric lighting, DoF, motion blur, HDR, GT7 tone mapping, 4× HD fonts & 4× Vulkan-compute AI UI textures), native SDL3 launcher, DualSense, wheels, System Link, and self-updater. Windows/D3D12-only upscalers and frame generation are cleanly grayed out in the Linux launcher." }
+    { name = "Windows (x64)", icon = "windows", desc = "sega_gt_online_windows.exe" },
+    { name = "Linux (x64)", icon = "linux", desc = "sega_gt_online_linux" }
   ]
 
 [[gallery]]

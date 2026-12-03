@@ -91,11 +91,13 @@ galleryLead = "Captured directly from the native Windows build."
     { name = "Volumetric sun shafts", desc = "Filtered, shadowed volumetric sunlight shafts during races." },
     { name = "HDR & GT7 tone mapping", desc = "16-bit linear HDR rendering & Windows HDR output, Gran Turismo 7 highlight roll-off curve, and percentile auto-exposure." },
     { name = "Bloom & motion blur", desc = "Multiscale glow on headlights/highlights plus depth-aware camera/car motion blur and curved radial wheel motion blur around each spinning wheel's 3D hub (keeping tires, fenders, calipers, and HUD sharp)." },
+    { name = "Depth of field", desc = "5-pass linear-HDR thin-lens circular bokeh DoF replacing the original Xbox 160×120 replay blur, with near-field foreground bleed, halo-free car silhouettes, and a live graphics toggle." },
     { name = "Sharpening & filtering", desc = "AMD FidelityFX CAS sharpening, 16× anisotropic filtering on 3D surfaces, and smooth UI filtering." }
   ]
   comparisons = [
     { title = "Car showroom — true paint color, clear-coat PBR & IBL", before = "/media/ports/sega-gt-online/compare-showroom-off.png", after = "/media/ports/sega-gt-online/compare-showroom-on.png", caption = "Mitsubishi Lancer Evolution VI in the showroom (Ctrl+G off vs on): look at the selected violet-blue swatch on the left — the original renderer washes the car out into dull slate-teal, while our PBR renderer restores its true intended metallic paint color alongside clear-coat highlights, live IBL, CORTAO ambient occlusion with indirect bounce, and grounded floor reflections." },
-    { title = "Starting grid — volumetric sun shafts, cascaded shadows & GT7 tone mapping", before = "/media/ports/sega-gt-online/compare-race-off.png", after = "/media/ports/sega-gt-online/compare-race-on.png", caption = "Toyota Celica 1600GT on the starting grid (Ctrl+G off vs on): volumetric sunset sun shafts, full-track cascaded sun shadows, PBR car paint & chrome reflections, and GT7 highlight roll-off." }
+    { title = "Starting grid — volumetric sun shafts, cascaded shadows & GT7 tone mapping", before = "/media/ports/sega-gt-online/compare-race-off.png", after = "/media/ports/sega-gt-online/compare-race-on.png", caption = "Toyota Celica 1600GT on the starting grid (Ctrl+G off vs on): volumetric sunset sun shafts, full-track cascaded sun shadows, PBR car paint & chrome reflections, and GT7 highlight roll-off." },
+    { title = "Replay depth of field — optical circular bokeh", before = "/media/ports/sega-gt-online/compare-dof-off.png", after = "/media/ports/sega-gt-online/compare-dof-on.png", beforeLabel = "Original Xbox DoF", afterLabel = "Optical bokeh DoF", caption = "Buffalo Hill replay (depth of field off vs on): replaces the original Xbox's blocky 160×120 box-filtered depth blur and abrupt focus cutoff with a 5-pass linear-HDR thin-lens circular bokeh pass — keeping the racing pack tack-sharp while smoothly defocusing both the foreground grass/curb and the receding pit building, barriers, and trees with zero silhouette halos." }
   ]
   comparisonEyebrow = "Before & After"
   comparisonTitle = "Compare with Ctrl+G"
@@ -115,7 +117,7 @@ galleryLead = "Captured directly from the native Windows build."
     { name = "Aspect ratio", desc = "4:3 original, 16:9 widescreen, and 21:9 ultrawide with automatic HUD and menu anchoring." },
     { name = "Frame rate & V-Sync", desc = "Global limit from 30 to 1000 FPS (or 0 = uncapped) with live V-Sync; simulation stays locked at 60 Hz." },
     { name = "HD fonts", desc = "4× traced and re-rasterized bitmap UI fonts for crisp high-DPI text." },
-    { name = "HD UI textures", desc = "Live-toggleable 4× GPU AI super-resolution (Real-ESRGAN AnimeVideo-v3 + neural alpha reconstruction) for menus, badges, logos, panels, and HUD." },
+    { name = "HD UI textures", desc = "Live-toggleable 4× shape-faithful super-resolution (non-GAN, text-preserving) for menus, badges, logos, panels, and HUD." },
     { name = "Spatial 3D audio", desc = "Native SDL3 audio mixer with HRTF 3D spatialization and Xbox custom soundtrack (MUSIC / ST.DB) support." }
   ]
 

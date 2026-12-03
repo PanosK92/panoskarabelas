@@ -6,7 +6,7 @@
         <div class="port-hero__image">{{ partial "image.html" (dict "src" $p.hero "alt" $p.heroAlt "widths" (slice 960 1600 2560) "sizes" "100vw" "eager" true) }}</div>
         <div class="container port-hero__content">
             <a class="port-back mono" href="{{ "/ports/" | relURL }}">← Recompilations</a>
-            <p class="port-eyebrow mono">{{ $p.heroEyebrow | default "Hybrid recompilation" }} <span>{{ $p.origin }} → Windows</span></p>
+            <p class="port-eyebrow mono">{{ $p.heroEyebrow | default "Hybrid recompilation" }} <span>{{ $p.origin }} → {{ $p.platform | default "Windows" }}</span></p>
             <h1 id="port-title">{{ range $i, $line := $p.heroLines }}<span>{{ $line }}{{ if eq $i (sub (len $p.heroLines) 1) }}<span class="port-period">.</span>{{ end }}</span>{{ end }}</h1>
             <p class="port-hero__lead">{{ $p.lead }}</p>
             <p class="port-hero__summary">{{ $p.summary }}</p>
@@ -73,7 +73,7 @@
     </section>
     {{ with $p.gallery }}
     <section class="port-gallery-section" id="gallery"><div class="container">
-        <div class="section-kicker mono"><span>Captures</span><span>From the Windows build</span></div>
+        <div class="section-kicker mono"><span>Captures</span><span>From the native PC build</span></div>
         <div class="port-editorial"><h2>In-game captures</h2><p>{{ $p.galleryLead | default "Captured directly from the native Windows renderer." }}</p></div>
         <div class="port-gallery">{{ range . }}{{ $img := resources.Get (strings.TrimPrefix "/" .src) }}<figure><a class="gallery-zoom" href="{{ $img.RelPermalink }}" data-gallery-image data-caption="{{ .caption }}" aria-label="Enlarge: {{ .alt }}">{{ partial "image.html" (dict "src" .src "alt" .alt "widths" (slice 640 1280 1920) "sizes" "(max-width: 760px) 100vw, 640px") }}<span class="gallery-zoom__icon" aria-hidden="true">↗</span></a><figcaption class="mono">{{ .caption }}</figcaption></figure>{{ end }}</div>
     </div></section>

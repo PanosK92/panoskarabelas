@@ -4,40 +4,40 @@ type = "native-port"
 weight = 1
 aliases = ["/projects/sega-gt-online/"]
 date = 2026-12-02
-description = "Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 & Vulkan rendering, PBR, IBL, CORTAO SSAO + indirect bounce, HDR, DLSS/FSR/XeSS, frame generation, windowed/borderless/fullscreen display modes, DualSense, wheel support, System Link, auto-updater, and crash reporting."
+description = "Sega GT Online for Windows & Linux: a complete standalone PC recompilation with native Direct3D 12 & Vulkan rendering, PBR, IBL, CORTAO SSAO + indirect bounce, HDR, DLSS/FSR/XeSS, frame generation, windowed/borderless/fullscreen display modes, DualSense, wheel support, System Link, auto-updater, and crash reporting."
 image = "/media/ports/sega-gt-online/compare-showroom-on.png"
 heroEyebrow = "PC Recompilation"
-lead = "The complete Xbox game, natively recompiled for Windows."
-summary = "Original Xbox game logic statically translated to C++, paired with a native Direct3D 12 & Vulkan renderer, frame generation, spatial audio, DualSense & steering wheel support, and System Link multiplayer — all in one self-updating executable."
+lead = "The complete Xbox game, natively recompiled for Windows & Linux."
+summary = "Original Xbox game logic statically translated to C++, paired with a native Direct3D 12 & Vulkan renderer, frame generation, spatial audio, DualSense & steering wheel support, and System Link multiplayer — all in one self-updating executable for Windows and Linux."
 status = "Complete"
 updated = "3 December 2026"
-platform = "Windows PC"
+platform = "Windows & Linux"
 origin = "Xbox"
 originalPublisher = "SEGA"
 heroLines = ["SEGA GT", "ONLINE"]
 identity = "sega-gt"
 rendererLabel = "Direct3D 12 / Vulkan"
 hero = "/media/ports/sega-gt-online/compare-showroom-on.png"
-heroAlt = "Mitsubishi Lancer Evolution VI in the Sega GT Online showroom running natively on Windows PC"
-cardTags = ["PC Recompilation", "DX12 / Vulkan", "HDR & DLSS", "Self-Updating"]
+heroAlt = "Mitsubishi Lancer Evolution VI in the Sega GT Online showroom running natively on PC"
+cardTags = ["Windows & Linux", "DX12 / Vulkan", "HDR & DLSS", "Self-Updating"]
 releaseEyebrow = "Download & Updates"
-readyTitle = "Download for Windows"
+readyTitle = "Download for Windows & Linux"
 setupHeading = "How to run it"
-requirements = "Windows 10/11 64-bit · Direct3D 12 or Vulkan GPU · Your own legally owned European Xbox ISO required"
+requirements = "Windows 10/11 (x64, DX12/Vulkan) or Linux (x64, Vulkan) · Your own legally owned European Xbox ISO required"
 faqEyebrow = "Questions"
 comparisonNav = "Before / After"
-galleryLead = "Captured directly from the native Windows build."
+galleryLead = "Captured directly from the native PC build."
 
 [legal]
   eyebrow = "Legal notice"
-  body = "This project does not include Sega GT Online, any disc image, or any original game files, artwork, or audio. It provides only a standalone Windows executable — an unofficial, non-commercial tool that lets you run your own legally owned European Xbox copy on PC. Not affiliated with or endorsed by SEGA or WOW Entertainment; all original trademarks and assets belong to their respective owners."
+  body = "This project does not include Sega GT Online, any disc image, or any original game files, artwork, or audio. It provides only standalone Windows and Linux executables — an unofficial, non-commercial tool that lets you run your own legally owned European Xbox copy on PC. Not affiliated with or endorsed by SEGA or WOW Entertainment; all original trademarks and assets belong to their respective owners."
 
 [intro]
   eyebrow = "How it works"
   title = "Original game logic, native PC hardware"
   paragraphs = [
-    "The original European Xbox executable is statically translated ahead of time into C++ and compiled into a native Windows binary. Keeping the original instructions preserves exact handling, physics, AI, rules, menus, and career progression at negligible CPU cost.",
-    "Everything else runs natively on Windows and SDL3: Direct3D 12 & Vulkan rendering, PBR lighting and post-processing, spatial 3D audio, DualSense & sim-wheel input, local saves, and System Link networking. Everything ships inside one self-updating executable — grab it once and point it at your own European ISO."
+    "The original European Xbox executable is statically translated ahead of time into C++ and compiled into a native Windows or Linux binary. Keeping the original instructions preserves exact handling, physics, AI, rules, menus, and career progression at negligible CPU cost.",
+    "Everything else runs natively on SDL3: Direct3D 12 & Vulkan rendering, PBR lighting and post-processing, spatial 3D audio, DualSense & sim-wheel input, local saves, and System Link networking. Everything ships inside one self-updating standalone binary per platform — grab it once and point it at your own European ISO."
   ]
 
 [release]
@@ -45,26 +45,27 @@ galleryLead = "Captured directly from the native Windows build."
   repo = "https://github.com/PanosK92/sega_gt_online_recompilation"
   issues = "https://github.com/PanosK92/sega_gt_online_recompilation/issues"
   buttonLabel = "Download on GitHub Releases"
-  heading = "Download for Windows"
-  note = "Single standalone executable (~150 MB) with the launcher, compiled shaders, SDL3, DLSS, FSR, XeSS, and frame generation bundled inside."
+  heading = "Download for Windows & Linux"
+  note = "Single standalone binary per platform (sega_gt_online_windows.exe or sega_gt_online_linux) with the launcher, compiled shaders, patched SDL3, and platform runtime bundled inside."
   highlights = [
-    "Self-updating: checks GitHub Releases on launch, downloads new builds with SHA-256 verification, launches the update, and cleans up the old executable automatically — grab it once.",
-    "Built-in crash reporter: if anything crashes, it saves a crash dump and opens a 2-step window to grab the dump folder and report it on GitHub.",
+    "Windows & Linux: download sega_gt_online_windows.exe on Windows (DX12 & Vulkan, DLSS/FSR/XeSS, 2× Frame Generation) or sega_gt_online_linux on Linux (native Vulkan with full graphics upgrades & 4× AI UI upscaling).",
+    "Self-updating: checks GitHub Releases on launch, downloads new builds with SHA-256 verification, updates in place, and relaunches automatically — grab it once.",
+    "Built-in crash reporter: if anything crashes, it saves a crash report and opens a dialog to inspect the dump folder and report it on GitHub.",
     "Bugs or ideas? Open an issue anytime on GitHub Issues with your crash dump or feature suggestion."
   ]
 
 [[setup]]
   title = "Download once"
-  body = "Grab the latest sega_gt_online.exe from GitHub Releases and place it in any writable folder. No installer or extra DLLs needed — future updates install themselves."
+  body = "Grab sega_gt_online_windows.exe (Windows) or sega_gt_online_linux (Linux, then chmod +x sega_gt_online_linux) from GitHub Releases and place it in any writable folder. No installer or extra DLLs needed — future updates install themselves."
 [[setup]]
   title = "Select your European Xbox ISO"
   body = "Run the executable and point the launcher to your own legally owned European Sega GT Online ISO. First run validates the disc and prepares a local cache without modifying your ISO."
 [[setup]]
   title = "Configure & play"
-  body = "Pick your resolution, upscaler, graphics upgrades, controls, or wheel calibration in the launcher and hit Play. Press Ctrl+G anytime in-game to toggle all visual upgrades live."
+  body = "Pick your resolution, graphics upgrades, controls, or wheel calibration in the launcher and hit Play. Press Ctrl+G anytime in-game to toggle all visual upgrades live."
 
 [[highlights]]
-  value = "1 EXE"
+  value = "Win / Linux"
   label = "Standalone & self-updating"
 [[highlights]]
   value = "DX12 / VK"
@@ -151,6 +152,17 @@ galleryLead = "Captured directly from the native Windows build."
     { name = "Languages", desc = "All 6 original European languages plus Greek localization." }
   ]
 
+[[features]]
+  number = "05"
+  label = "Platforms"
+  anchor = "platforms"
+  title = "Native Windows & Linux builds"
+  body = "Both platforms ship as a single self-contained, self-updating binary with shaders, assets, and SDL3 built in."
+  items = [
+    { name = "Windows (x64)", desc = "sega_gt_online_windows.exe — Native Direct3D 12 (default) and Vulkan, full visual upgrades, 4× HD fonts & AI UI textures, DLSS/FSR/XeSS upscaling, 2× Frame Generation, DualSense, steering wheels, System Link, and crash reporting." },
+    { name = "Linux (x64)", desc = "sega_gt_online_linux — Standalone ELF binary built on Ubuntu 22.04 with native Vulkan rendering, full visual upgrades (PBR, IBL, CORTAO SSAO + SSGI, shadows, SSR, volumetric lighting, DoF, motion blur, HDR, GT7 tone mapping, 4× HD fonts & 4× Vulkan-compute AI UI textures), native SDL3 launcher, DualSense, wheels, System Link, and self-updater. Windows/D3D12-only upscalers and frame generation are cleanly grayed out in the Linux launcher." }
+  ]
+
 [[gallery]]
   src = "/media/ports/sega-gt-online/hood-camera.png"
   alt = "New chassis-mounted hood camera showing cascaded overpass shadows, volumetric sun shafts, and high-res rear-view mirror"
@@ -185,13 +197,13 @@ galleryLead = "Captured directly from the native Windows build."
   answer = "No. You must supply your own legally owned European Sega GT Online Xbox ISO. Zero copyrighted game assets are distributed."
 [[faq]]
   question = "How do updates work?"
-  answer = "The executable is self-updating. On launch it checks GitHub Releases, prompts if a newer version is available, downloads and SHA-256 verifies it, launches the new EXE, and deletes the old one automatically."
+  answer = "Both Windows and Linux binaries are self-updating. On launch they check GitHub Releases, prompt if a newer version is available, download and SHA-256 verify the matching build, replace the binary in place, and relaunch automatically."
 [[faq]]
   question = "What if the game crashes or I find a bug?"
-  answer = "If it crashes, a 2-step crash dialog lets you open the crash dump folder and jump straight to GitHub Issues. Attach the .dmp/.txt files — or open an issue anytime for bugs and feature suggestions."
+  answer = "If it crashes, a crash dialog lets you open the crash dump folder and jump straight to GitHub Issues. Attach the dump/report files — or open an issue anytime for bugs and feature suggestions."
 [[faq]]
   question = "Does multiplayer work?"
   answer = "Yes. Add peer IPv4 addresses under Online > System Link peers in the launcher (or point to a room directory server) to race up to 6 PCs over UDP port 37680."
 +++
 
-Sega GT Online for Windows: a complete standalone PC recompilation with native Direct3D 12 & Vulkan rendering, PBR, IBL, CORTAO SSAO + indirect bounce, HDR, DLSS/FSR/XeSS, frame generation, windowed/borderless/fullscreen display modes, DualSense, steering wheel support, System Link multiplayer, and in-app auto-updating. [View details](/ports/sega-gt-online/).
+Sega GT Online for Windows & Linux: a complete standalone PC recompilation with native Direct3D 12 & Vulkan rendering, PBR, IBL, CORTAO SSAO + indirect bounce, HDR, DLSS/FSR/XeSS, frame generation, windowed/borderless/fullscreen display modes, DualSense, steering wheel support, System Link multiplayer, and in-app auto-updating. [View details](/ports/sega-gt-online/).

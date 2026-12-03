@@ -10,7 +10,7 @@ heroEyebrow = "PC Recompilation"
 lead = "The complete Xbox game, natively recompiled for Windows."
 summary = "Original Xbox game logic statically translated to C++, paired with a native Direct3D 12 & Vulkan renderer, frame generation, spatial audio, DualSense & steering wheel support, and System Link multiplayer — all in one self-updating executable."
 status = "Complete"
-updated = "2 December 2026"
+updated = "3 December 2026"
 platform = "Windows PC"
 origin = "Xbox"
 originalPublisher = "SEGA"
@@ -142,6 +142,7 @@ galleryLead = "Captured directly from the native Windows build."
     { name = "Complete game", desc = "Full SEGA GT 2002 career (38 Official Events, 5 licenses, 29 makers, 148 showroom cars, My Garage, ending), Quick Battle (1–4P split-screen & Watch), Chronicle (66 stages), Gathering (30 challenges), Time Attack with ghosts, and Replay Studio." },
     { name = "9 Xbox Live prize cars", desc = "The 9 cars originally locked behind discontinued Xbox Live competitions (Mustang GT Coupe Concept, Corvette C1, '69 Camaro Z28, Silvia Spec.R S15, Lancer Evo VIII GSR, Alfa Romeo 156 GTA, Mercedes-Benz SSK, Jaguar XKR, and Firebird Trans Am Ram Air) are now purchasable inside their original retail manufacturers by default (toggleable live in the launcher)." },
     { name = "11 unreleased cars", desc = "Optional toggle unlocking 11 cut cars in the shop (press U / X / Square on the manufacturer list to browse Unreleased & unfinished)." },
+    { name = "Handpick opponents", desc = "Optional Gameplay toggle (off by default) turning Quick Battle Single Race into a 6-car grid picker — choose every AI opponent's model, paint color, Light Tuned setup, or Career Garage build with full tuning & cosmetics while driving Car 1 with AT/MT." },
     { name = "Cameras", desc = "Chassis-mounted hood camera added to the camera cycle plus smooth 360° right-stick exterior orbit." },
     { name = "Showroom & garage", desc = "Car shop turntable, pause/rotate/zoom/hide-UI inspect controls, stock spec comparison, 360° goods previews, garage sorting & favourites, and idle UI auto-hide." },
     { name = "Race & career QoL", desc = "Live km/h ↔ MPH speedometer toggle (using the disc's original mph HUD sprite), quick race retry from results, adjustable AI difficulty (Auto or 1–5), Skip Intro, 3-slot rotating save backups, Sega GT 2002 save import, and optional developer race cheats." },
@@ -161,6 +162,10 @@ galleryLead = "Captured directly from the native Windows build."
   src = "/media/ports/sega-gt-online/compare-race-on.png"
   alt = "Toyota Celica 1600GT on the golden-hour starting grid with volumetric sunlight, cascaded shadows, and PBR lighting"
   caption = "Enhanced Race Lighting — Volumetric sun shafts, cascaded shadows, PBR materials, and GT7 tone mapping at 16:9 widescreen"
+[[gallery]]
+  src = "/media/ports/sega-gt-online/handpick-opponents.png"
+  alt = "6-car grid picker in Quick Battle Single Race allowing handpicked opponent cars, paint colors, Light Tuned setups, and Career Garage builds"
+  caption = "Handpick Single Race Opponents — Optional Gameplay toggle (off by default) letting you pick all 5 AI opponent cars, paint colors, Light Tuned setups, or tuned Career Garage builds in Quick Battle Single Race"
 [[gallery]]
   src = "/media/ports/sega-gt-online/unreleased-cars.png"
   alt = "Unreleased & Unfinished maker icon unlocking 11 cut original car models in Car Maker Select"

@@ -34,11 +34,11 @@ disableKinds = ["taxonomy", "term"]
 [params]
   tagline = "Rendering & Engine Programmer"
   jobTitle = "Graphics / Engine Programmer"
-  description = "Panos Karabelas builds renderers and the engines around them. Creator of Spartan Engine, built solo over twelve years in C++ — streaming 33 × 25 km worlds and 11M+ foliage instances at 200+ km/h with real-time path tracing. Previously AMD, Codemasters and Sony."
+  description = "Graphics and engine programmer at BeamNG. Creator of Spartan Engine, an open-source C++ game engine. Previously AMD, Codemasters, and Sony."
   ogImage = "/media/engine/world_showroom_a.png"
   cvURL = "/media/cv.html"
   twitterHandle = "@panoskarabelas"
-  footerNote = "Hand built. No trackers."
+  footerNote = "Static site. No trackers."
 
   # canonical external destinations
   engineRepo = "https://github.com/PanosK92/SpartanEngine"
@@ -95,7 +95,7 @@ disableKinds = ["taxonomy", "term"]
   weight = 25
 
 [[menu.main]]
-  name = "Writing"
+  name = "Blog"
   url = "/blog/"
   weight = 30
 

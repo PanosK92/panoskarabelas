@@ -1,5 +1,5 @@
 +++
-title = "Writing"
-description = "Notes on rendering, engine architecture, and the occasional detour into aerospace and consciousness."
-lead = "Rendering techniques taken apart, lessons from twelve years on one codebase, and the occasional detour."
+title = "Blog"
+description = "Blog posts on rendering, game engine development, and other topics."
+lead = "Posts on rendering, game engines, and other topics."
 +++

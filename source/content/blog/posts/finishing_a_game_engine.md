@@ -2,7 +2,7 @@
 date: 2026-11-08
 title: Twelve years of building a game engine, and what it means to finish one
 image: /media/engine/showcase_ferrari.jpg
-description: From a yellow triangle to an island you can drive across. On finishing Spartan, why it was my rocket, and why it won't be yours.
+description: Twelve years of developing Spartan Engine, what "finished" means for it, and lessons learned.
 ---
 
 ![image](/media/engine/showcase_ferrari.jpg)

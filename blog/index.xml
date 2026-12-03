@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 	<channel>
-		<title>Writing on Panos Karabelas</title>
+		<title>Blog on Panos Karabelas</title>
 		<link>https://panoskarabelas.com/blog/</link>
-		<description>Recent content in Writing on Panos Karabelas</description>
+		<description>Recent content in Blog on Panos Karabelas</description>
 		<generator>Hugo -- 0.164.0</generator>
 		<language>en</language>
 		<copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright>
@@ -14,7 +14,7 @@
 			<title>Twelve years of building a game engine, and what it means to finish one</title>
 			<link>https://panoskarabelas.com/blog/posts/finishing_a_game_engine/</link>
 			<pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><author>Panos Karabelas</author><guid>https://panoskarabelas.com/blog/posts/finishing_a_game_engine/</guid>
-			<description><![CDATA[From a yellow triangle to an island you can drive across. On finishing Spartan, why it was my rocket, and why it won&#39;t be yours.]]></description><content type="text/html" mode="escaped"><![CDATA[<figure>
+			<description><![CDATA[Twelve years of developing Spartan Engine, what &#34;finished&#34; means for it, and lessons learned.]]></description><content type="text/html" mode="escaped"><![CDATA[<figure>
     <img
     src="/media/engine/showcase_ferrari_hu_335272341ba49f90.webp"
     srcset="/media/engine/showcase_ferrari_hu_612e55f8009ffbc6.webp 640w, /media/engine/showcase_ferrari_hu_926b83a1851980b0.webp 1024w, /media/engine/showcase_ferrari_hu_335272341ba49f90.webp 1600w"

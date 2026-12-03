@@ -33,7 +33,7 @@
                 {{- end }}
                 {{- with $p.hobbies }}
                 <div class="about__fact">
-                    <dt>Off the clock</dt>
+                    <dt>Hobbies</dt>
                     <dd>
                         <ul class="chips" style="margin-top:var(--s-2)">
                             {{- range . }}<li class="chip">{{ . }}</li>{{ end }}
@@ -52,8 +52,7 @@
     <div class="container">
         <div class="section-head">
             <div>
-                <h2 class="section-head__title">Five each, and why</h2>
-                <p class="section-head__lead">Five ranked beats thirty unranked.</p>
+                <h2 class="section-head__title">Favorites</h2>
             </div>
         </div>
 
@@ -75,7 +74,7 @@
 
         {{- with $p.longLists }}
         <details class="disclose">
-            <summary>The long version</summary>
+            <summary>Full list</summary>
             <div class="long-lists">
                 {{- range .columns }}
                 <div>
@@ -97,18 +96,18 @@
         <div class="promo reveal">
             <div class="promo__grid">
                 <div>
-                    <h2>I read everything that is not a recruiter template</h2>
-                    <p>Questions about the engine, rendering, or the podcast are always welcome. So is telling me I got something wrong.</p>
+                    <h2>Contact</h2>
+                    <p>Email or Discord for questions about Spartan Engine, rendering, or the podcast.</p>
                     <div class="promo__actions btn-row">
                         {{- range .Site.Params.socialLinks }}
                         {{- if eq .name "email" }}
                         <a class="btn btn--primary" href="{{ .url }}">
-                            {{ partial "icon.html" "email" }} Email me
+                            {{ partial "icon.html" "email" }} Email
                         </a>
                         {{- end }}
                         {{- end }}
                         <a class="btn btn--ghost" href="{{ .Site.Params.engineDiscord }}" target="_blank" rel="noopener">
-                            {{ partial "icon.html" "discord" }} Or find me on Discord
+                            {{ partial "icon.html" "discord" }} Discord
                         </a>
                     </div>
                 </div>

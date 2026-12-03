@@ -16,12 +16,12 @@ portraitAlt = "Panos Karabelas working at a desk surrounded by monitors and hand
   value = "Graphics / Engine Programmer at BeamNG"
 
 [[facts]]
-  key = "Known for"
+  key = "Project"
   value = "Spartan Engine"
 
 [[facts]]
-  key = "Also"
-  value = "Podcast host"
+  key = "Podcast"
+  value = "Host"
 
 [[facts]]
   key = "From"
@@ -33,55 +33,55 @@ hobbies = ["Friday beers", "Running", "Investing", "Guitar", "Food"]
   name = "Games"
   [[taste.picks]]
     pick = "Alan Wake 1 & 2"
-    why = "The best-looking games of their generation, and they earn it with lighting rather than polygon count."
+    why = "Standout lighting and atmosphere."
   [[taste.picks]]
     pick = "Doom"
-    why = "The reason I do this job at all. I went looking for who built it and found John Carmack."
+    why = "What got me into graphics programming and led me to John Carmack."
   [[taste.picks]]
     pick = "Colin McRae Rally, Dirt Rally, Dirt"
-    why = "Where the interest in tyre models started. Years later I shipped one of them."
+    why = "Sparked my interest in vehicle physics; later worked on Dirt 5."
   [[taste.picks]]
     pick = "Metal Gear Solid"
-    why = "Systems you could poke at from any angle, decades before that was normal."
+    why = "Deep, interactive gameplay systems."
   [[taste.picks]]
     pick = "Kerbal Space Program"
-    why = "A physics sandbox that teaches you orbital mechanics by humiliating you first."
+    why = "Physics sandbox built around orbital mechanics."
 
 [[taste]]
   name = "Films"
   [[taste.picks]]
     pick = "2001: A Space Odyssey"
-    why = "Every frame composed as though it would be studied later. It was."
+    why = "Cinematography and pacing."
   [[taste.picks]]
     pick = "The Thing"
-    why = "Practical effects from 1982 that still hold up better than most of what renders today."
+    why = "Practical effects from 1982 that still hold up."
   [[taste.picks]]
     pick = "Predator"
-    why = "A perfect action film that quietly turns into a horror film and never announces it."
+    why = "Action film that shifts into sci-fi horror."
   [[taste.picks]]
     pick = "The Matrix"
-    why = "The last time a film changed what the whole industry thought was possible on screen."
+    why = "Visual effects and sci-fi action."
   [[taste.picks]]
     pick = "The Big Lebowski"
-    why = "Because not everything needs to be about ambition."
+    why = "Writing and comedy."
 
 [[taste]]
   name = "Books"
   [[taste.picks]]
     pick = "Game Engine Architecture — Jason Gregory"
-    why = "The book that turned wanting to build an engine into knowing how to start."
+    why = "Practical foundation for building a game engine."
   [[taste.picks]]
     pick = "Leonardo da Vinci — Walter Isaacson"
-    why = "Two of my earliest games were named after his machines. This is the reason."
+    why = "Biography of an engineer and artist; inspired two of my early games."
   [[taste.picks]]
     pick = "Total Recall — Arnold Schwarzenegger"
-    why = "A masterclass in deciding what you want and then refusing to be reasonable about it."
+    why = "On goal-setting and persistence."
   [[taste.picks]]
     pick = "Steve Jobs — Walter Isaacson"
-    why = "On taste as an engineering discipline, and the cost of having it."
+    why = "On product focus and design standards."
   [[taste.picks]]
     pick = "Elon Musk — Ashlee Vance"
-    why = "On what first-principles thinking looks like when it is applied without a safety net."
+    why = "On first-principles engineering."
 
 [[longLists.columns]]
   heading = "Games"
@@ -113,22 +113,12 @@ hobbies = ["Friday beers", "Running", "Investing", "Guitar", "Food"]
   ]
 +++
 
-I played Doom 3 in 2004, went looking for who had built it, and found John Carmack. That was the end
-of the question "what do you want to do with your life". Everything since has been the long version
-of the same answer.
+Playing Doom 3 in 2004 led me to John Carmack and decided my career path.
 
-I grew up in Greece and studied in Larisa, building games in student teams that crunched harder than
-any studio I have worked in since. One of them took us to Microsoft's headquarters in Redmond as
-Imagine Cup world finalists — sleep-deprived, slightly feral, and completely convinced.
+I grew up in Greece and studied computer science in Larisa, building games with student teams. One of those projects reached the Microsoft Imagine Cup world finals in Redmond.
 
-The way out of Greece was a game engine. I gave myself a year, worked hundred-hour weeks, and used it
-as the portfolio that got me hired abroad. It worked. Then I never stopped working on it, and twelve
-years later it is still the same codebase.
+To get hired abroad, I spent a year building a C++ game engine working 100-hour weeks as a portfolio piece. It got me my first industry job, and 12 years later I am still developing the same codebase as Spartan Engine.
 
-Since then: an ambitious PSVR title at Sony that got cancelled, Dirt 5 at Codemasters, two years at
-AMD embedded inside other people's engines making their frames faster, and now graphics and engine
-work at BeamNG.
+Since then, I worked on an unreleased PSVR title at Sony Interactive Entertainment, shipped Dirt 5 at Codemasters, spent two years at AMD optimizing games for AMD GPUs, and now work as a graphics and engine programmer at BeamNG.
 
-What I optimise for is simple enough to write down. Hard work, altruism, and not compromising. I
-would rather build the right thing slowly than the acceptable thing on time. And I value personality
-over skills, because skills can be taught and character cannot.
+I value hard work, altruism, and not cutting corners, and I value personality over skills.

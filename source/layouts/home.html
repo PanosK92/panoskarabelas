@@ -24,13 +24,13 @@
             </div>
         </div>
         <ul class="capabilities">{{- range first 3 $p.engine.features }}<li><span class="capabilities__mark" aria-hidden="true">+</span><h3>{{ .title }}</h3><p>{{ .body }}</p></li>{{- end }}</ul>
-        <div class="proof-strip"><div><strong>{{ $starsPretty }}</strong><span>GitHub stars</span></div><div><strong>12 years</strong><span>In development</span></div><div><strong>600+</strong><span>Engineers on Discord</span></div><a href="{{ .Site.Params.engineRepo }}" target="_blank" rel="noopener">Source on GitHub <span aria-hidden="true">↗</span></a></div>
+        <div class="proof-strip"><div><strong>{{ $starsPretty }}</strong><span>GitHub stars</span></div><div><strong>12 years</strong><span>In development</span></div><div><strong>600+</strong><span>Discord members</span></div><a href="{{ .Site.Params.engineRepo }}" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></div>
     </div>
 </section>
 {{ partial "native-ports.html" . }}
 <section class="section track-record">
     <div class="container">
-        <div class="editorial-head"><h2>Built for the real world.<br>Shipped to the screen.</h2><a class="text-action" href="{{ .Site.Params.cvURL | relURL }}" target="_blank" rel="noopener">Read the CV <span aria-hidden="true">↗</span></a></div>
+        <div class="editorial-head"><h2>Experience</h2><a class="text-action" href="{{ .Site.Params.cvURL | relURL }}" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a></div>
         <div class="shipped-grid">
             {{- range $p.titles }}
             <article class="shipped-title">
@@ -51,7 +51,7 @@
 </section>
 <section class="section journal">
     <div class="container">
-        <div class="editorial-head"><h2>Thoughts behind<br>the pixels.</h2><a class="text-action" href="{{ "/blog/" | relURL }}">All writing <span aria-hidden="true">↗</span></a></div>
+        <div class="editorial-head"><h2>Blog</h2><a class="text-action" href="{{ "/blog/" | relURL }}">All posts <span aria-hidden="true">↗</span></a></div>
         <div class="journal-grid">
             {{- range first 3 (where .Site.RegularPages "Section" "blog").ByDate.Reverse }}
             <a class="journal-card" href="{{ .RelPermalink }}"><div class="journal-card__image">{{ partial "image.html" (dict "src" .Params.image "alt" "" "sizes" "(max-width: 700px) 100vw, 33vw" "widths" (slice 480 960)) }}<span aria-hidden="true">↗</span></div><p class="journal-card__meta mono">{{ .Date.Format "Jan 2006" }}</p><h3>{{ .Title }}</h3></a>
@@ -62,8 +62,8 @@
 <section class="section personal">
     <div class="container personal__grid">
         <div class="personal__image">{{ partial "image.html" (dict "src" "/media/panos_working.jpg" "alt" "Panos at his desk, surrounded by monitors and handwritten graphics diagrams" "sizes" "(max-width: 700px) 100vw, 45vw" "widths" (slice 640 1024)) }}</div>
-        <div class="personal__copy"><h2>Relentlessly<br>curious.</h2><p>Greece to Manchester. Doom 3 to a game engine of my own.</p><a class="text-action" href="{{ "/about/" | relURL }}">The longer story <span aria-hidden="true">↗</span></a><div class="podcast-note"><h3>The Panos Karabelas Podcast</h3><p>Conversations with people pushing their own fields forward.</p><a class="text-action" href="{{ "/podcast/" | relURL }}">Listen <span aria-hidden="true">↗</span></a></div></div>
+        <div class="personal__copy"><h2>About</h2><p>Originally from Greece, based in Manchester. Graphics and engine programmer.</p><a class="text-action" href="{{ "/about/" | relURL }}">More <span aria-hidden="true">↗</span></a><div class="podcast-note"><h3>Podcast</h3><p>Long-form conversations with engineers and creators.</p><a class="text-action" href="{{ "/podcast/" | relURL }}">Listen <span aria-hidden="true">↗</span></a></div></div>
     </div>
 </section>
-<section class="community container"><div><h2>Come build with us.</h2><p>Rendering deep dives, work in progress, and a shared obsession with how things work.</p></div><a class="btn btn--primary" href="{{ .Site.Params.engineDiscord }}" target="_blank" rel="noopener">{{ partial "icon.html" "discord" }} Join the Discord {{ partial "icon.html" "arrow-right" }}</a></section>
+<section class="community container"><div><h2>Discord</h2><p>Discussion on rendering, engine development, and Spartan Engine.</p></div><a class="btn btn--primary" href="{{ .Site.Params.engineDiscord }}" target="_blank" rel="noopener">{{ partial "icon.html" "discord" }} Join Discord {{ partial "icon.html" "arrow-right" }}</a></section>
 {{- end }}

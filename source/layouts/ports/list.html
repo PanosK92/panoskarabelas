@@ -1,7 +1,7 @@
 {{ define "main" }}
 <div class="container">
     <header class="page-head">
-        <p class="mono section-head__eyebrow">Independent work</p>
+        <p class="mono section-head__eyebrow">PC Ports</p>
         <h1 class="page-head__title">{{ .Title }}<span class="accent">.</span></h1>
         {{- with .Params.lead }}<p class="page-head__lead">{{ . }}</p>{{ end }}
     </header>
@@ -9,7 +9,7 @@
 {{ partial "native-ports.html" . }}
 <section class="section">
     <div class="container ports-method">
-        <div><p class="mono section-head__eyebrow">Approach</p><h2>How hybrid recompilation works</h2></div>
+        <div><p class="mono section-head__eyebrow">Overview</p><h2>How hybrid recompilation works</h2></div>
         <ul>
             <li><span class="mono">01</span><div><h3>Translated game logic</h3><p>The original console executable is translated ahead of time into C++ and compiled into the Windows binary. Game logic costs almost nothing to run, and keeping the original instructions preserves the real physics, AI, rules and progression.</p></div></li>
             <li><span class="mono">02</span><div><h3>Native platform layer</h3><p>The expensive parts — graphics, shaders, audio mixing, input, storage and networking — are written natively on Windows using SDL3, Direct3D 12 and Vulkan. No emulator overhead.</p></div></li>

@@ -1,10 +1,10 @@
 +++
 title = "Podcast"
 type = "podcast"
-description = "Exploring the tech world and beyond. Panos Karabelas sits down with the brightest minds across cutting-edge industries."
+description = "Podcast hosted by Panos Karabelas featuring conversations with engineers and creators."
 image = "/media/engine/showcase_ferrari.jpg"
 
-lead = "I sit down with the brightest minds I can find, and ask the questions I actually want answered rather than the ones that make for a tidy episode."
+lead = "Long-form conversations with engineers, developers, and creators."
 
 spotifyId = "5F27nWKn9TZdClc5db9efY"
 
@@ -13,8 +13,6 @@ spotifyId = "5F27nWKn9TZdClc5db9efY"
   title = "#1 — Ramon Santamaria, creator of raylib"
 +++
 
-The format is deliberately loose. No sponsor reads, no forced structure, no pretending I already
-understand something I do not. If a conversation is worth ninety minutes it gets ninety minutes, and
-if it is worth twenty it gets twenty.
+Unstructured conversations with no sponsors or fixed episode length.
 
-If there is someone you think I should be talking to, tell me.
+Guest suggestions are welcome by email.

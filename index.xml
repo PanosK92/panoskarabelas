@@ -21,7 +21,7 @@
 			<title>Twelve years of building a game engine, and what it means to finish one</title>
 			<link>https://panoskarabelas.com/blog/posts/finishing_a_game_engine/</link>
 			<pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><author>Panos Karabelas</author><guid>https://panoskarabelas.com/blog/posts/finishing_a_game_engine/</guid>
-			<description><![CDATA[From a yellow triangle to an island you can drive across. On finishing Spartan, why it was my rocket, and why it won&#39;t be yours.]]></description><content type="text/html" mode="escaped"><![CDATA[<figure>
+			<description><![CDATA[Twelve years of developing Spartan Engine, what &#34;finished&#34; means for it, and lessons learned.]]></description><content type="text/html" mode="escaped"><![CDATA[<figure>
     <img
     src="/media/engine/showcase_ferrari_hu_335272341ba49f90.webp"
     srcset="/media/engine/showcase_ferrari_hu_612e55f8009ffbc6.webp 640w, /media/engine/showcase_ferrari_hu_926b83a1851980b0.webp 1024w, /media/engine/showcase_ferrari_hu_335272341ba49f90.webp 1600w"
@@ -1097,52 +1097,36 @@ It&rsquo;s even better and you have to do little work to get it into your engine
 			<title>About</title>
 			<link>https://panoskarabelas.com/about/</link>
 			<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Panos Karabelas</author><guid>https://panoskarabelas.com/about/</guid>
-			<description><![CDATA[Panos Karabelas: rendering and engine programmer, creator of Spartan Engine, podcast host. Based in Manchester, originally from Greece.]]></description><content type="text/html" mode="escaped"><![CDATA[<p>I played Doom 3 in 2004, went looking for who had built it, and found John Carmack. That was the end
-of the question &ldquo;what do you want to do with your life&rdquo;. Everything since has been the long version
-of the same answer.</p>
-<p>I grew up in Greece and studied in Larisa, building games in student teams that crunched harder than
-any studio I have worked in since. One of them took us to Microsoft&rsquo;s headquarters in Redmond as
-Imagine Cup world finalists — sleep-deprived, slightly feral, and completely convinced.</p>
-<p>The way out of Greece was a game engine. I gave myself a year, worked hundred-hour weeks, and used it
-as the portfolio that got me hired abroad. It worked. Then I never stopped working on it, and twelve
-years later it is still the same codebase.</p>
-<p>Since then: an ambitious PSVR title at Sony that got cancelled, Dirt 5 at Codemasters, two years at
-AMD embedded inside other people&rsquo;s engines making their frames faster, and now graphics and engine
-work at BeamNG.</p>
-<p>What I optimise for is simple enough to write down. Hard work, altruism, and not compromising. I
-would rather build the right thing slowly than the acceptable thing on time. And I value personality
-over skills, because skills can be taught and character cannot.</p>
+			<description><![CDATA[Panos Karabelas: rendering and engine programmer, creator of Spartan Engine, podcast host. Based in Manchester, originally from Greece.]]></description><content type="text/html" mode="escaped"><![CDATA[<p>Playing Doom 3 in 2004 led me to John Carmack and decided my career path.</p>
+<p>I grew up in Greece and studied computer science in Larisa, building games with student teams. One of those projects reached the Microsoft Imagine Cup world finals in Redmond.</p>
+<p>To get hired abroad, I spent a year building a C++ game engine working 100-hour weeks as a portfolio piece. It got me my first industry job, and 12 years later I am still developing the same codebase as Spartan Engine.</p>
+<p>Since then, I worked on an unreleased PSVR title at Sony Interactive Entertainment, shipped Dirt 5 at Codemasters, spent two years at AMD optimizing games for AMD GPUs, and now work as a graphics and engine programmer at BeamNG.</p>
+<p>I value hard work, altruism, and not cutting corners, and I value personality over skills.</p>
 ]]></content>
 		</item>
 		<item>
 			<title>Podcast</title>
 			<link>https://panoskarabelas.com/podcast/</link>
 			<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Panos Karabelas</author><guid>https://panoskarabelas.com/podcast/</guid>
-			<description><![CDATA[Exploring the tech world and beyond. Panos Karabelas sits down with the brightest minds across cutting-edge industries.]]></description><content type="text/html" mode="escaped"><![CDATA[<p>The format is deliberately loose. No sponsor reads, no forced structure, no pretending I already
-understand something I do not. If a conversation is worth ninety minutes it gets ninety minutes, and
-if it is worth twenty it gets twenty.</p>
-<p>If there is someone you think I should be talking to, tell me.</p>
+			<description><![CDATA[Podcast hosted by Panos Karabelas featuring conversations with engineers and creators.]]></description><content type="text/html" mode="escaped"><![CDATA[<p>Unstructured conversations with no sponsors or fixed episode length.</p>
+<p>Guest suggestions are welcome by email.</p>
 ]]></content>
 		</item>
 		<item>
 			<title>Spartan Engine</title>
 			<link>https://panoskarabelas.com/engine/</link>
 			<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Panos Karabelas</author><guid>https://panoskarabelas.com/engine/</guid>
-			<description><![CDATA[Spartan Engine: built solo over twelve years in C++ for AAA-scale worlds — streaming a 33 × 25 km island with 11M+ foliage instances at 200+ km/h, real-time path-traced GI, hardware ray tracing and 200 Hz vehicle physics.]]></description><content type="text/html" mode="escaped"><![CDATA[<h2 id="why-it-exists">Why it exists<a class="anchor" href="#why-it-exists" aria-label="Link to this section"><span aria-hidden="true">#</span></a></h2>
-<p>I had to &ldquo;finish&rdquo; this project inside a year so I could use it as a ticket out of Greece and into a
-studio that would have me. To get there I worked 100-hour weeks. It worked. It also never stopped.</p>
-<p>Twelve years later it is still the same codebase, and I have rewritten almost every system in it
-multiple times. Every single rewrite came out <strong>simpler</strong> than what it replaced. It is the most
-useful thing I have learned from building this.</p>
-<p>It is a personal R&amp;D engine, not a commercial product. No roadmap promises, no support queue. There
-is a destination that gives all of this a purpose — the plan is in the repository if you are curious.</p>
+			<description><![CDATA[Spartan Engine: open-source C++ game engine developed solo over 12 years. Streams a 33 × 25 km island with 11M+ foliage instances at 200+ km/h, real-time path-traced GI, hardware ray tracing, and 200 Hz vehicle physics.]]></description><content type="text/html" mode="escaped"><![CDATA[<h2 id="background">Background<a class="anchor" href="#background" aria-label="Link to this section"><span aria-hidden="true">#</span></a></h2>
+<p>I started Spartan Engine to build a portfolio strong enough to get hired at a game studio abroad. I worked 100-hour weeks for a year to get it to a presentable state, got the job, and kept developing it.</p>
+<p>Twelve years later it is still the same codebase, with most systems rewritten multiple times. Each rewrite ended up simpler than the previous one.</p>
+<p>It is a personal R&amp;D project, not a commercial product, with no fixed roadmap or official support. The long-term plan is documented in the repository.</p>
 ]]></content>
 		</item>
 		<item>
 			<title>Work</title>
 			<link>https://panoskarabelas.com/projects/</link>
 			<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Panos Karabelas</author><guid>https://panoskarabelas.com/projects/</guid>
-			<description><![CDATA[Fifteen years of shipped work: BeamNG, AMD, Codemasters and Sony, plus the solo engine that made all of it possible.]]></description><content type="text/html" mode="escaped"><![CDATA[]]></content>
+			<description><![CDATA[Work history at BeamNG, AMD, Codemasters, and Sony, plus education and earlier projects.]]></description><content type="text/html" mode="escaped"><![CDATA[]]></content>
 		</item>
 	</channel>
 </rss>

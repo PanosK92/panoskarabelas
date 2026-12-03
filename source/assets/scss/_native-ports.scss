@@ -124,15 +124,15 @@
 .port-faq details p { padding-bottom:16px; font-size:13px; line-height:1.7; max-width:none; }
 .port-bottom { display:flex; justify-content:space-between; gap:20px; padding-bottom:36px; font-size:10px; }
 .native-ports { border-top:1px solid var(--c-line); }
-.port-callout { display:grid; grid-template-columns:1.35fr 1fr; background:var(--c-bg-elev); border:1px solid var(--c-line); color:var(--c-text-dim); }
+.port-callout { display:grid; grid-template-columns:1.15fr 1fr; background:var(--c-bg-elev); border:1px solid var(--c-line); color:var(--c-text-dim); }
 .port-callout__image { overflow:hidden; }
 .port-callout__image img { width:100%; height:100%; object-fit:cover; transition:transform .5s; }
 .port-callout:hover img { transform:scale(1.025); }
-.port-callout__body { padding:clamp(26px,4vw,56px); }
-.port-callout h2 { font-size:clamp(30px,3.7vw,52px); letter-spacing:-.05em; font-weight:500; margin:20px 0; }
-.port-callout p { font-size:14px; max-width:40ch; }
-.port-callout .chips { margin-top:24px; }
-.port-callout .text-action { margin-top:28px; }
+.port-callout__body { padding:clamp(20px,2.5vw,32px); }
+.port-callout h2 { font-size:clamp(24px,2.6vw,36px); letter-spacing:-.045em; font-weight:500; margin:10px 0 12px; }
+.port-callout p { font-size:13.5px; max-width:44ch; }
+.port-callout .chips { margin-top:14px; }
+.port-callout .text-action { margin-top:16px; }
 @media (max-width:880px) {
     .port-hero { min-height:0; }
     .port-hero .port-eyebrow { margin-top:28px; }
@@ -180,9 +180,9 @@
 @media (prefers-reduced-motion:reduce) { .port-callout__image img { transition:none; } }
 
 .port-index { display:grid; gap:28px; }
-.ports-method { display:grid; grid-template-columns:1fr 2fr; gap:8%; border-top:1px solid var(--c-line); padding-top:56px; }
-.ports-method h2 { font-size:clamp(28px,3.4vw,44px); font-weight:500; letter-spacing:-.05em; margin-top:18px; }
-.ports-method ul { display:grid; grid-template-columns:1fr 1fr; gap:36px 40px; list-style:none; padding:0; margin:0; }
+.ports-method { display:grid; grid-template-columns:1fr 2fr; gap:6%; border-top:1px solid var(--c-line); padding-top:32px; }
+.ports-method h2 { font-size:clamp(24px,2.8vw,36px); font-weight:500; letter-spacing:-.045em; margin-top:10px; }
+.ports-method ul { display:grid; grid-template-columns:1fr 1fr; gap:24px 32px; list-style:none; padding:0; margin:0; }
 .ports-method li { display:flex; gap:18px; }
 .ports-method li > span { color:var(--c-accent); font-size:11px; padding-top:4px; }
 .ports-method h3 { font-size:17px; font-weight:500; }

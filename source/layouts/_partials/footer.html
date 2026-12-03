@@ -6,7 +6,7 @@
 <footer class="footer">
     <div class="container">
         {{- with $email }}
-        <div class="footer__invitation"><a href="{{ . }}">Let's talk.</a><span aria-hidden="true">↗</span></div>
+        <div class="footer__invitation"><a href="{{ . }}">Email me</a><span aria-hidden="true">↗</span></div>
         {{- end }}
         <div class="footer__grid">
             <div class="footer__col footer__col--brand">
@@ -17,7 +17,7 @@
             </div>
 
             <div class="footer__col">
-                <h2>Site</h2>
+                <h2>Pages</h2>
                 <ul>
                     {{- range .Site.Menus.main }}
                     <li><a href="{{ .URL }}"{{ if hasPrefix .URL "http" }} target="_blank" rel="noopener"{{ end }}>{{ .Name }}</a></li>
@@ -27,7 +27,7 @@
             </div>
 
             <div class="footer__col">
-                <h2>Elsewhere</h2>
+                <h2>Links</h2>
                 <ul>
                     {{- range .Site.Params.socialLinks }}
                     <li>

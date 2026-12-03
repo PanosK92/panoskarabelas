@@ -1,20 +1,20 @@
 +++
 title = "Spartan Engine"
 type = "engine"
-description = "Spartan Engine: built solo over twelve years in C++ for AAA-scale worlds — streaming a 33 × 25 km island with 11M+ foliage instances at 200+ km/h, real-time path-traced GI, hardware ray tracing and 200 Hz vehicle physics."
+description = "Spartan Engine: open-source C++ game engine developed solo over 12 years. Streams a 33 × 25 km island with 11M+ foliage instances at 200+ km/h, real-time path-traced GI, hardware ray tracing, and 200 Hz vehicle physics."
 image = "/media/engine/showcase_ferrari.jpg"
 
 [hero]
-  lead = "Built solo over twelve years, and not your typical open-source engine. Streams a seamless 33 × 25 km island carpeted in 11+ million instanced trees, undergrowth and rocks at 200+ km/h with zero traversal stutters — backed by real-time path tracing, GPU-driven virtualized geometry and 200 Hz vehicle physics."
+  lead = "Open-source C++ game engine developed solo over 12 years. Streams a 33 × 25 km island with 11M+ instanced trees, undergrowth, and rocks at 200+ km/h without traversal stutters, with real-time path tracing, GPU-driven virtualized geometry, and 200 Hz vehicle physics."
 
 [live]
-  title = "Live in your browser"
-  lead = "The engine, compiled to WebAssembly and rendering a photoscanned head on your GPU through WebGPU."
+  title = "WebGPU demo"
+  lead = "Spartan Engine compiled to WebAssembly, rendering a photoscanned head on your GPU via WebGPU."
   src = "/engine/live/"
   poster = "/media/engine/showcase_human_close.jpg"
   alt = "Close-up of a photoscanned head rendered in Spartan Engine"
   caption = "About 60 MB on first load"
-  fallback = "Your browser doesn't expose WebGPU yet, so this is a screenshot. Open the page in a recent Chrome, Edge or Safari to see it live."
+  fallback = "WebGPU is not available in this browser; showing a screenshot instead. Open this page in a recent Chrome, Edge, or Safari to run it live."
 
 [[stats]]
   value = "live-stars"
@@ -22,7 +22,7 @@ image = "/media/engine/showcase_ferrari.jpg"
 
 [[stats]]
   value = "600+"
-  label = "Engineers on Discord"
+  label = "Discord members"
 
 [[stats]]
   value = "272"
@@ -30,21 +30,21 @@ image = "/media/engine/showcase_ferrari.jpg"
 
 [[stats]]
   value = "Free"
-  label = "Until your game earns $1M"
+  label = "Up to $1M revenue"
 
 [principle]
-  title = "Not another demo-room engine"
-  body = "Most open-source engines break down the moment you leave a small test scene. Spartan moves scene management onto the GPU — persistent bindless buffers, virtualized geometry, Hi-Z occlusion culling and async streaming — so full open worlds stay locked at 60+ FPS even at highway speeds. Real-time over baked, dynamic over static, modern over safe."
+  title = "GPU-driven open worlds"
+  body = "Spartan moves scene management onto the GPU using persistent bindless buffers, virtualized geometry, Hi-Z occlusion culling, and asynchronous streaming. This keeps large open worlds at 60+ FPS even at high vehicle speeds, using real-time dynamic lighting instead of baked data."
 
 [[groups]]
-  name = "Open-world scale"
+  name = "Streaming & scale"
   items = [
     "33 × 25 km worlds streamed at 200+ km/h with zero hitching",
     "11M+ instanced trees, scrub and rocks (7.5M+ full-3D trees)",
   ]
 
 [[groups]]
-  name = "Architecture"
+  name = "Rendering pipeline"
   items = [
     "Virtualized geometry with GPU meshlet & Hi-Z culling",
     "Bindless zero-binding draw path, one indirect draw per pass",
@@ -53,12 +53,12 @@ image = "/media/engine/showcase_ferrari.jpg"
 [[groups]]
   name = "Lighting"
   items = [
-    "ReSTIR path-traced GI — no probes, no lightmaps, no bake",
+    "ReSTIR path-traced global illumination (no probes or lightmaps)",
     "Hardware RT reflections & shadows, volumetric clouds & FFT ocean",
   ]
 
 [[groups]]
-  name = "Beyond rendering"
+  name = "Simulation & tools"
   items = [
     "200 Hz Pacejka vehicle dynamics, PhysX physics & live traffic",
     "Editor, Lua 5.4 + visual scripting, game builder, WebGPU & Steam",
@@ -66,28 +66,28 @@ image = "/media/engine/showcase_ferrari.jpg"
 
 [[usedby]]
   name = "Godot Engine"
-  note = "Ships Spartan's temporal anti-aliasing resolve."
+  note = "Uses Spartan's temporal anti-aliasing resolve."
   url = "https://github.com/godotengine/godot/blob/37d51d2cb7f6e47bef8329887e9e1740a914dc4e/servers/rendering/renderer_rd/shaders/effects/taa_resolve.glsl#L2"
 
 [[usedby]]
   name = "S.T.A.L.K.E.R. Anomaly"
-  note = "A rendering addon built on Spartan's source."
+  note = "Rendering addon based on Spartan's source code."
   url = "https://www.moddb.com/mods/stalker-anomaly/addons/screen-space-shaders"
 
 [[usedby]]
-  name = "A published programming book"
-  note = "Jesse Guerrero's beginner book features Spartan's code and community."
+  name = "Programming book (Jesse Guerrero)"
+  note = "Features Spartan's code and community."
   url = "https://www.amazon.com/dp/B0CXG1CMNK"
 
 [[usedby]]
   name = "University of Thessaly"
-  note = "Where it began, as a thesis and portfolio piece."
+  note = "Started here as a university thesis and portfolio project."
   url = "https://en.wikipedia.org/wiki/University_of_Thessaly"
 
 [[gallery]]
   src = "/media/engine/showcase_ferrari.jpg"
   alt = "Ferrari LaFerrari on a mirror-black turntable inside the Maranello Atelier showroom, with ray-traced reflections and architectural lighting"
-  caption = "ferrari_showroom — LaFerrari on a mirror-black turntable inside a dark architectural atelier"
+  caption = "ferrari_showroom — LaFerrari on a reflective turntable with ray-traced reflections"
 
 [[gallery]]
   src = "/media/engine/showcase_island_town.jpg"
@@ -107,12 +107,12 @@ image = "/media/engine/showcase_ferrari.jpg"
 [[gallery]]
   src = "/media/engine/showcase_sponza.jpg"
   alt = "The Sponza atrium with curtains and ivy, lit by path-traced global illumination"
-  caption = "sponza — the classic atrium, no probes and no bake"
+  caption = "sponza — Sponza atrium with path-traced global illumination"
 
 [[gallery]]
   src = "/media/engine/world_dreamcore.jpg"
   alt = "Surreal red-tiled arches, floating planets and glowing portals over a reflective floor at dusk"
-  caption = "dreamcore — surreal arches, glowing portals and reflections"
+  caption = "dreamcore — reflective floor, emissive portals, and geometric arches"
 
 [[gallery]]
   src = "/media/engine/world_roads.jpg"
@@ -125,14 +125,10 @@ image = "/media/engine/showcase_ferrari.jpg"
   caption = "particles — fire, smoke, sparks, snow and fluid splashes on the GPU"
 +++
 
-## Why it exists
+## Background
 
-I had to "finish" this project inside a year so I could use it as a ticket out of Greece and into a
-studio that would have me. To get there I worked 100-hour weeks. It worked. It also never stopped.
+I started Spartan Engine to build a portfolio strong enough to get hired at a game studio abroad. I worked 100-hour weeks for a year to get it to a presentable state, got the job, and kept developing it.
 
-Twelve years later it is still the same codebase, and I have rewritten almost every system in it
-multiple times. Every single rewrite came out **simpler** than what it replaced. It is the most
-useful thing I have learned from building this.
+Twelve years later it is still the same codebase, with most systems rewritten multiple times. Each rewrite ended up simpler than the previous one.
 
-It is a personal R&D engine, not a commercial product. No roadmap promises, no support queue. There
-is a destination that gives all of this a purpose — the plan is in the repository if you are curious.
+It is a personal R&D project, not a commercial product, with no fixed roadmap or official support. The long-term plan is documented in the repository.

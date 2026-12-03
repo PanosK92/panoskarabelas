@@ -141,6 +141,7 @@ galleryLead = "Captured directly from the native Windows build."
   items = [
     { name = "Complete game", desc = "Full SEGA GT 2002 career (38 Official Events, 5 licenses, 29 makers, 148 showroom cars, My Garage, ending), Quick Battle (1–4P split-screen & Watch), Chronicle (66 stages), Gathering (30 challenges), Time Attack with ghosts, and Replay Studio." },
     { name = "9 Xbox Live prize cars", desc = "The 9 cars originally locked behind discontinued Xbox Live competitions (Mustang GT Coupe Concept, Corvette C1, '69 Camaro Z28, Silvia Spec.R S15, Lancer Evo VIII GSR, Alfa Romeo 156 GTA, Mercedes-Benz SSK, Jaguar XKR, and Firebird Trans Am Ram Air) are now purchasable inside their original retail manufacturers by default (toggleable live in the launcher)." },
+    { name = "Online upgrade parts", desc = "Enabled by default (live toggle): rebalances all 7 discontinued Xbox Live upgrade parts alongside the 12 classic Career unlocks across First & Second Season Official Races (with retroactive unlocks for existing saves), replaces placeholder Custom1/Custom2 and Engrish labels with clear motorsport names (GT Spec, Works Spec, Circuit Spec, Stage 1–4, Close-Ratio/Long-Ratio), and rewrites part descriptions." },
     { name = "11 unreleased cars", desc = "Optional toggle unlocking 11 cut cars in the shop (press U / X / Square on the manufacturer list to browse Unreleased & unfinished)." },
     { name = "Handpick opponents", desc = "Optional Gameplay toggle (off by default) turning Quick Battle Single Race into a 6-car grid picker — choose every AI opponent's model, paint color, Light Tuned setup, or Career Garage build with full tuning & cosmetics while driving Car 1 with AT/MT." },
     { name = "Cameras", desc = "Chassis-mounted hood camera added to the camera cycle plus smooth 360° right-stick exterior orbit." },
@@ -166,6 +167,10 @@ galleryLead = "Captured directly from the native Windows build."
   src = "/media/ports/sega-gt-online/handpick-opponents.png"
   alt = "6-car grid picker in Quick Battle Single Race allowing handpicked opponent cars, paint colors, Light Tuned setups, and Career Garage builds"
   caption = "Handpick Single Race Opponents — Optional Gameplay toggle (off by default) letting you pick all 5 AI opponent cars, paint colors, Light Tuned setups, or tuned Career Garage builds in Quick Battle Single Race"
+[[gallery]]
+  src = "/media/ports/sega-gt-online/online-upgrade-parts.png"
+  alt = "Parts Shop showing newly renamed and unlocked upgrades alongside classic tiers"
+  caption = "Online Upgrade Parts & Rebalanced Career — Enabled by default: integrates all 7 Xbox Live upgrade parts progressively across SEGA GT 2002 Official Races with retroactive unlocks, clearer motorsport tier names (GT Spec, Works Spec, Circuit Spec, Stage 1–4), and rewritten descriptions"
 [[gallery]]
   src = "/media/ports/sega-gt-online/unreleased-cars.png"
   alt = "Unreleased & Unfinished maker icon unlocking 11 cut original car models in Car Maker Select"

@@ -10,7 +10,7 @@ heroEyebrow = "PC Recompilation"
 lead = "The complete Xbox game, natively recompiled for Windows & Linux."
 summary = "Original Xbox game logic statically translated to C++, paired with a native Direct3D 12 & Vulkan renderer, frame generation, spatial audio, DualSense & steering wheel support, and System Link multiplayer — all in one self-updating executable for Windows and Linux."
 status = "Complete"
-updated = "3 December 2026"
+updated = "4 December 2026"
 platform = "Windows & Linux"
 origin = "Xbox"
 originalPublisher = "SEGA"
@@ -48,7 +48,8 @@ galleryLead = "Captured directly from the native PC build."
   heading = "Download for Windows & Linux"
   note = "Single standalone binary per platform (sega_gt_online_windows.exe or sega_gt_online_linux) with the launcher, compiled shaders, patched SDL3, and platform runtime bundled inside."
   highlights = [
-    "Windows & Linux: download sega_gt_online_windows.exe on Windows (DX12 & Vulkan, DLSS/FSR/XeSS, 2× Frame Generation) or sega_gt_online_linux on Linux (native Vulkan with full graphics upgrades & 4× AI UI upscaling).",
+    "Windows & Linux: download sega_gt_online_windows.exe on Windows (DX12 & Vulkan, DLSS/FSR/XeSS, 2× Frame Generation) or sega_gt_online_linux on Linux (native Vulkan with full graphics upgrades).",
+    "Optional HD texture pack: grab sega_gt_online_hd_textures.zip and extract textures/ next to the executable to unlock Graphics → HD textures automatically in the launcher.",
     "Self-updating: checks GitHub Releases on launch, downloads new builds with SHA-256 verification, updates in place, and relaunches automatically — grab it once.",
     "Built-in crash reporter: if anything crashes, it saves a crash report and opens a dialog to inspect the dump folder and report it on GitHub.",
     "Bugs or ideas? Open an issue anytime on GitHub Issues with your crash dump or feature suggestion."
@@ -62,7 +63,7 @@ galleryLead = "Captured directly from the native PC build."
   body = "Run the executable and point the launcher to your own legally owned European Sega GT Online ISO. First run validates the disc and prepares a local cache without modifying your ISO."
 [[setup]]
   title = "Configure & play"
-  body = "Pick your resolution, graphics upgrades, controls, or wheel calibration in the launcher and hit Play. Press Ctrl+G anytime in-game to toggle all visual upgrades live."
+  body = "Pick your resolution, graphics upgrades, controls, or wheel calibration in the launcher and hit Play. Want sharper track surfaces and menus? Extract the optional sega_gt_online_hd_textures.zip (textures/ folder) next to the executable and Graphics → HD textures unlocks automatically. Press Ctrl+G anytime in-game to toggle all visual upgrades live."
 
 [[highlights]]
   value = "Win / Linux"
@@ -85,6 +86,7 @@ galleryLead = "Captured directly from the native PC build."
   items = [
     { name = "Enhanced graphics (Ctrl+G)", desc = "Master live toggle comparing the enhanced renderer against untouched original visuals." },
     { name = "PBR & car paint", desc = "Inferred roughness/metalness, clear-coated car paint, per-pixel course lighting, and dynamic headlights." },
+    { name = "HD texture pack (optional)", desc = "Curated bang-for-buck pack focused on the textures you see most — 2K PBR track, showroom & tire materials (albedo, tangent normal, Toksvig ORM) plus 4× remastered title screen, menus, badges & HUD. Compressed in hardware BC7/BC5 and auto-detected by the launcher when textures/ is extracted next to the executable." },
     { name = "Image-based lighting (IBL)", desc = "Live sky & environment cube-map lighting and real-time car reflection updates." },
     { name = "SSAO & indirect bounce", desc = "CORTAO screen-space ambient occlusion with one diffuse indirect light bounce (SSGI)." },
     { name = "Shadows", desc = "Cascaded sun shadow maps, dedicated player-car shadow map, headlight shadows, and screen-space contact shadows." },
@@ -118,7 +120,6 @@ galleryLead = "Captured directly from the native PC build."
     { name = "Aspect ratio", desc = "4:3 original, 16:9 widescreen, and 21:9 ultrawide with automatic HUD and menu anchoring." },
     { name = "Frame rate & V-Sync", desc = "Global limit from 30 to 1000 FPS (or 0 = uncapped) with live V-Sync; simulation stays locked at 60 Hz." },
     { name = "HD fonts", desc = "4× traced and re-rasterized bitmap UI fonts for crisp high-DPI text." },
-    { name = "HD UI textures", desc = "Live-toggleable 4× shape-faithful super-resolution (non-GAN, text-preserving) for menus, badges, logos, panels, and HUD." },
     { name = "Spatial 3D audio", desc = "Native SDL3 audio mixer with HRTF 3D spatialization and Xbox custom soundtrack (MUSIC / ST.DB) support." }
   ]
 
@@ -201,6 +202,9 @@ galleryLead = "Captured directly from the native PC build."
   alt = "Full Greek localization and 4x HD fonts in the SEGA GT 2002 career menu"
   caption = "Greek Localization & 4× HD Fonts — Full Greek language translation added alongside all 6 original European languages, rendered with crisp 4× re-rasterized UI fonts"
 
+[[faq]]
+  question = "How does the optional HD texture pack work?"
+  answer = "Instead of bloating the download with thousands of low-impact textures, the pack takes a curated bang-for-buck approach — upgrading the textures you see constantly (2K PBR track asphalt, curbs, grass, showroom floors/walls, shared car tires, plus 4× remastered title screen, menus, badges, and UI) in hardware BC7/BC5 DDS. Extract the textures/ folder next to the executable and the launcher automatically detects and enables Graphics → HD textures (otherwise it stays greyed out)."
 [[faq]]
   question = "Are any original game files included?"
   answer = "No. You must supply your own legally owned European Sega GT Online Xbox ISO. Zero copyrighted game assets are distributed."

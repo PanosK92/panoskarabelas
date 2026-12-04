@@ -259,6 +259,11 @@
                     </div>
                     
                     <div class="port-specs__row">
+                        <dt>HD texture pack (optional)</dt>
+                        <dd>Curated bang-for-buck pack focused on the textures you see most — 2K PBR track, showroom &amp; tire materials (albedo, tangent normal, Toksvig ORM) plus 4× remastered title screen, menus, badges &amp; HUD. Compressed in hardware BC7/BC5 and auto-detected by the launcher when textures/ is extracted next to the executable.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
                         <dt>Image-based lighting (IBL)</dt>
                         <dd>Live sky &amp; environment cube-map lighting and real-time car reflection updates.</dd>
                     </div>
@@ -461,11 +466,6 @@
                     <div class="port-specs__row">
                         <dt>HD fonts</dt>
                         <dd>4× traced and re-rasterized bitmap UI fonts for crisp high-DPI text.</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>HD UI textures</dt>
-                        <dd>Live-toggleable 4× shape-faithful super-resolution (non-GAN, text-preserving) for menus, badges, logos, panels, and HUD.</dd>
                     </div>
                     
                     <div class="port-specs__row">
@@ -746,19 +746,19 @@
             
             
             <ul class="port-feature__points port-release__notes">
-                <li>Windows &amp; Linux: download sega_gt_online_windows.exe on Windows (DX12 &amp; Vulkan, DLSS/FSR/XeSS, 2× Frame Generation) or sega_gt_online_linux on Linux (native Vulkan with full graphics upgrades &amp; 4× AI UI upscaling).</li><li>Self-updating: checks GitHub Releases on launch, downloads new builds with SHA-256 verification, updates in place, and relaunches automatically — grab it once.</li><li>Built-in crash reporter: if anything crashes, it saves a crash report and opens a dialog to inspect the dump folder and report it on GitHub.</li><li>Bugs or ideas? Open an issue anytime on GitHub Issues with your crash dump or feature suggestion.</li>
+                <li>Windows &amp; Linux: download sega_gt_online_windows.exe on Windows (DX12 &amp; Vulkan, DLSS/FSR/XeSS, 2× Frame Generation) or sega_gt_online_linux on Linux (native Vulkan with full graphics upgrades).</li><li>Optional HD texture pack: grab sega_gt_online_hd_textures.zip and extract textures/ next to the executable to unlock Graphics → HD textures automatically in the launcher.</li><li>Self-updating: checks GitHub Releases on launch, downloads new builds with SHA-256 verification, updates in place, and relaunches automatically — grab it once.</li><li>Built-in crash reporter: if anything crashes, it saves a crash report and opens a dialog to inspect the dump folder and report it on GitHub.</li><li>Bugs or ideas? Open an issue anytime on GitHub Issues with your crash dump or feature suggestion.</li>
             </ul>
             
             <p class="port-release__requirement">Windows 10/11 (x64, DX12/Vulkan) or Linux (x64, Vulkan) · Your own legally owned European Xbox ISO required</p>
         </div>
-        <div class="port-setup"><h3>How to run it</h3><ol><li><span class="mono">01</span><div><h4>Download once</h4><p>Grab sega_gt_online_windows.exe (Windows) or sega_gt_online_linux (Linux, then chmod &#43;x sega_gt_online_linux) from GitHub Releases and place it in any writable folder. No installer or extra DLLs needed — future updates install themselves.</p></div></li><li><span class="mono">02</span><div><h4>Select your European Xbox ISO</h4><p>Run the executable and point the launcher to your own legally owned European Sega GT Online ISO. First run validates the disc and prepares a local cache without modifying your ISO.</p></div></li><li><span class="mono">03</span><div><h4>Configure &amp; play</h4><p>Pick your resolution, graphics upgrades, controls, or wheel calibration in the launcher and hit Play. Press Ctrl&#43;G anytime in-game to toggle all visual upgrades live.</p></div></li></ol></div>
+        <div class="port-setup"><h3>How to run it</h3><ol><li><span class="mono">01</span><div><h4>Download once</h4><p>Grab sega_gt_online_windows.exe (Windows) or sega_gt_online_linux (Linux, then chmod &#43;x sega_gt_online_linux) from GitHub Releases and place it in any writable folder. No installer or extra DLLs needed — future updates install themselves.</p></div></li><li><span class="mono">02</span><div><h4>Select your European Xbox ISO</h4><p>Run the executable and point the launcher to your own legally owned European Sega GT Online ISO. First run validates the disc and prepares a local cache without modifying your ISO.</p></div></li><li><span class="mono">03</span><div><h4>Configure &amp; play</h4><p>Pick your resolution, graphics upgrades, controls, or wheel calibration in the launcher and hit Play. Want sharper track surfaces and menus? Extract the optional sega_gt_online_hd_textures.zip (textures/ folder) next to the executable and Graphics → HD textures unlocks automatically. Press Ctrl&#43;G anytime in-game to toggle all visual upgrades live.</p></div></li></ol></div>
         <aside class="port-legal" aria-label="Legal notice">
             <p class="port-eyebrow mono">Legal notice</p>
             <p>This project does not include Sega GT Online, any disc image, or any original game files, artwork, or audio. It provides only standalone Windows and Linux executables — an unofficial, non-commercial tool that lets you run your own legally owned European Xbox copy on PC. Not affiliated with or endorsed by SEGA or WOW Entertainment; all original trademarks and assets belong to their respective owners.</p>
         </aside>
     </section>
     
-    <section class="container port-faq" id="faq"><div class="port-faq__head"><p class="port-eyebrow mono">Questions</p><h2>FAQ</h2></div><div class="port-faq__grid"><details><summary>Are any original game files included?<span aria-hidden="true">+</span></summary><p>No. You must supply your own legally owned European Sega GT Online Xbox ISO. Zero copyrighted game assets are distributed.</p></details><details><summary>How do updates work?<span aria-hidden="true">+</span></summary><p>Both Windows and Linux binaries are self-updating. On launch they check GitHub Releases, prompt if a newer version is available, download and SHA-256 verify the matching build, replace the binary in place, and relaunch automatically.</p></details><details><summary>What if the game crashes or I find a bug?<span aria-hidden="true">+</span></summary><p>If it crashes, a crash dialog lets you open the crash dump folder and jump straight to GitHub Issues. Attach the dump/report files — or open an issue anytime for bugs and feature suggestions.</p></details><details><summary>Does multiplayer work?<span aria-hidden="true">+</span></summary><p>Yes. Add peer IPv4 addresses under Online &gt; System Link peers in the launcher (or point to a room directory server) to race up to 6 PCs over UDP port 37680.</p></details></div></section>
+    <section class="container port-faq" id="faq"><div class="port-faq__head"><p class="port-eyebrow mono">Questions</p><h2>FAQ</h2></div><div class="port-faq__grid"><details><summary>How does the optional HD texture pack work?<span aria-hidden="true">+</span></summary><p>Instead of bloating the download with thousands of low-impact textures, the pack takes a curated bang-for-buck approach — upgrading the textures you see constantly (2K PBR track asphalt, curbs, grass, showroom floors/walls, shared car tires, plus 4× remastered title screen, menus, badges, and UI) in hardware BC7/BC5 DDS. Extract the textures/ folder next to the executable and the launcher automatically detects and enables Graphics → HD textures (otherwise it stays greyed out).</p></details><details><summary>Are any original game files included?<span aria-hidden="true">+</span></summary><p>No. You must supply your own legally owned European Sega GT Online Xbox ISO. Zero copyrighted game assets are distributed.</p></details><details><summary>How do updates work?<span aria-hidden="true">+</span></summary><p>Both Windows and Linux binaries are self-updating. On launch they check GitHub Releases, prompt if a newer version is available, download and SHA-256 verify the matching build, replace the binary in place, and relaunch automatically.</p></details><details><summary>What if the game crashes or I find a bug?<span aria-hidden="true">+</span></summary><p>If it crashes, a crash dialog lets you open the crash dump folder and jump straight to GitHub Issues. Attach the dump/report files — or open an issue anytime for bugs and feature suggestions.</p></details><details><summary>Does multiplayer work?<span aria-hidden="true">+</span></summary><p>Yes. Add peer IPv4 addresses under Online &gt; System Link peers in the launcher (or point to a room directory server) to race up to 6 PCs over UDP port 37680.</p></details></div></section>
     
     <div class="container port-bottom mono"><a href="/ports/">← All recompilations</a><span>Unofficial project / Original game by SEGA</span></div>
 </article>

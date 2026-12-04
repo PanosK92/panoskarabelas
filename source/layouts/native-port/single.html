@@ -85,6 +85,7 @@
             <p>{{ $p.release.note }}</p>
             <div class="btn-row port-release__actions">
                 {{ if $p.release.url }}<a class="btn btn--primary" href="{{ $p.release.url }}" target="_blank" rel="noopener">{{ $p.release.buttonLabel | default "Download on GitHub Releases" }} ↗</a>{{ else }}<p class="port-release__status mono"><i class="live-dot" aria-hidden="true"></i> {{ $p.release.label }}</p>{{ end }}
+                {{ with $p.release.hdTexturesUrl }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener">{{ $p.release.hdTexturesLabel | default "Download HD Texture Pack" }} ↗</a>{{ end }}
                 {{ with $p.release.issues }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener">Report bug / suggest feature ↗</a>{{ end }}
             </div>
             {{ with $p.release.version }}<p class="mono port-release__meta">Version {{ . }}{{ with $p.release.size }} · {{ . }}{{ end }}</p>{{ end }}

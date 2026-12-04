@@ -4,7 +4,7 @@
     <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sega GT Online · Panos Karabelas</title>
-<meta name="description" content="Sega GT Online for Windows &amp; Linux: a complete standalone PC recompilation with native Direct3D 12 &amp; Vulkan rendering, PBR, IBL, CORTAO SSAO &#43; indirect bounce, HDR, DLSS/FSR/XeSS, …">
+<meta name="description" content="Sega GT Online for Windows &amp; Linux: standalone native PC recompilation with Direct3D 12 &amp; Vulkan rendering, PBR, HDR, DLSS/FSR/XeSS, frame generation, optional HD texture pack, …">
 <meta name="author" content="Panos Karabelas">
 <meta name="theme-color" content="#10110f">
 <link rel="canonical" href="https://panoskarabelas.com/ports/sega-gt-online/">
@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="Panos Karabelas">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Sega GT Online · Panos Karabelas">
-<meta property="og:description" content="Sega GT Online for Windows &amp; Linux: a complete standalone PC recompilation with native Direct3D 12 &amp; Vulkan rendering, PBR, IBL, CORTAO SSAO &#43; indirect bounce, HDR, DLSS/FSR/XeSS, …">
+<meta property="og:description" content="Sega GT Online for Windows &amp; Linux: standalone native PC recompilation with Direct3D 12 &amp; Vulkan rendering, PBR, HDR, DLSS/FSR/XeSS, frame generation, optional HD texture pack, …">
 <meta property="og:url" content="https://panoskarabelas.com/ports/sega-gt-online/">
 <meta property="og:image" content="https://panoskarabelas.com/media/ports/sega-gt-online/compare-showroom-on_hu_71a10005c52fbd89.jpg">
 <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Sega GT Online · Panos Karabelas">
-<meta name="twitter:description" content="Sega GT Online for Windows &amp; Linux: a complete standalone PC recompilation with native Direct3D 12 &amp; Vulkan rendering, PBR, IBL, CORTAO SSAO &#43; indirect bounce, HDR, DLSS/FSR/XeSS, …">
+<meta name="twitter:description" content="Sega GT Online for Windows &amp; Linux: standalone native PC recompilation with Direct3D 12 &amp; Vulkan rendering, PBR, HDR, DLSS/FSR/XeSS, frame generation, optional HD texture pack, …">
 <meta name="twitter:creator" content="@panoskarabelas">
 <meta name="twitter:image" content="https://panoskarabelas.com/media/ports/sega-gt-online/compare-showroom-on_hu_71a10005c52fbd89.jpg">
 
@@ -209,7 +209,7 @@
             <p class="port-eyebrow mono">PC Recompilation <span>Xbox → Windows &amp; Linux</span></p>
             <h1 id="port-title"><span>SEGA GT</span><span>ONLINE<span class="port-period">.</span></span></h1>
             <p class="port-hero__lead">The complete Xbox game, natively recompiled for Windows &amp; Linux.</p>
-            <p class="port-hero__summary">Original Xbox game logic statically translated to C&#43;&#43;, paired with a native Direct3D 12 &amp; Vulkan renderer, frame generation, spatial audio, DualSense &amp; steering wheel support, and System Link multiplayer — all in one self-updating executable for Windows and Linux.</p>
+            <p class="port-hero__summary">Original Xbox game logic statically recompiled into C&#43;&#43;, paired with a native Direct3D 12 &amp; Vulkan renderer, frame generation, spatial audio, DualSense &amp; wheel support, and System Link — all in one self-updating executable.</p>
             <div class="btn-row port-hero__actions">
                 <a class="btn btn--primary" href="https://github.com/PanosK92/sega_gt_online_recompilation/releases/latest" target="_blank" rel="noopener">Download latest release <span aria-hidden="true">↗</span></a>
                 <a class="port-inline" href="https://github.com/PanosK92/sega_gt_online_recompilation" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
@@ -230,7 +230,7 @@
     <section class="container port-intro" id="improvements">
         <div class="port-editorial">
             <div><p class="port-eyebrow mono">How it works</p><h2>Original game logic, native PC hardware</h2></div>
-            <div class="port-intro__copy"><p>The original European Xbox executable is statically translated ahead of time into C&#43;&#43; and compiled into a native Windows or Linux binary. Keeping the original instructions preserves exact handling, physics, AI, rules, menus, and career progression at negligible CPU cost.</p><p>Everything else runs natively on SDL3: Direct3D 12 &amp; Vulkan rendering, PBR lighting and post-processing, spatial 3D audio, DualSense &amp; sim-wheel input, local saves, and System Link networking. Everything ships inside one self-updating standalone binary per platform — grab it once and point it at your own European ISO.</p></div>
+            <div class="port-intro__copy"><p>The original European Xbox executable is statically translated into C&#43;&#43; and compiled natively for Windows and Linux, keeping exact physics, AI, rules, menus, and career progression.</p><p>Everything else runs natively on SDL3: Direct3D 12 &amp; Vulkan rendering, modern lighting and post-processing, HRTF 3D audio, DualSense &amp; wheel input, local saves, and System Link. Everything ships in one self-updating binary — point it at your own European ISO and play.</p></div>
         </div>
     </section>
     <section class="container port-features" id="features" aria-label="Features">
@@ -240,7 +240,7 @@
                 <div class="port-feature__rail mono"><span>01</span><span>Graphics</span></div>
                 <div class="port-feature__title">
                     <h2>Modern renderer, every effect optional</h2>
-                    <p class="port-feature__lead">Native Direct3D 12 and Vulkan replacement for Xbox Direct3D 8. Toggle individual effects in the launcher or press Ctrl&#43;G mid-game to compare instantly against the original look.</p>
+                    <p class="port-feature__lead">Native Direct3D 12 and Vulkan replacement for Xbox Direct3D 8. Toggle individual effects in the launcher or press Ctrl&#43;G mid-game.</p>
                 </div>
             </header>
             <div class="port-feature__body">
@@ -250,62 +250,32 @@
                     
                     <div class="port-specs__row">
                         <dt>Enhanced graphics (Ctrl&#43;G)</dt>
-                        <dd>Master live toggle comparing the enhanced renderer against untouched original visuals.</dd>
+                        <dd>Live toggle comparing enhanced visuals against the untouched original look.</dd>
                     </div>
                     
                     <div class="port-specs__row">
-                        <dt>PBR &amp; car paint</dt>
-                        <dd>Inferred roughness/metalness, clear-coated car paint, per-pixel course lighting, and dynamic headlights.</dd>
+                        <dt>PBR &amp; lighting</dt>
+                        <dd>Clear-coat car paint, inferred PBR materials, per-pixel track lighting, dynamic headlights, and live IBL.</dd>
                     </div>
                     
                     <div class="port-specs__row">
-                        <dt>HD texture pack (optional)</dt>
-                        <dd>Curated bang-for-buck pack focused on the textures you see most — 2K PBR track, showroom &amp; tire materials (albedo, tangent normal, Toksvig ORM) plus 4× remastered title screen, menus, badges &amp; HUD. Compressed in hardware BC7/BC5 and auto-detected by the launcher when textures/ is extracted next to the executable.</dd>
+                        <dt>AO &amp; indirect bounce</dt>
+                        <dd>CORTAO ambient occlusion with one diffuse indirect light bounce (SSGI).</dd>
                     </div>
                     
                     <div class="port-specs__row">
-                        <dt>Image-based lighting (IBL)</dt>
-                        <dd>Live sky &amp; environment cube-map lighting and real-time car reflection updates.</dd>
+                        <dt>Shadows &amp; SSR</dt>
+                        <dd>Cascaded sun shadows, player-car shadow map, headlight shadows, contact shadows, and screen-space reflections.</dd>
                     </div>
                     
                     <div class="port-specs__row">
-                        <dt>SSAO &amp; indirect bounce</dt>
-                        <dd>CORTAO screen-space ambient occlusion with one diffuse indirect light bounce (SSGI).</dd>
+                        <dt>Post-processing</dt>
+                        <dd>Volumetric sun shafts, 16-bit HDR &#43; GT7 tone mapping, auto-exposure, bloom, radial wheel motion blur, optical bokeh DoF, and FidelityFX CAS.</dd>
                     </div>
                     
                     <div class="port-specs__row">
-                        <dt>Shadows</dt>
-                        <dd>Cascaded sun shadow maps, dedicated player-car shadow map, headlight shadows, and screen-space contact shadows.</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>Reflections (SSR)</dt>
-                        <dd>Live car environment reflections plus screen-space reflections of track scenery and nearby cars.</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>Volumetric sun shafts</dt>
-                        <dd>Filtered, shadowed volumetric sunlight shafts during races.</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>HDR &amp; GT7 tone mapping</dt>
-                        <dd>16-bit linear HDR rendering &amp; Windows HDR output, Gran Turismo 7 highlight roll-off curve, and percentile auto-exposure.</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>Bloom &amp; motion blur</dt>
-                        <dd>Multiscale glow on headlights/highlights plus depth-aware camera/car motion blur and curved radial wheel motion blur around each spinning wheel&#39;s 3D hub (keeping tires, fenders, calipers, and HUD sharp).</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>Depth of field</dt>
-                        <dd>5-pass linear-HDR optical circular bokeh DoF across the whole game, automatically focused on your car with a wide focal range, halo-free car silhouettes, and a live graphics toggle.</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>Sharpening &amp; filtering</dt>
-                        <dd>AMD FidelityFX CAS sharpening, 16× anisotropic filtering on 3D surfaces, and smooth UI filtering.</dd>
+                        <dt>Filtering</dt>
+                        <dd>16× anisotropic filtering on 3D surfaces and smooth UI filtering.</dd>
                     </div>
                     
                 </dl>
@@ -319,15 +289,15 @@
                         <p>Drag the divider (or use arrow keys when focused) to compare original Xbox visuals against the enhanced PC renderer.</p>
                     </div>
                     <div class="port-comparisons__grid"><figure class="port-comparison">
-    <h4>Car showroom — true paint color, clear-coat PBR &amp; IBL</h4>
-    <div class="compare" tabindex="0" role="slider" aria-label="Car showroom — true paint color, clear-coat PBR &amp; IBL: compare original (ctrl&#43;g off) and enhanced (ctrl&#43;g on)" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% original (ctrl&#43;g off), 50% enhanced (ctrl&#43;g on)" data-before-label="original (ctrl&#43;g off)" data-after-label="enhanced (ctrl&#43;g on)">
+    <h4>Car showroom — PBR paint &amp; reflections</h4>
+    <div class="compare" tabindex="0" role="slider" aria-label="Car showroom — PBR paint &amp; reflections: compare original (ctrl&#43;g off) and enhanced (ctrl&#43;g on)" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% original (ctrl&#43;g off), 50% enhanced (ctrl&#43;g on)" data-before-label="original (ctrl&#43;g off)" data-after-label="enhanced (ctrl&#43;g on)">
         <img
     src="/media/ports/sega-gt-online/compare-showroom-off_hu_cf0f30f83d3c5f41.webp"
     srcset="/media/ports/sega-gt-online/compare-showroom-off_hu_3785a6b33ed55904.webp 640w, /media/ports/sega-gt-online/compare-showroom-off_hu_1e70d6af2723bdec.webp 1280w, /media/ports/sega-gt-online/compare-showroom-off_hu_cf0f30f83d3c5f41.webp 1920w"
     sizes="(max-width: 760px) 100vw, 960px"
     width="1920"
     height="1080"
-    alt="Car showroom — true paint color, clear-coat PBR &amp; IBL, original (ctrl&#43;g off)"
+    alt="Car showroom — PBR paint &amp; reflections, original (ctrl&#43;g off)"
     loading="lazy"
     decoding="async"
     fetchpriority="auto"
@@ -338,7 +308,7 @@
     sizes="(max-width: 760px) 100vw, 960px"
     width="1920"
     height="1080"
-    alt="Car showroom — true paint color, clear-coat PBR &amp; IBL, enhanced (ctrl&#43;g on)"
+    alt="Car showroom — PBR paint &amp; reflections, enhanced (ctrl&#43;g on)"
     loading="lazy"
     decoding="async"
     fetchpriority="auto"
@@ -346,18 +316,18 @@
         <div class="compare__handle" aria-hidden="true"><span class="compare__grip"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 8-4 4 4 4"/><path d="m15 8 4 4-4 4"/></svg></span></div>
         <span class="compare__tag compare__tag--before">Original (Ctrl&#43;G off)</span><span class="compare__tag compare__tag--after">Enhanced (Ctrl&#43;G on)</span>
     </div>
-    <figcaption>Mitsubishi Lancer Evolution VI in the showroom (Ctrl&#43;G off vs on): look at the selected violet-blue swatch on the left — the original renderer washes the car out into dull slate-teal, while our PBR renderer restores its true intended metallic paint color alongside clear-coat highlights, live IBL, CORTAO ambient occlusion with indirect bounce, and grounded floor reflections.</figcaption>
+    <figcaption>Mitsubishi Lancer Evolution VI (Ctrl&#43;G off vs on): restores true metallic paint color with clear-coat PBR, live IBL, CORTAO ambient occlusion, and grounded floor reflections.</figcaption>
 </figure>
 <figure class="port-comparison">
-    <h4>Starting grid — volumetric sun shafts, cascaded shadows &amp; GT7 tone mapping</h4>
-    <div class="compare" tabindex="0" role="slider" aria-label="Starting grid — volumetric sun shafts, cascaded shadows &amp; GT7 tone mapping: compare original (ctrl&#43;g off) and enhanced (ctrl&#43;g on)" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% original (ctrl&#43;g off), 50% enhanced (ctrl&#43;g on)" data-before-label="original (ctrl&#43;g off)" data-after-label="enhanced (ctrl&#43;g on)">
+    <h4>In-game — sun shafts, shadows &amp; tone mapping</h4>
+    <div class="compare" tabindex="0" role="slider" aria-label="In-game — sun shafts, shadows &amp; tone mapping: compare original (ctrl&#43;g off) and enhanced (ctrl&#43;g on)" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% original (ctrl&#43;g off), 50% enhanced (ctrl&#43;g on)" data-before-label="original (ctrl&#43;g off)" data-after-label="enhanced (ctrl&#43;g on)">
         <img
     src="/media/ports/sega-gt-online/compare-race-off_hu_96710d00616b652.webp"
     srcset="/media/ports/sega-gt-online/compare-race-off_hu_c8f51bca49a7e97a.webp 640w, /media/ports/sega-gt-online/compare-race-off_hu_796171ccd00cd76d.webp 1280w, /media/ports/sega-gt-online/compare-race-off_hu_96710d00616b652.webp 1920w"
     sizes="(max-width: 760px) 100vw, 960px"
     width="1920"
     height="1080"
-    alt="Starting grid — volumetric sun shafts, cascaded shadows &amp; GT7 tone mapping, original (ctrl&#43;g off)"
+    alt="In-game — sun shafts, shadows &amp; tone mapping, original (ctrl&#43;g off)"
     loading="lazy"
     decoding="async"
     fetchpriority="auto"
@@ -368,7 +338,7 @@
     sizes="(max-width: 760px) 100vw, 960px"
     width="1920"
     height="1080"
-    alt="Starting grid — volumetric sun shafts, cascaded shadows &amp; GT7 tone mapping, enhanced (ctrl&#43;g on)"
+    alt="In-game — sun shafts, shadows &amp; tone mapping, enhanced (ctrl&#43;g on)"
     loading="lazy"
     decoding="async"
     fetchpriority="auto"
@@ -376,18 +346,18 @@
         <div class="compare__handle" aria-hidden="true"><span class="compare__grip"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 8-4 4 4 4"/><path d="m15 8 4 4-4 4"/></svg></span></div>
         <span class="compare__tag compare__tag--before">Original (Ctrl&#43;G off)</span><span class="compare__tag compare__tag--after">Enhanced (Ctrl&#43;G on)</span>
     </div>
-    <figcaption>Toyota Celica 1600GT on the starting grid (Ctrl&#43;G off vs on): volumetric sunset sun shafts, full-track cascaded sun shadows, PBR car paint &amp; chrome reflections, and GT7 highlight roll-off.</figcaption>
+    <figcaption>Toyota Celica 1600GT (Ctrl&#43;G off vs on): volumetric sun shafts, cascaded track and car shadows, PBR materials, and GT7 tone mapping.</figcaption>
 </figure>
 <figure class="port-comparison">
-    <h4>Depth of field — optical circular bokeh</h4>
-    <div class="compare" tabindex="0" role="slider" aria-label="Depth of field — optical circular bokeh: compare original and optical bokeh dof" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% original, 50% optical bokeh dof" data-before-label="original" data-after-label="optical bokeh dof">
+    <h4>Depth of field</h4>
+    <div class="compare" tabindex="0" role="slider" aria-label="Depth of field: compare original and depth of field" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% original, 50% depth of field" data-before-label="original" data-after-label="depth of field">
         <img
     src="/media/ports/sega-gt-online/compare-dof-off_hu_4cc6072eb0e2eae.webp"
     srcset="/media/ports/sega-gt-online/compare-dof-off_hu_7cf39cbee4173be1.webp 640w, /media/ports/sega-gt-online/compare-dof-off_hu_204cdf9e021a696d.webp 1280w, /media/ports/sega-gt-online/compare-dof-off_hu_4cc6072eb0e2eae.webp 1920w"
     sizes="(max-width: 760px) 100vw, 960px"
     width="1920"
     height="1080"
-    alt="Depth of field — optical circular bokeh, original"
+    alt="Depth of field, original"
     loading="lazy"
     decoding="async"
     fetchpriority="auto"
@@ -398,15 +368,15 @@
     sizes="(max-width: 760px) 100vw, 960px"
     width="1920"
     height="1080"
-    alt="Depth of field — optical circular bokeh, optical bokeh dof"
+    alt="Depth of field, depth of field"
     loading="lazy"
     decoding="async"
     fetchpriority="auto"
     ></div>
         <div class="compare__handle" aria-hidden="true"><span class="compare__grip"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 8-4 4 4 4"/><path d="m15 8 4 4-4 4"/></svg></span></div>
-        <span class="compare__tag compare__tag--before">Original</span><span class="compare__tag compare__tag--after">Optical bokeh DoF</span>
+        <span class="compare__tag compare__tag--before">Original</span><span class="compare__tag compare__tag--after">Depth of field</span>
     </div>
-    <figcaption>Buffalo Hill (depth of field off vs on): 5-pass linear-HDR thin-lens circular bokeh focused on your car across the whole game, with a wide focal range that keeps the cars and surrounding track tack-sharp while smoothly defocusing foreground edges and distant scenery with zero silhouette halos.</figcaption>
+    <figcaption>Buffalo Hill (off vs on): linear-HDR circular bokeh focused on your car, keeping nearby cars and track sharp while softly blurring the background.</figcaption>
 </figure>
 </div>
                     <p class="port-note">Still SDR captures cannot show 16-bit HDR headroom or motion blur in motion.</p>
@@ -415,11 +385,57 @@
             </div>
         </article>
         
+        <article class="port-feature" id="hd-textures">
+            <header class="port-feature__head">
+                <div class="port-feature__rail mono"><span>02</span><span>HD Texture Pack</span></div>
+                <div class="port-feature__title">
+                    <h2>Optional 2K PBR surfaces &amp; 4× UI</h2>
+                    <p class="port-feature__lead">Curated optional download upgrading the textures you see most — rebuilt with full PBR maps for 3D surfaces and 4× remastered UI artwork, compressed in hardware BC7/BC5.</p>
+                </div>
+            </header>
+            <div class="port-feature__body">
+                <a class="port-feature__image gallery-zoom" href="/media/ports/sega-gt-online/hd-textures-showcase.png" data-gallery-image data-caption="HD Texture Pack / Optional 2K PBR surfaces &amp; 4× UI" aria-label="Enlarge screenshot"><img
+    src="/media/ports/sega-gt-online/hd-textures-showcase_hu_bf0fb47c761a1292.webp"
+    srcset="/media/ports/sega-gt-online/hd-textures-showcase_hu_bf0fb47c761a1292.webp 640w"
+    sizes="(max-width: 760px) 100vw, 960px"
+    width="640"
+    height="640"
+    alt="Remastered 4x UI panels, logos, and license badges from the optional HD texture pack"
+    loading="lazy"
+    decoding="async"
+    fetchpriority="auto"
+    ><span class="gallery-zoom__icon" aria-hidden="true">↗</span></a>
+                
+                <dl class="port-specs port-specs--hd-textures">
+                    
+                    <div class="port-specs__row">
+                        <dt>2K PBR 3D surfaces</dt>
+                        <dd>Roads, curbs, grass, gravel, snow, showroom, garage, and shared car tires rebuilt with albedo, tangent normal, and roughness/metalness (ORM) maps.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>4× remastered UI</dt>
+                        <dd>Title screen, menus, buttons, license badges, logos, and HUD panels upscaled cleanly for high-DPI displays.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>Auto-detected</dt>
+                        <dd>Extract textures/ from sega_gt_online_hd_textures.zip next to the executable and Graphics → HD textures unlocks automatically.</dd>
+                    </div>
+                    
+                </dl>
+                
+                
+                
+                
+            </div>
+        </article>
+        
         <article class="port-feature">
             <header class="port-feature__head">
-                <div class="port-feature__rail mono"><span>02</span><span>Display &amp; Audio</span></div>
+                <div class="port-feature__rail mono"><span>03</span><span>Display &amp; Audio</span></div>
                 <div class="port-feature__title">
-                    <h2>Display modes, upscaling, frame generation &amp; 3D sound</h2>
+                    <h2>Upscaling, frame generation &amp; 3D sound</h2>
                     
                 </div>
             </header>
@@ -429,48 +445,23 @@
                 <dl class="port-specs">
                     
                     <div class="port-specs__row">
-                        <dt>Graphics API</dt>
-                        <dd>Direct3D 12 (default) or Vulkan.</dd>
+                        <dt>Graphics API &amp; display</dt>
+                        <dd>Direct3D 12 (default) or Vulkan; Windowed, Borderless, or Fullscreen (Alt&#43;Enter).</dd>
                     </div>
                     
                     <div class="port-specs__row">
-                        <dt>Display modes</dt>
-                        <dd>Windowed, Borderless Windowed, and Fullscreen — switchable live in the launcher or toggled anytime with Alt&#43;Enter.</dd>
+                        <dt>Scale &amp; upscaling</dt>
+                        <dd>Up to 12× render scale (7680×5760), 1×–8× mirror scale, DLSS/DLAA, FSR, XeSS, and 2× Frame Generation (DX12).</dd>
                     </div>
                     
                     <div class="port-specs__row">
-                        <dt>Render &amp; mirror scale</dt>
-                        <dd>Scale 3D rendering up to 12× (7680×5760) plus independent 1×–8× rear-view mirror scaling.</dd>
+                        <dt>Aspect &amp; frame rate</dt>
+                        <dd>4:3, 16:9, or 21:9 with auto-anchored HUD; 30–1000 FPS cap (or uncapped) while physics stay at 60 Hz.</dd>
                     </div>
                     
                     <div class="port-specs__row">
-                        <dt>Upscalers</dt>
-                        <dd>NVIDIA DLSS / DLAA, AMD FSR, and Intel XeSS on Direct3D 12 (Quality–Ultra Performance / Native).</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>Frame generation</dt>
-                        <dd>Vendor-agnostic 2× FPS doubling on Direct3D 12 across NVIDIA, AMD, and Intel GPUs with HUD-less separation.</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>Aspect ratio</dt>
-                        <dd>4:3 original, 16:9 widescreen, and 21:9 ultrawide with automatic HUD and menu anchoring.</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>Frame rate &amp; V-Sync</dt>
-                        <dd>Global limit from 30 to 1000 FPS (or 0 = uncapped) with live V-Sync; simulation stays locked at 60 Hz.</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>HD fonts</dt>
-                        <dd>4× traced and re-rasterized bitmap UI fonts for crisp high-DPI text.</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>Spatial 3D audio</dt>
-                        <dd>Native SDL3 audio mixer with HRTF 3D spatialization and Xbox custom soundtrack (MUSIC / ST.DB) support.</dd>
+                        <dt>Fonts &amp; audio</dt>
+                        <dd>4× re-rasterized HD bitmap fonts, HRTF 3D spatial audio, and Xbox custom soundtrack (MUSIC / ST.DB) support.</dd>
                     </div>
                     
                 </dl>
@@ -483,7 +474,7 @@
         
         <article class="port-feature" id="input">
             <header class="port-feature__head">
-                <div class="port-feature__rail mono"><span>03</span><span>Controls</span></div>
+                <div class="port-feature__rail mono"><span>04</span><span>Controls</span></div>
                 <div class="port-feature__title">
                     <h2>DualSense, steering wheels &amp; modern layouts</h2>
                     
@@ -495,28 +486,18 @@
                 <dl class="port-specs port-specs--input">
                     
                     <div class="port-specs__row">
-                        <dt>Modern controls</dt>
-                        <dd>Gran Turismo 7-style gamepad layout (RT gas, LT brake/auto-reverse, quick camera &amp; shifting) or classic Xbox layout.</dd>
+                        <dt>Modern &amp; classic layouts</dt>
+                        <dd>GT7-style triggers and shifting or classic Xbox controls.</dd>
                     </div>
                     
                     <div class="port-specs__row">
                         <dt>PS5 DualSense</dt>
-                        <dd>Adaptive trigger throttle/brake resistance, grip-loss trigger pulses, enhanced haptics, and PlayStation glass button icons.</dd>
+                        <dd>Adaptive trigger resistance, grip-loss pulses, enhanced haptics, and PlayStation prompts.</dd>
                     </div>
                     
                     <div class="port-specs__row">
-                        <dt>Steering wheel &amp; sim rig</dt>
-                        <dd>Built-in calibration for wheels, separate USB pedals, clutch, analog handbrake, paddles, and H-pattern shifters across mixed USB devices.</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>Force feedback &amp; tuning</dt>
-                        <dd>Wheel force feedback driven by Xbox motor commands, adjustable gain, deadzone, linearity, and full wheel menu navigation.</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>Keyboard &amp; gamepads</dt>
-                        <dd>Standard XInput/DirectInput controllers and keyboard work out of the box.</dd>
+                        <dt>Steering wheels &amp; rigs</dt>
+                        <dd>Built-in calibration for wheels, USB pedals, clutch, handbrake, paddles, H-shifters, and force feedback.</dd>
                     </div>
                     
                 </dl>
@@ -529,9 +510,9 @@
         
         <article class="port-feature">
             <header class="port-feature__head">
-                <div class="port-feature__rail mono"><span>04</span><span>Game, Online &amp; QoL</span></div>
+                <div class="port-feature__rail mono"><span>05</span><span>Game, Online &amp; QoL</span></div>
                 <div class="port-feature__title">
-                    <h2>Every mode, unreleased cars &amp; quality of life</h2>
+                    <h2>Every mode, restored content &amp; quality of life</h2>
                     
                 </div>
             </header>
@@ -542,52 +523,27 @@
                     
                     <div class="port-specs__row">
                         <dt>Complete game</dt>
-                        <dd>Full SEGA GT 2002 career (38 Official Events, 5 licenses, 29 makers, 148 showroom cars, My Garage, ending), Quick Battle (1–4P split-screen &amp; Watch), Chronicle (66 stages), Gathering (30 challenges), Time Attack with ghosts, and Replay Studio.</dd>
+                        <dd>SEGA GT 2002 career, Quick Battle (1–4P split-screen &amp; Watch), Chronicle, Gathering, Time Attack, and Replay Studio.</dd>
                     </div>
                     
                     <div class="port-specs__row">
-                        <dt>9 Xbox Live prize cars</dt>
-                        <dd>The 9 cars originally locked behind discontinued Xbox Live competitions (Mustang GT Coupe Concept, Corvette C1, &#39;69 Camaro Z28, Silvia Spec.R S15, Lancer Evo VIII GSR, Alfa Romeo 156 GTA, Mercedes-Benz SSK, Jaguar XKR, and Firebird Trans Am Ram Air) are now purchasable inside their original retail manufacturers by default (toggleable live in the launcher).</dd>
+                        <dt>Restored Xbox Live content</dt>
+                        <dd>All 9 Xbox Live prize cars and 7 online upgrade parts integrated into Career by default (both toggleable).</dd>
                     </div>
                     
                     <div class="port-specs__row">
-                        <dt>Online upgrade parts</dt>
-                        <dd>Enabled by default (live toggle): rebalances all 7 discontinued Xbox Live upgrade parts alongside the 12 classic Career unlocks across First &amp; Second Season Official Races (with retroactive unlocks for existing saves), replaces placeholder Custom1/Custom2 and Engrish labels with clear motorsport names (GT Spec, Works Spec, Circuit Spec, Stage 1–4, Close-Ratio/Long-Ratio), and rewrites part descriptions.</dd>
+                        <dt>Extra toggles</dt>
+                        <dd>11 cut disc cars (Unreleased &amp; Unfinished maker) and a Quick Battle 6-car opponent picker.</dd>
                     </div>
                     
                     <div class="port-specs__row">
-                        <dt>11 unreleased cars</dt>
-                        <dd>Optional toggle unlocking 11 cut cars in the shop (press U / X / Square on the manufacturer list to browse Unreleased &amp; unfinished).</dd>
+                        <dt>Cameras &amp; showroom</dt>
+                        <dd>Hood camera, 360° right-stick orbit, showroom inspect/zoom/hide-UI, 360° parts preview, and garage sorting &amp; favourites.</dd>
                     </div>
                     
                     <div class="port-specs__row">
-                        <dt>Handpick opponents</dt>
-                        <dd>Optional Gameplay toggle (off by default) turning Quick Battle Single Race into a 6-car grid picker — choose every AI opponent&#39;s model, paint color, Light Tuned setup, or Career Garage build with full tuning &amp; cosmetics while driving Car 1 with AT/MT.</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>Cameras</dt>
-                        <dd>Chassis-mounted hood camera added to the camera cycle plus smooth 360° right-stick exterior orbit.</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>Showroom &amp; garage</dt>
-                        <dd>Car shop turntable, pause/rotate/zoom/hide-UI inspect controls, stock spec comparison, 360° goods previews, garage sorting &amp; favourites, and idle UI auto-hide.</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>Race &amp; career QoL</dt>
-                        <dd>Live km/h ↔ MPH speedometer toggle (using the disc&#39;s original mph HUD sprite), quick race retry from results, adjustable AI difficulty (Auto or 1–5), Skip Intro, 3-slot rotating save backups, Sega GT 2002 save import, and optional developer race cheats.</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>System Link multiplayer</dt>
-                        <dd>UDP multiplayer (port 37680) for up to 6 PCs over LAN, direct IPv4 peers, or an optional room directory server.</dd>
-                    </div>
-                    
-                    <div class="port-specs__row">
-                        <dt>Languages</dt>
-                        <dd>All 6 original European languages plus Greek localization.</dd>
+                        <dt>QoL &amp; multiplayer</dt>
+                        <dd>Live km/h ↔ MPH toggle, quick retry, AI difficulty, Skip Intro, rotating save backups, Sega GT 2002 save import, UDP System Link (up to 6 PCs, port 37680), and 7 languages (6 original &#43; Greek).</dd>
                     </div>
                     
                 </dl>
@@ -600,10 +556,10 @@
         
         <article class="port-feature" id="bug-fixes">
             <header class="port-feature__head">
-                <div class="port-feature__rail mono"><span>05</span><span>Original Bug Fixes</span></div>
+                <div class="port-feature__rail mono"><span>06</span><span>Original Bug Fixes</span></div>
                 <div class="port-feature__title">
-                    <h2>Patching bugs from the original Xbox release</h2>
-                    <p class="port-feature__lead">Alongside graphics and quality-of-life upgrades, the recompilation patches bugs present in the original retail Xbox game while preserving authentic physics and rules.</p>
+                    <h2>Fixing retail Xbox bugs</h2>
+                    
                 </div>
             </header>
             <div class="port-feature__body">
@@ -613,7 +569,7 @@
                     
                     <div class="port-specs__row">
                         <dt>Same-frame photo-finish ties</dt>
-                        <dd>On original Xbox hardware, finish order was ranked solely by integer 60 Hz frame ticks, awarding duplicate 1st places (and skipping 2nd) when two cars crossed the finish line on the same 1/60 s frame. Same-frame finishes are now broken by each car&#39;s exact floating-point track progress past the finish line.</dd>
+                        <dd>Original Xbox ranked finishers by integer 60 Hz ticks, awarding duplicate 1st places on same-frame finishes. Ties are now resolved by continuous track progress past the line.</dd>
                     </div>
                     
                 </dl>
@@ -626,7 +582,7 @@
         
         <article class="port-feature" id="platforms">
             <header class="port-feature__head">
-                <div class="port-feature__rail mono"><span>06</span><span>Platforms</span></div>
+                <div class="port-feature__rail mono"><span>07</span><span>Platforms</span></div>
                 <div class="port-feature__title">
                     <h2>Windows &amp; Linux</h2>
                     
@@ -660,106 +616,106 @@
     <section class="port-gallery-section" id="gallery"><div class="container">
         <div class="section-kicker mono"><span>Captures</span><span>From the native PC build</span></div>
         <div class="port-editorial"><h2>In-game captures</h2><p>Captured directly from the native PC build.</p></div>
-        <div class="port-gallery"><figure><a class="gallery-zoom" href="/media/ports/sega-gt-online/hood-camera.png" data-gallery-image data-caption="New Hood Camera — Chassis-mounted hood view added to the camera cycle, with cascaded bridge/tree shadows, volumetric sun shafts, and scaled rear-view mirror" aria-label="Enlarge: New chassis-mounted hood camera showing cascaded overpass shadows, volumetric sun shafts, and high-res rear-view mirror"><img
+        <div class="port-gallery"><figure><a class="gallery-zoom" href="/media/ports/sega-gt-online/hood-camera.png" data-gallery-image data-caption="Hood Camera &amp; High-Res Mirror — Chassis-mounted view with cascaded shadows, sun shafts, and scaled mirror" aria-label="Enlarge: Chassis-mounted hood camera with shadows, sun shafts, and high-res mirror"><img
     src="/media/ports/sega-gt-online/hood-camera_hu_85002fdc7eb38872.webp"
     srcset="/media/ports/sega-gt-online/hood-camera_hu_fc3ad40b082b7c32.webp 640w, /media/ports/sega-gt-online/hood-camera_hu_b1334c710d1ecb5f.webp 1280w, /media/ports/sega-gt-online/hood-camera_hu_85002fdc7eb38872.webp 1920w"
     sizes="(max-width: 760px) 100vw, 640px"
     width="1920"
     height="1080"
-    alt="New chassis-mounted hood camera showing cascaded overpass shadows, volumetric sun shafts, and high-res rear-view mirror"
+    alt="Chassis-mounted hood camera with shadows, sun shafts, and high-res mirror"
     loading="lazy"
     decoding="async"
     fetchpriority="auto"
-    ><span class="gallery-zoom__icon" aria-hidden="true">↗</span></a><figcaption class="mono">New Hood Camera — Chassis-mounted hood view added to the camera cycle, with cascaded bridge/tree shadows, volumetric sun shafts, and scaled rear-view mirror</figcaption></figure><figure><a class="gallery-zoom" href="/media/ports/sega-gt-online/radial-wheel-motion-blur.png" data-gallery-image data-caption="Motion Blur (Even Radial for Wheels) — Depth-aware camera and object motion blur with curved radial sampling around each spinning wheel&#39;s 3D hub, keeping tires, fenders, calipers, and HUD sharp" aria-label="Enlarge: Toyota Celica 1600GT in motion showing depth-aware motion blur with curved radial blur on both spinning wheels"><img
+    ><span class="gallery-zoom__icon" aria-hidden="true">↗</span></a><figcaption class="mono">Hood Camera &amp; High-Res Mirror — Chassis-mounted view with cascaded shadows, sun shafts, and scaled mirror</figcaption></figure><figure><a class="gallery-zoom" href="/media/ports/sega-gt-online/radial-wheel-motion-blur.png" data-gallery-image data-caption="Motion Blur &amp; Spinning Wheels — Depth-aware blur with curved radial blur on spinning wheel spokes" aria-label="Enlarge: Toyota Celica 1600GT in motion with curved radial wheel motion blur"><img
     src="/media/ports/sega-gt-online/radial-wheel-motion-blur_hu_bc28d998984d9587.webp"
     srcset="/media/ports/sega-gt-online/radial-wheel-motion-blur_hu_bc28d998984d9587.webp 640w"
     sizes="(max-width: 760px) 100vw, 640px"
     width="640"
     height="297"
-    alt="Toyota Celica 1600GT in motion showing depth-aware motion blur with curved radial blur on both spinning wheels"
+    alt="Toyota Celica 1600GT in motion with curved radial wheel motion blur"
     loading="lazy"
     decoding="async"
     fetchpriority="auto"
-    ><span class="gallery-zoom__icon" aria-hidden="true">↗</span></a><figcaption class="mono">Motion Blur (Even Radial for Wheels) — Depth-aware camera and object motion blur with curved radial sampling around each spinning wheel&#39;s 3D hub, keeping tires, fenders, calipers, and HUD sharp</figcaption></figure><figure><a class="gallery-zoom" href="/media/ports/sega-gt-online/compare-race-on.png" data-gallery-image data-caption="Enhanced Race Lighting — Volumetric sun shafts, cascaded shadows, PBR materials, and GT7 tone mapping at 16:9 widescreen" aria-label="Enlarge: Toyota Celica 1600GT on the golden-hour starting grid with volumetric sunlight, cascaded shadows, and PBR lighting"><img
+    ><span class="gallery-zoom__icon" aria-hidden="true">↗</span></a><figcaption class="mono">Motion Blur &amp; Spinning Wheels — Depth-aware blur with curved radial blur on spinning wheel spokes</figcaption></figure><figure><a class="gallery-zoom" href="/media/ports/sega-gt-online/compare-race-on.png" data-gallery-image data-caption="In-Game Lighting — Sun shafts, cascaded shadows, PBR materials, and GT7 tone mapping in 16:9" aria-label="Enlarge: Toyota Celica 1600GT in-game with volumetric sunlight, shadows, and PBR lighting"><img
     src="/media/ports/sega-gt-online/compare-race-on_hu_fa516b17e040ae7f.webp"
     srcset="/media/ports/sega-gt-online/compare-race-on_hu_c51b4e9c83c88785.webp 640w, /media/ports/sega-gt-online/compare-race-on_hu_31e97c6b515eedab.webp 1280w, /media/ports/sega-gt-online/compare-race-on_hu_fa516b17e040ae7f.webp 1920w"
     sizes="(max-width: 760px) 100vw, 640px"
     width="1920"
     height="1080"
-    alt="Toyota Celica 1600GT on the golden-hour starting grid with volumetric sunlight, cascaded shadows, and PBR lighting"
+    alt="Toyota Celica 1600GT in-game with volumetric sunlight, shadows, and PBR lighting"
     loading="lazy"
     decoding="async"
     fetchpriority="auto"
-    ><span class="gallery-zoom__icon" aria-hidden="true">↗</span></a><figcaption class="mono">Enhanced Race Lighting — Volumetric sun shafts, cascaded shadows, PBR materials, and GT7 tone mapping at 16:9 widescreen</figcaption></figure><figure><a class="gallery-zoom" href="/media/ports/sega-gt-online/handpick-opponents.png" data-gallery-image data-caption="Handpick Single Race Opponents — Optional Gameplay toggle (off by default) letting you pick all 5 AI opponent cars, paint colors, Light Tuned setups, or tuned Career Garage builds in Quick Battle Single Race" aria-label="Enlarge: 6-car grid picker in Quick Battle Single Race allowing handpicked opponent cars, paint colors, Light Tuned setups, and Career Garage builds"><img
+    ><span class="gallery-zoom__icon" aria-hidden="true">↗</span></a><figcaption class="mono">In-Game Lighting — Sun shafts, cascaded shadows, PBR materials, and GT7 tone mapping in 16:9</figcaption></figure><figure><a class="gallery-zoom" href="/media/ports/sega-gt-online/handpick-opponents.png" data-gallery-image data-caption="Handpick Opponents — Pick all 5 AI cars, paint colors, Light Tuned setups, or Career Garage builds" aria-label="Enlarge: 6-car grid picker in Quick Battle Single Race"><img
     src="/media/ports/sega-gt-online/handpick-opponents_hu_22d87fe4f253a884.webp"
     srcset="/media/ports/sega-gt-online/handpick-opponents_hu_b02c78d4b77b7e9d.webp 640w, /media/ports/sega-gt-online/handpick-opponents_hu_5a304b1d610b2bbe.webp 1280w, /media/ports/sega-gt-online/handpick-opponents_hu_22d87fe4f253a884.webp 1920w"
     sizes="(max-width: 760px) 100vw, 640px"
     width="1920"
     height="1080"
-    alt="6-car grid picker in Quick Battle Single Race allowing handpicked opponent cars, paint colors, Light Tuned setups, and Career Garage builds"
+    alt="6-car grid picker in Quick Battle Single Race"
     loading="lazy"
     decoding="async"
     fetchpriority="auto"
-    ><span class="gallery-zoom__icon" aria-hidden="true">↗</span></a><figcaption class="mono">Handpick Single Race Opponents — Optional Gameplay toggle (off by default) letting you pick all 5 AI opponent cars, paint colors, Light Tuned setups, or tuned Career Garage builds in Quick Battle Single Race</figcaption></figure><figure><a class="gallery-zoom" href="/media/ports/sega-gt-online/online-upgrade-parts.png" data-gallery-image data-caption="Online Upgrade Parts &amp; Rebalanced Career — Enabled by default: integrates all 7 Xbox Live upgrade parts progressively across SEGA GT 2002 Official Races with retroactive unlocks, clearer motorsport tier names (GT Spec, Works Spec, Circuit Spec, Stage 1–4), and rewritten descriptions" aria-label="Enlarge: Parts Shop showing newly renamed and unlocked upgrades alongside classic tiers"><img
+    ><span class="gallery-zoom__icon" aria-hidden="true">↗</span></a><figcaption class="mono">Handpick Opponents — Pick all 5 AI cars, paint colors, Light Tuned setups, or Career Garage builds</figcaption></figure><figure><a class="gallery-zoom" href="/media/ports/sega-gt-online/online-upgrade-parts.png" data-gallery-image data-caption="Restored Online Parts — All 7 Xbox Live parts integrated across Career with clean motorsport tier names" aria-label="Enlarge: Parts Shop showing restored online upgrades and cleaned-up tier names"><img
     src="/media/ports/sega-gt-online/online-upgrade-parts_hu_bd6333729abdf068.webp"
     srcset="/media/ports/sega-gt-online/online-upgrade-parts_hu_bd6333729abdf068.webp 640w"
     sizes="(max-width: 760px) 100vw, 640px"
     width="640"
     height="360"
-    alt="Parts Shop showing newly renamed and unlocked upgrades alongside classic tiers"
+    alt="Parts Shop showing restored online upgrades and cleaned-up tier names"
     loading="lazy"
     decoding="async"
     fetchpriority="auto"
-    ><span class="gallery-zoom__icon" aria-hidden="true">↗</span></a><figcaption class="mono">Online Upgrade Parts &amp; Rebalanced Career — Enabled by default: integrates all 7 Xbox Live upgrade parts progressively across SEGA GT 2002 Official Races with retroactive unlocks, clearer motorsport tier names (GT Spec, Works Spec, Circuit Spec, Stage 1–4), and rewritten descriptions</figcaption></figure><figure><a class="gallery-zoom" href="/media/ports/sega-gt-online/unreleased-cars.png" data-gallery-image data-caption="11 Unreleased Cars Restored — Optional Unreleased &amp; Unfinished manufacturer unlocking 11 cut original models left on the Xbox disc" aria-label="Enlarge: Unreleased &amp; Unfinished maker icon unlocking 11 cut original car models in Car Maker Select"><img
+    ><span class="gallery-zoom__icon" aria-hidden="true">↗</span></a><figcaption class="mono">Restored Online Parts — All 7 Xbox Live parts integrated across Career with clean motorsport tier names</figcaption></figure><figure><a class="gallery-zoom" href="/media/ports/sega-gt-online/unreleased-cars.png" data-gallery-image data-caption="11 Cut Cars Restored — Optional Unreleased &amp; Unfinished maker unlocking cut disc models" aria-label="Enlarge: 11 cut original car models in Car Maker Select"><img
     src="/media/ports/sega-gt-online/unreleased-cars_hu_22e1eb99cd8b153.webp"
     srcset="/media/ports/sega-gt-online/unreleased-cars_hu_6064d801eafdf21e.webp 640w, /media/ports/sega-gt-online/unreleased-cars_hu_545a2133c4952762.webp 1280w, /media/ports/sega-gt-online/unreleased-cars_hu_22e1eb99cd8b153.webp 1920w"
     sizes="(max-width: 760px) 100vw, 640px"
     width="1920"
     height="1080"
-    alt="Unreleased &amp; Unfinished maker icon unlocking 11 cut original car models in Car Maker Select"
+    alt="11 cut original car models in Car Maker Select"
     loading="lazy"
     decoding="async"
     fetchpriority="auto"
-    ><span class="gallery-zoom__icon" aria-hidden="true">↗</span></a><figcaption class="mono">11 Unreleased Cars Restored — Optional Unreleased &amp; Unfinished manufacturer unlocking 11 cut original models left on the Xbox disc</figcaption></figure><figure><a class="gallery-zoom" href="/media/ports/sega-gt-online/language-greek.png" data-gallery-image data-caption="Greek Localization &amp; 4× HD Fonts — Full Greek language translation added alongside all 6 original European languages, rendered with crisp 4× re-rasterized UI fonts" aria-label="Enlarge: Full Greek localization and 4x HD fonts in the SEGA GT 2002 career menu"><img
+    ><span class="gallery-zoom__icon" aria-hidden="true">↗</span></a><figcaption class="mono">11 Cut Cars Restored — Optional Unreleased &amp; Unfinished maker unlocking cut disc models</figcaption></figure><figure><a class="gallery-zoom" href="/media/ports/sega-gt-online/language-greek.png" data-gallery-image data-caption="Greek Localization &amp; 4× HD Fonts — Full Greek translation alongside the 6 original languages" aria-label="Enlarge: Greek localization and 4x HD fonts in SEGA GT 2002 career menu"><img
     src="/media/ports/sega-gt-online/language-greek_hu_aff5a14b6b90b367.webp"
     srcset="/media/ports/sega-gt-online/language-greek_hu_b8abb2db44220fdf.webp 640w, /media/ports/sega-gt-online/language-greek_hu_bde9b098c45f41f7.webp 1280w, /media/ports/sega-gt-online/language-greek_hu_aff5a14b6b90b367.webp 1920w"
     sizes="(max-width: 760px) 100vw, 640px"
     width="1920"
     height="1080"
-    alt="Full Greek localization and 4x HD fonts in the SEGA GT 2002 career menu"
+    alt="Greek localization and 4x HD fonts in SEGA GT 2002 career menu"
     loading="lazy"
     decoding="async"
     fetchpriority="auto"
-    ><span class="gallery-zoom__icon" aria-hidden="true">↗</span></a><figcaption class="mono">Greek Localization &amp; 4× HD Fonts — Full Greek language translation added alongside all 6 original European languages, rendered with crisp 4× re-rasterized UI fonts</figcaption></figure></div>
+    ><span class="gallery-zoom__icon" aria-hidden="true">↗</span></a><figcaption class="mono">Greek Localization &amp; 4× HD Fonts — Full Greek translation alongside the 6 original languages</figcaption></figure></div>
     </div></section>
     
     <section class="container port-release" id="release">
         <div class="port-release__head">
             <p class="port-eyebrow mono">Download &amp; Updates</p>
             <h2>Download for Windows &amp; Linux</h2>
-            <p>Single standalone binary per platform (sega_gt_online_windows.exe or sega_gt_online_linux) with the launcher, compiled shaders, patched SDL3, and platform runtime bundled inside.</p>
+            <p>Single standalone binary per platform (sega_gt_online_windows.exe or sega_gt_online_linux) with launcher, shaders, patched SDL3, and runtime libraries bundled inside.</p>
             <div class="btn-row port-release__actions">
                 <a class="btn btn--primary" href="https://github.com/PanosK92/sega_gt_online_recompilation/releases/latest" target="_blank" rel="noopener">Download on GitHub Releases ↗</a>
-                <a class="btn" href="https://www.dropbox.com/scl/fi/ftibrjxyeoxjjx9vdenf7/sega_gt_online_hd_textures.zip?rlkey=lp341sw8mdpdwcmwkfj6cd6i8&amp;dl=1" target="_blank" rel="noopener">Optional HD Texture Pack (112 MB) ↗</a>
+                <a class="btn" href="https://www.dropbox.com/scl/fi/ftibrjxyeoxjjx9vdenf7/sega_gt_online_hd_textures.zip?rlkey=lp341sw8mdpdwcmwkfj6cd6i8&amp;dl=1" target="_blank" rel="noopener">Optional HD Texture Pack (775 MB) ↗</a>
                 <a class="btn" href="https://github.com/PanosK92/sega_gt_online_recompilation/issues" target="_blank" rel="noopener">Report bug / suggest feature ↗</a>
             </div>
             
             
             
             <ul class="port-feature__points port-release__notes">
-                <li>Windows &amp; Linux: download sega_gt_online_windows.exe on Windows (DX12 &amp; Vulkan, DLSS/FSR/XeSS, 2× Frame Generation) or sega_gt_online_linux on Linux (native Vulkan with full graphics upgrades).</li><li>Optional HD texture pack: grab sega_gt_online_hd_textures.zip and extract textures/ next to the executable to unlock Graphics → HD textures automatically in the launcher.</li><li>Self-updating: checks GitHub Releases on launch, downloads new builds with SHA-256 verification, updates in place, and relaunches automatically — grab it once.</li><li>Built-in crash reporter: if anything crashes, it saves a crash report and opens a dialog to inspect the dump folder and report it on GitHub.</li><li>Bugs or ideas? Open an issue anytime on GitHub Issues with your crash dump or feature suggestion.</li>
+                <li>Windows &amp; Linux: DX12 &amp; Vulkan on Windows (with DLSS/FSR/XeSS and 2× Frame Generation), native Vulkan on Linux.</li><li>Optional HD texture pack: extract textures/ from sega_gt_online_hd_textures.zip next to the executable to unlock Graphics → HD textures automatically.</li><li>Self-updating: checks GitHub Releases on launch, verifies SHA-256, updates in place, and relaunches automatically.</li><li>Built-in crash reporter: saves dumps in crashdumps/ with a one-click dialog to report issues on GitHub.</li>
             </ul>
             
             <p class="port-release__requirement">Windows 10/11 (x64, DX12/Vulkan) or Linux (x64, Vulkan) · Your own legally owned European Xbox ISO required</p>
         </div>
-        <div class="port-setup"><h3>How to run it</h3><ol><li><span class="mono">01</span><div><h4>Download once</h4><p>Grab sega_gt_online_windows.exe (Windows) or sega_gt_online_linux (Linux, then chmod &#43;x sega_gt_online_linux) from GitHub Releases and place it in any writable folder. No installer or extra DLLs needed — future updates install themselves.</p></div></li><li><span class="mono">02</span><div><h4>Select your European Xbox ISO</h4><p>Run the executable and point the launcher to your own legally owned European Sega GT Online ISO. First run validates the disc and prepares a local cache without modifying your ISO.</p></div></li><li><span class="mono">03</span><div><h4>Configure &amp; play</h4><p>Pick your resolution, graphics upgrades, controls, or wheel calibration in the launcher and hit Play. Want sharper track surfaces and menus? Extract the optional sega_gt_online_hd_textures.zip (textures/ folder) next to the executable and Graphics → HD textures unlocks automatically. Press Ctrl&#43;G anytime in-game to toggle all visual upgrades live.</p></div></li></ol></div>
+        <div class="port-setup"><h3>How to run it</h3><ol><li><span class="mono">01</span><div><h4>Download once</h4><p>Grab sega_gt_online_windows.exe (Windows) or sega_gt_online_linux (Linux, chmod &#43;x) from GitHub Releases and drop it in any writable folder.</p></div></li><li><span class="mono">02</span><div><h4>Select your European Xbox ISO</h4><p>Launch the app and select your own legally owned European Sega GT Online ISO. Your ISO is never modified.</p></div></li><li><span class="mono">03</span><div><h4>Configure &amp; play</h4><p>Adjust graphics, controls, or wheel calibration and hit Play. For HD textures, extract textures/ next to the executable to unlock Graphics → HD textures. Press Ctrl&#43;G anytime in-game to toggle visual upgrades live.</p></div></li></ol></div>
         <aside class="port-legal" aria-label="Legal notice">
             <p class="port-eyebrow mono">Legal notice</p>
-            <p>This project does not include Sega GT Online, any disc image, or any original game files, artwork, or audio. It provides only standalone Windows and Linux executables — an unofficial, non-commercial tool that lets you run your own legally owned European Xbox copy on PC. Not affiliated with or endorsed by SEGA or WOW Entertainment; all original trademarks and assets belong to their respective owners.</p>
+            <p>This project does not include Sega GT Online, any disc image, or any original game assets. It provides only standalone Windows and Linux executables to run your own legally owned European Xbox copy on PC. Not affiliated with SEGA or WOW Entertainment.</p>
         </aside>
     </section>
     
-    <section class="container port-faq" id="faq"><div class="port-faq__head"><p class="port-eyebrow mono">Questions</p><h2>FAQ</h2></div><div class="port-faq__grid"><details><summary>How does the optional HD texture pack work?<span aria-hidden="true">+</span></summary><p>Instead of bloating the download with thousands of low-impact textures, the pack takes a curated bang-for-buck approach — upgrading the textures you see constantly (2K PBR track asphalt, curbs, grass, showroom floors/walls, shared car tires, plus 4× remastered title screen, menus, badges, and UI) in hardware BC7/BC5 DDS. Extract the textures/ folder next to the executable and the launcher automatically detects and enables Graphics → HD textures (otherwise it stays greyed out).</p></details><details><summary>Are any original game files included?<span aria-hidden="true">+</span></summary><p>No. You must supply your own legally owned European Sega GT Online Xbox ISO. Zero copyrighted game assets are distributed.</p></details><details><summary>How do updates work?<span aria-hidden="true">+</span></summary><p>Both Windows and Linux binaries are self-updating. On launch they check GitHub Releases, prompt if a newer version is available, download and SHA-256 verify the matching build, replace the binary in place, and relaunch automatically.</p></details><details><summary>What if the game crashes or I find a bug?<span aria-hidden="true">+</span></summary><p>If it crashes, a crash dialog lets you open the crash dump folder and jump straight to GitHub Issues. Attach the dump/report files — or open an issue anytime for bugs and feature suggestions.</p></details><details><summary>Does multiplayer work?<span aria-hidden="true">+</span></summary><p>Yes. Add peer IPv4 addresses under Online &gt; System Link peers in the launcher (or point to a room directory server) to race up to 6 PCs over UDP port 37680.</p></details></div></section>
+    <section class="container port-faq" id="faq"><div class="port-faq__head"><p class="port-eyebrow mono">Questions</p><h2>FAQ</h2></div><div class="port-faq__grid"><details><summary>How does the optional HD texture pack work?<span aria-hidden="true">+</span></summary><p>It upgrades the textures you see most — 2K PBR roads, grass, curbs, showroom, garage, and tires plus 4× remastered menus, badges, and UI in hardware BC7/BC5. Extract textures/ next to the executable and Graphics → HD textures unlocks automatically.</p></details><details><summary>Are any original game files included?<span aria-hidden="true">+</span></summary><p>No. You must supply your own legally owned European Sega GT Online Xbox ISO.</p></details><details><summary>How do updates work?<span aria-hidden="true">+</span></summary><p>Both Windows and Linux builds check GitHub Releases on launch, verify SHA-256, update in place, and relaunch automatically.</p></details><details><summary>What if the game crashes or I find a bug?<span aria-hidden="true">+</span></summary><p>Crash dumps are saved in crashdumps/ and a dialog links straight to GitHub Issues.</p></details><details><summary>Does multiplayer work?<span aria-hidden="true">+</span></summary><p>Yes — add peer IPv4 addresses under Online &gt; System Link peers (or use a room directory server) for up to 6 PCs over UDP port 37680.</p></details></div></section>
     
     <div class="container port-bottom mono"><a href="/ports/">← All recompilations</a><span>Unofficial project / Original game by SEGA</span></div>
 </article>

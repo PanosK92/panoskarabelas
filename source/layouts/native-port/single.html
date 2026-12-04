@@ -24,6 +24,7 @@
         {{ with $compare_number }}<a href="#comparison-{{ . }}">{{ $p.comparisonNav | default "Comparison" }}</a>{{ end }}
         <a href="#features">Features</a>
         {{ with $p.gallery }}<a href="#gallery">Captures</a>{{ end }}
+        {{ with $p.videos }}<a href="#videos">Videos</a>{{ end }}
         <a href="#release">Download &amp; setup</a>
         {{ with $p.faq }}<a href="#faq">FAQ</a>{{ end }}
     </nav>
@@ -77,6 +78,13 @@
         <div class="port-editorial"><h2>In-game captures</h2><p>{{ $p.galleryLead | default "Captured directly from the native Windows renderer." }}</p></div>
         <div class="port-gallery">{{ range . }}{{ $img := resources.Get (strings.TrimPrefix "/" .src) }}<figure><a class="gallery-zoom" href="{{ $img.RelPermalink }}" data-gallery-image data-caption="{{ .caption }}" aria-label="Enlarge: {{ .alt }}">{{ partial "image.html" (dict "src" .src "alt" .alt "widths" (slice 640 1280 1920) "sizes" "(max-width: 760px) 100vw, 640px") }}<span class="gallery-zoom__icon" aria-hidden="true">↗</span></a><figcaption class="mono">{{ .caption }}</figcaption></figure>{{ end }}</div>
     </div></section>
+    {{ end }}
+    {{ with $p.videos }}
+    <section class="container port-videos-section" id="videos">
+        <div class="section-kicker mono"><span>Videos</span><span>Gameplay &amp; community coverage</span></div>
+        <div class="port-editorial"><h2>Videos</h2><p>{{ $p.videosLead | default "Gameplay and showcase videos." }}</p></div>
+        <div class="port-videos">{{ range . }}{{ partial "video.html" (dict "id" .id "title" .title "caption" .caption "start" .start) }}{{ end }}</div>
+    </section>
     {{ end }}
     <section class="container port-release" id="release">
         <div class="port-release__head">

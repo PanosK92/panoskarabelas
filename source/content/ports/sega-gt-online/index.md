@@ -27,6 +27,7 @@ requirements = "Windows 10/11 (x64, DX12/Vulkan) or Linux (x64, Vulkan) · Your 
 faqEyebrow = "Questions"
 comparisonNav = "Before / After"
 galleryLead = "Captured directly from the native PC build."
+videosLead = "Gameplay and showcase videos from the community."
 
 [legal]
   eyebrow = "Legal notice"
@@ -197,6 +198,11 @@ galleryLead = "Captured directly from the native PC build."
   src = "/media/ports/sega-gt-online/language-greek.png"
   alt = "Greek localization and 4x HD fonts in SEGA GT 2002 career menu"
   caption = "Greek Localization & 4× HD Fonts — Full Greek translation alongside the 6 original languages"
+
+[[videos]]
+  id = "8ikKN8Wbc_0"
+  title = "Sega GT Online PC Port 4K 120FPS"
+  caption = "By PC RECOMPS"
 
 [[faq]]
   question = "How does the optional HD texture pack work?"

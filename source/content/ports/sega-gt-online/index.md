@@ -10,7 +10,7 @@ heroEyebrow = "PC Recompilation"
 lead = "The complete Xbox game, natively recompiled for Windows & Linux."
 summary = "Original Xbox game logic statically recompiled into C++, paired with a native Direct3D 12 & Vulkan renderer, frame generation, spatial audio, DualSense & wheel support, and System Link — all in one self-updating executable."
 status = "Complete"
-updated = "4 December 2026"
+updated = "6 December 2026"
 platform = "Windows & Linux"
 origin = "Xbox"
 originalPublisher = "SEGA"
@@ -65,7 +65,7 @@ videosLead = "Gameplay and showcase videos from the community."
   body = "Launch the app and select your own legally owned European Sega GT Online ISO. Your ISO is never modified."
 [[setup]]
   title = "Configure & play"
-  body = "Adjust graphics, controls, or wheel calibration and hit Play. For HD textures, extract textures/ next to the executable to unlock Graphics → HD textures. Press Ctrl+G anytime in-game to toggle visual upgrades live."
+  body = "Adjust graphics, camera & FOV, controls, or wheel calibration and hit Play. For HD textures, extract textures/ next to the executable to unlock Graphics → HD textures. Press Ctrl+G anytime in-game to toggle visual upgrades live."
 
 [[highlights]]
   value = "Win / Linux"
@@ -119,6 +119,21 @@ videosLead = "Gameplay and showcase videos from the community."
 
 [[features]]
   number = "03"
+  label = "Photo Mode"
+  anchor = "photo-mode"
+  title = "Freeze any 3D scene & shoot lossless stills"
+  body = "Press P on keyboard or L3+R3 on controller anytime in a race, replay, showroom, or garage to freeze the 3D scene and audio, hide the game HUD, and compose shots with real-time optics and color grading."
+  image = "/media/ports/sega-gt-online/photo-mode.png"
+  alt = "Photo Mode in Sega GT Online showing Orbit Car framing, Rule of Thirds grid, and real-time color grading controls"
+  items = [
+    { name = "Free Cam & Orbit Car", desc = "Smooth 6-DoF Free Cam (WASD / mouse drag / sticks) or car-locked Orbit mode (C / Triangle), with adjustable focal length (18°–90°), camera roll (±45°), and move speed." },
+    { name = "Optical depth of field", desc = "Auto-focus on the car, manual focus distance (0.5–150 m), f/1.4–f/16 aperture, and bokeh intensity using the linear-HDR circular bokeh pass." },
+    { name = "Real-time color grading", desc = "6 filter presets (Cinematic, Warm Sunset, Cool Drift, Classic Film, B&W Noir, Vintage 2002) plus EV exposure, contrast, saturation, temperature, optical vignette, and film grain." },
+    { name = "Framing & lossless PNGs", desc = "Rule of Thirds, Golden Ratio, and Crosshair grids, optional 2.39:1 / 16:9 letterbox, hide-UI preview (H), and clean HUD-less PNG captures saved to cache/userdata/photos/." }
+  ]
+
+[[features]]
+  number = "04"
   label = "Display & Audio"
   title = "Upscaling, frame generation & 3D sound"
   items = [
@@ -129,7 +144,7 @@ videosLead = "Gameplay and showcase videos from the community."
   ]
 
 [[features]]
-  number = "04"
+  number = "05"
   label = "Controls"
   anchor = "input"
   title = "DualSense, steering wheels & modern layouts"
@@ -140,19 +155,20 @@ videosLead = "Gameplay and showcase videos from the community."
   ]
 
 [[features]]
-  number = "05"
+  number = "06"
   label = "Game, Online & QoL"
   title = "Every mode, restored content & quality of life"
   items = [
     { name = "Complete game", desc = "SEGA GT 2002 career, Quick Battle (1–4P split-screen & Watch), Chronicle, Gathering, Time Attack, and Replay Studio." },
     { name = "Restored Xbox Live content", desc = "All 9 Xbox Live prize cars and 7 online upgrade parts integrated into Career by default (both toggleable)." },
     { name = "Extra toggles", desc = "11 cut disc cars (Unreleased & Unfinished maker) and a Quick Battle 6-car opponent picker." },
-    { name = "Cameras & showroom", desc = "Hood camera, 360° right-stick orbit, showroom inspect/zoom/hide-UI, 360° parts preview, and garage sorting & favourites." },
+    { name = "Camera & FOV (live)", desc = "Adjustable driving FOV (40°–85°), dynamic speed FOV (+0°–15°), chase camera distance (-2.0 m to +3.0 m), height (-0.4 m to +1.2 m), yaw stiffness (original loose to rigid), look-to-apex (0°–15°), hood camera, and 360° right-stick orbit." },
+    { name = "Showroom & garage", desc = "Showroom inspect/zoom/hide-UI, stock spec comparison, 360° parts preview, and garage sorting & favourites." },
     { name = "QoL & multiplayer", desc = "Live km/h ↔ MPH toggle, quick retry, AI difficulty, Skip Intro, rotating save backups, Sega GT 2002 save import, UDP System Link (up to 6 PCs, port 37680), and 7 languages (6 original + Greek)." }
   ]
 
 [[features]]
-  number = "06"
+  number = "07"
   label = "Original Bug Fixes"
   anchor = "bug-fixes"
   title = "Fixing retail Xbox bugs"
@@ -161,7 +177,7 @@ videosLead = "Gameplay and showcase videos from the community."
   ]
 
 [[features]]
-  number = "07"
+  number = "08"
   label = "Platforms"
   anchor = "platforms"
   title = "Windows & Linux"
@@ -170,6 +186,10 @@ videosLead = "Gameplay and showcase videos from the community."
     { name = "Linux (x64)", icon = "linux", desc = "sega_gt_online_linux" }
   ]
 
+[[gallery]]
+  src = "/media/ports/sega-gt-online/photo-mode.png"
+  alt = "Photo Mode in Sega GT Online showing Orbit Car framing, Rule of Thirds grid, and real-time color grading controls"
+  caption = "Photo Mode — Freeze any 3D scene with Free Cam / Orbit Car, thin-lens bokeh DoF, real-time color grading, and lossless PNG export"
 [[gallery]]
   src = "/media/ports/sega-gt-online/hood-camera.png"
   alt = "Chassis-mounted hood camera with shadows, sun shafts, and high-res mirror"

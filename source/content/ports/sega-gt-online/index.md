@@ -161,7 +161,8 @@ videosLead = "Gameplay and showcase videos from the community."
   items = [
     { name = "Complete game", desc = "SEGA GT 2002 career, Quick Battle (1–4P split-screen & Watch), Chronicle, Gathering, Time Attack, and Replay Studio." },
     { name = "Restored Xbox Live content", desc = "All 9 Xbox Live prize cars and 7 online upgrade parts integrated into Career by default (both toggleable)." },
-    { name = "Extra toggles", desc = "11 cut disc cars (Unreleased & Unfinished maker) and a Quick Battle 6-car opponent picker." },
+    { name = "Mods (optional, default off)", desc = "Extra race laps (+1 to +20 for offline circuit races), Quick Battle 6-car opponent picker, 11 cut disc cars (Unreleased & Unfinished maker), unrestricted Parts Shop upgrades, and race cheats." },
+    { name = "Career randomizer (live, seeded)", desc = "All cars buyable in Car Shop (prize, Chronicle, and Xbox Live models without modifying saves), shuffled car prices with Day-1 starter protection, randomized Career prize cars (Shuffle or Any car), and randomized Career AI rivals (Class-matched or Any car) driven by a shared seed." },
     { name = "Camera & FOV (live)", desc = "Adjustable driving FOV (40°–85°), dynamic speed FOV (+0°–15°), chase camera distance (-2.0 m to +3.0 m), height (-0.4 m to +1.2 m), yaw stiffness (original loose to rigid), look-to-apex (0°–15°), hood camera, and 360° right-stick orbit." },
     { name = "Showroom & garage", desc = "Showroom inspect/zoom/hide-UI, stock spec comparison, 360° parts preview, and garage sorting & favourites." },
     { name = "QoL & multiplayer", desc = "Live km/h ↔ MPH toggle, quick retry, AI difficulty, Skip Intro, rotating save backups, Sega GT 2002 save import, UDP System Link (up to 6 PCs, port 37680), and 7 languages (6 original + Greek)." }

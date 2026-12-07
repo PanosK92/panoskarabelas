@@ -107,6 +107,7 @@ videosLead = "Gameplay and showcase videos from the community."
   ]
   items = [
     { name = "PBR & Clear-Coat", tag = "Default ON", desc = "Metallic clear-coat car paint, inferred PBR materials, per-pixel track lighting, dynamic headlights, and live environment IBL." },
+    { name = "OEM Factory Car Paints", tag = "Default ON", desc = "All 813 paint slots across 175 cars upgraded to authentic manufacturer colors with per-paint PBR finishes (Solid Gloss, Classic Enamel, Metallic, Pearlescent, Deep Metallic, Polished Alloy) and live Car Shop paint name labels beside the color swatch." },
     { name = "CORTAO, SSGI & RTGI", tag = "DX12 / VK", desc = "Grounded CORTAO ambient occlusion with one diffuse indirect bounce (SSGI), plus experimental DXR 1.1 path-traced GI (WIP)." },
     { name = "Shadows & SSR", tag = "Default ON", desc = "Cascaded sun shadows, dedicated player-car shadow map, headlight shadows, contact shadows, and screen-space reflections." },
     { name = "Volumetrics, HDR & Post", tag = "Default ON", desc = "Sun shafts, 16-bit HDR + GT7 tone mapping, auto-exposure, bloom, curved radial wheel motion blur, optical bokeh DoF, and FidelityFX CAS." },

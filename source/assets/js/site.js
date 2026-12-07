@@ -292,6 +292,67 @@
         dialog.addEventListener("close", function () { document.documentElement.classList.remove("has-lightbox"); });
     }
 
+    /* ---------- native port tabbed comparisons & sticky nav scroll-spy ---------- */
+
+    function initCompareSwitchers() {
+        document.querySelectorAll("[data-compare-switcher]").forEach(function (switcher) {
+            var tabs = Array.from(switcher.querySelectorAll("[data-compare-tab]"));
+            var panels = Array.from(switcher.querySelectorAll("[data-compare-panel]"));
+            if (!tabs.length || !panels.length) return;
+
+            function activate(index) {
+                tabs.forEach(function (tab, i) {
+                    var active = i === index;
+                    tab.setAttribute("aria-selected", active ? "true" : "false");
+                    tab.setAttribute("tabindex", active ? "0" : "-1");
+                });
+                panels.forEach(function (panel, i) {
+                    panel.hidden = i !== index;
+                });
+            }
+
+            tabs.forEach(function (tab, index) {
+                tab.addEventListener("click", function () {
+                    activate(index);
+                });
+                tab.addEventListener("keydown", function (e) {
+                    if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+                        e.preventDefault();
+                        var next = (index + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length;
+                        activate(next);
+                        tabs[next].focus();
+                    }
+                });
+            });
+        });
+    }
+
+    function initPortNavSpy() {
+        var nav = document.querySelector("[data-port-nav]");
+        if (!nav || !("IntersectionObserver" in window)) return;
+        var links = Array.from(nav.querySelectorAll(".port-nav__links a[href^='#']"));
+        var targets = links.map(function (a) {
+            return { link: a, el: document.querySelector(a.getAttribute("href")) };
+        }).filter(function (item) { return item.el; });
+        if (!targets.length) return;
+
+        function setActive(link) {
+            links.forEach(function (a) { a.classList.toggle("is-active", a === link); });
+        }
+
+        var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    var hit = targets.find(function (t) { return t.el === entry.target; });
+                    if (hit) setActive(hit.link);
+                }
+            });
+        }, { rootMargin: "-20% 0px -65% 0px", threshold: 0 });
+
+        targets.forEach(function (t) { observer.observe(t.el); });
+        setActive(targets[0].link);
+    }
+
     /* ---------- boot ---------- */
 
     function init() {
@@ -300,6 +361,8 @@
         initReveal();
         initVideos();
         initCompare();
+        initCompareSwitchers();
+        initPortNavSpy();
         initCodeCopy();
         initGallery();
         document.querySelectorAll("[data-scene-viewer]").forEach(function (viewer) {

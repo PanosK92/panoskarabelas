@@ -5,37 +5,69 @@
     <section class="port-hero" aria-labelledby="port-title">
         <div class="port-hero__image">{{ partial "image.html" (dict "src" $p.hero "alt" $p.heroAlt "widths" (slice 960 1600 2560) "sizes" "100vw" "eager" true) }}</div>
         <div class="container port-hero__content">
-            <a class="port-back mono" href="{{ "/ports/" | relURL }}">← Recompilations</a>
-            <p class="port-eyebrow mono">{{ $p.heroEyebrow | default "Hybrid recompilation" }} <span>{{ $p.origin }} → {{ $p.platform | default "Windows" }}</span></p>
-            <h1 id="port-title">{{ range $i, $line := $p.heroLines }}<span>{{ $line }}{{ if eq $i (sub (len $p.heroLines) 1) }}<span class="port-period">.</span>{{ end }}</span>{{ end }}</h1>
-            <p class="port-hero__lead">{{ $p.lead }}</p>
-            <p class="port-hero__summary">{{ $p.summary }}</p>
-            <div class="btn-row port-hero__actions">
-                <a class="btn btn--primary" href="{{ if $p.release.url }}{{ $p.release.url }}{{ else }}#release{{ end }}"{{ if $p.release.url }} target="_blank" rel="noopener"{{ end }}>{{ if $p.release.url }}Download latest release{{ else }}Release &amp; setup{{ end }} <span aria-hidden="true">↗</span></a>
-                {{ with $p.release.repo }}<a class="port-inline" href="{{ . }}" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>{{ end }}
-                <a class="port-inline" href="#improvements">Features <span aria-hidden="true">↓</span></a>
+            <div class="port-hero__top mono">
+                <a class="port-back" href="{{ "/ports/" | relURL }}">← Recompilations</a>
+                <span class="port-hero__origin">{{ $p.origin }} → {{ $p.platform | default "Windows" }}</span>
             </div>
-            <div class="port-hero__baseline mono"><span><i class="live-dot" aria-hidden="true"></i> {{ $p.status }}</span><span>{{ $p.rendererLabel }}</span><span>By Panos Karabelas</span></div>
+            <div class="port-hero__main">
+                <p class="port-eyebrow mono">{{ $p.heroEyebrow | default "Hybrid recompilation" }}</p>
+                <h1 id="port-title">{{ range $i, $line := $p.heroLines }}<span>{{ $line }}{{ if eq $i (sub (len $p.heroLines) 1) }}<span class="port-period">.</span>{{ end }}</span>{{ end }}</h1>
+                <p class="port-hero__lead">{{ $p.lead }}</p>
+                <p class="port-hero__summary">{{ $p.summary }}</p>
+                {{ with $p.cardTags }}
+                <ul class="port-hero__pills mono" aria-label="Key capabilities">
+                    {{ range . }}<li>{{ . }}</li>{{ end }}
+                </ul>
+                {{ end }}
+                <div class="btn-row port-hero__actions">
+                    <a class="btn btn--primary" href="{{ if $p.release.url }}{{ $p.release.url }}{{ else }}#release{{ end }}"{{ if $p.release.url }} target="_blank" rel="noopener"{{ end }}>{{ if $p.release.url }}Download latest release{{ else }}Release &amp; setup{{ end }} <span aria-hidden="true">↗</span></a>
+                    {{ with $p.release.hdTexturesUrl }}<a class="btn port-hero__btn-ghost" href="{{ . }}" target="_blank" rel="noopener">{{ $p.release.hdTexturesShort | default "HD Texture Pack" }} <span aria-hidden="true">↗</span></a>{{ end }}
+                    {{ with $p.release.repo }}<a class="port-inline" href="{{ . }}" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>{{ end }}
+                    {{ with $compare_number }}<a class="port-inline" href="#comparison-{{ . }}">Before / After <span aria-hidden="true">↓</span></a>{{ else }}<a class="port-inline" href="#improvements">Features <span aria-hidden="true">↓</span></a>{{ end }}
+                </div>
+            </div>
+            <div class="port-hero__baseline mono">
+                <span><i class="live-dot" aria-hidden="true"></i> {{ $p.status }}</span>
+                <span>{{ $p.rendererLabel }}</span>
+                {{ with $p.updated }}<span>Updated {{ . }}</span>{{ end }}
+                <span>By Panos Karabelas</span>
+            </div>
         </div>
     </section>
-    <div class="container port-highlights">{{ range $p.highlights }}<div><strong>{{ .value }}</strong><span class="mono">{{ .label }}</span></div>{{ end }}</div>
-    <nav class="container port-nav mono" aria-label="On this page">
-        <a href="#improvements">How it works</a>
-        {{ with $compare_number }}<a href="#comparison-{{ . }}">{{ $p.comparisonNav | default "Comparison" }}</a>{{ end }}
-        <a href="#features">Features</a>
-        {{ with $p.gallery }}<a href="#gallery">Captures</a>{{ end }}
-        {{ with $p.videos }}<a href="#videos">Videos</a>{{ end }}
-        <a href="#release">Download &amp; setup</a>
-        {{ with $p.faq }}<a href="#faq">FAQ</a>{{ end }}
+
+    <div class="container port-highlights">
+        {{ range $p.highlights }}
+        <div class="port-highlight"><strong>{{ .value }}</strong><span class="mono">{{ .label }}</span></div>
+        {{ end }}
+    </div>
+
+    <nav class="port-nav-wrap mono" aria-label="On this page" data-port-nav>
+        <div class="container port-nav">
+            <div class="port-nav__links">
+                <a href="#improvements">Overview</a>
+                {{ with $compare_number }}<a href="#comparison-{{ . }}">{{ $p.comparisonNav | default "Before / After" }}</a>{{ end }}
+                <a href="#features">Features</a>
+                {{ with $p.gallery }}<a href="#gallery">Captures</a>{{ end }}
+                {{ with $p.videos }}<a href="#videos">Videos</a>{{ end }}
+                <a href="#release">Download</a>
+                {{ with $p.faq }}<a href="#faq">FAQ</a>{{ end }}
+            </div>
+            {{ if $p.release.url }}
+            <a class="port-nav__cta" href="{{ $p.release.url }}" target="_blank" rel="noopener">Download <span aria-hidden="true">↗</span></a>
+            {{ end }}
+        </div>
     </nav>
+
     <section class="container port-intro" id="improvements">
         <div class="port-editorial">
             <div><p class="port-eyebrow mono">{{ $p.intro.eyebrow | default "How it works" }}</p><h2>{{ $p.intro.title }}</h2></div>
             <div class="port-intro__copy">{{ range $p.intro.paragraphs }}<p>{{ . }}</p>{{ end }}</div>
         </div>
     </section>
+
     <section class="container port-features" id="features" aria-label="Features">
         {{ range $p.features }}
+        {{ $feature := . }}
         <article class="port-feature"{{ with .anchor }} id="{{ . }}"{{ end }}>
             <header class="port-feature__head">
                 <div class="port-feature__rail mono"><span>{{ .number }}</span><span>{{ .label }}</span></div>
@@ -45,12 +77,67 @@
                 </div>
             </header>
             <div class="port-feature__body">
-                {{ $feature := . }}{{ with .image }}{{ $img := resources.Get (strings.TrimPrefix "/" .) }}<a class="port-feature__image gallery-zoom" href="{{ $img.RelPermalink }}" data-gallery-image data-caption="{{ $feature.label }} / {{ $feature.title }}" aria-label="Enlarge screenshot">{{ partial "image.html" (dict "src" . "alt" $feature.alt "widths" (slice 640 1280 1920) "sizes" "(max-width: 760px) 100vw, 960px") }}<span class="gallery-zoom__icon" aria-hidden="true">↗</span></a>{{ end }}
+                {{ with .comparisons }}
+                <section class="port-comparisons" id="comparison-{{ $feature.number }}" aria-labelledby="comparison-title-{{ $feature.number }}" data-compare-switcher>
+                    <div class="port-comparisons__head">
+                        <div>
+                            <p class="port-eyebrow mono">{{ $feature.comparisonEyebrow }}</p>
+                            <h3 id="comparison-title-{{ $feature.number }}">{{ $feature.comparisonTitle }}</h3>
+                        </div>
+                        <p>{{ $feature.comparisonIntro }}</p>
+                    </div>
+                    {{ if gt (len .) 1 }}
+                    <div class="port-comparisons__tabs mono" role="tablist" aria-label="Comparison scenes">
+                        {{ range $idx, $cmp := . }}
+                        <button class="port-comparisons__tab" type="button" role="tab" id="cmp-tab-{{ $feature.number }}-{{ $idx }}" aria-controls="cmp-panel-{{ $feature.number }}-{{ $idx }}" aria-selected="{{ if eq $idx 0 }}true{{ else }}false{{ end }}" data-compare-tab="{{ $idx }}">
+                            <span class="port-comparisons__tab-num">{{ printf "%02d" (add $idx 1) }}</span>
+                            <span>{{ $cmp.tab | default $cmp.title }}</span>
+                        </button>
+                        {{ end }}
+                    </div>
+                    {{ end }}
+                    <div class="port-comparisons__stage">
+                        {{ range $idx, $cmp := . }}
+                        <div class="port-comparisons__panel" role="tabpanel" id="cmp-panel-{{ $feature.number }}-{{ $idx }}" aria-labelledby="cmp-tab-{{ $feature.number }}-{{ $idx }}" data-compare-panel="{{ $idx }}"{{ if ne $idx 0 }} hidden{{ end }}>
+                            {{ partial "native-port-compare.html" $cmp }}
+                        </div>
+                        {{ end }}
+                    </div>
+                    {{ with $feature.comparisonNote }}<p class="port-note">{{ . }}</p>{{ end }}
+                </section>
+                {{ end }}
+
+                {{ with .image }}
+                {{ $img := resources.Get (strings.TrimPrefix "/" .) }}
+                <a class="port-feature__image gallery-zoom" href="{{ $img.RelPermalink }}" data-gallery-image data-caption="{{ $feature.label }} — {{ $feature.title }}" aria-label="Enlarge screenshot: {{ $feature.alt }}">
+                    {{ partial "image.html" (dict "src" . "alt" $feature.alt "widths" (slice 640 1280 1920) "sizes" "(max-width: 760px) 100vw, 1312px") }}
+                    <span class="gallery-zoom__icon" aria-hidden="true">↗</span>
+                </a>
+                {{ end }}
+
+                {{ with .images }}
+                <div class="port-feature__media-grid">
+                    {{ range . }}
+                    {{ $img := resources.Get (strings.TrimPrefix "/" .src) }}
+                    <figure class="port-feature__media-card">
+                        <a class="gallery-zoom" href="{{ $img.RelPermalink }}" data-gallery-image data-caption="{{ .caption }}" aria-label="Enlarge screenshot: {{ .alt }}">
+                            {{ partial "image.html" (dict "src" .src "alt" .alt "widths" (slice 640 1280 1920) "sizes" "(max-width: 760px) 100vw, 640px") }}
+                            <span class="gallery-zoom__icon" aria-hidden="true">↗</span>
+                        </a>
+                        {{ with .caption }}<figcaption class="mono">{{ . }}</figcaption>{{ end }}
+                    </figure>
+                    {{ end }}
+                </div>
+                {{ end }}
+
                 {{ with .items }}
                 <dl class="port-specs{{ with $feature.anchor }} port-specs--{{ . }}{{ end }}">
                     {{ range . }}
                     <div class="port-specs__row">
-                        <dt{{ with .icon }} class="has-icon"{{ end }}>{{ with .icon }}<span class="port-spec-icon">{{ partial "icon.html" . }}</span>{{ end }}{{ .name }}</dt>
+                        <dt{{ with .icon }} class="has-icon"{{ end }}>
+                            <span class="port-specs__name">{{ with .icon }}<span class="port-spec-icon">{{ partial "icon.html" . }}</span>{{ end }}{{ .name }}</span>
+                            {{ with .tag }}<span class="port-spec-tag mono{{ if eq . "Optional Mod" }} port-spec-tag--mod{{ else if eq . "Default ON" }} port-spec-tag--on{{ end }}">{{ . }}</span>{{ end }}
+                        </dt>
                         <dd>{{ .desc }}</dd>
                     </div>
                     {{ end }}
@@ -58,27 +145,19 @@
                 {{ end }}
                 {{ with .points }}<ul class="port-feature__points">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
                 {{ with .note }}<p class="port-note">{{ . }}</p>{{ end }}
-                {{ with .comparisons }}
-                <section class="port-comparisons" id="comparison-{{ $feature.number }}" aria-labelledby="comparison-title-{{ $feature.number }}">
-                    <div class="port-comparisons__head">
-                        <div><p class="port-eyebrow mono">{{ $feature.comparisonEyebrow }}</p><h3 id="comparison-title-{{ $feature.number }}">{{ $feature.comparisonTitle }}</h3></div>
-                        <p>{{ $feature.comparisonIntro }}</p>
-                    </div>
-                    <div class="port-comparisons__grid">{{ range . }}{{ partial "native-port-compare.html" . }}{{ end }}</div>
-                    {{ with $feature.comparisonNote }}<p class="port-note">{{ . }}</p>{{ end }}
-                </section>
-                {{ end }}
             </div>
         </article>
         {{ end }}
     </section>
+
     {{ with $p.gallery }}
     <section class="port-gallery-section" id="gallery"><div class="container">
-        <div class="section-kicker mono"><span>Captures</span><span>From the native PC build</span></div>
+        <div class="section-kicker mono"><span>Captures</span><span>Direct from the native PC build</span></div>
         <div class="port-editorial"><h2>In-game captures</h2><p>{{ $p.galleryLead | default "Captured directly from the native Windows renderer." }}</p></div>
         <div class="port-gallery">{{ range . }}{{ $img := resources.Get (strings.TrimPrefix "/" .src) }}<figure><a class="gallery-zoom" href="{{ $img.RelPermalink }}" data-gallery-image data-caption="{{ .caption }}" aria-label="Enlarge: {{ .alt }}">{{ partial "image.html" (dict "src" .src "alt" .alt "widths" (slice 640 1280 1920) "sizes" "(max-width: 760px) 100vw, 640px") }}<span class="gallery-zoom__icon" aria-hidden="true">↗</span></a><figcaption class="mono">{{ .caption }}</figcaption></figure>{{ end }}</div>
     </div></section>
     {{ end }}
+
     {{ with $p.videos }}
     <section class="container port-videos-section" id="videos">
         <div class="section-kicker mono"><span>Videos</span><span>Gameplay &amp; community coverage</span></div>
@@ -86,11 +165,22 @@
         <div class="port-videos">{{ range . }}{{ partial "video.html" (dict "id" .id "title" .title "caption" .caption "start" .start) }}{{ end }}</div>
     </section>
     {{ end }}
+
     <section class="container port-release" id="release">
         <div class="port-release__head">
             <p class="port-eyebrow mono">{{ $p.releaseEyebrow }}</p>
             <h2>{{ if $p.release.url }}{{ $p.readyTitle }}{{ else }}{{ $p.release.heading | default $p.readyTitle }}{{ end }}</h2>
             <p>{{ $p.release.note }}</p>
+            {{ with $p.platforms }}
+            <div class="port-platforms mono">
+                {{ range . }}
+                <div class="port-platform-pill">
+                    {{ with .icon }}<span class="port-spec-icon">{{ partial "icon.html" . }}</span>{{ end }}
+                    <div><strong>{{ .name }}</strong><span>{{ .binary }}</span></div>
+                </div>
+                {{ end }}
+            </div>
+            {{ end }}
             <div class="btn-row port-release__actions">
                 {{ if $p.release.url }}<a class="btn btn--primary" href="{{ $p.release.url }}" target="_blank" rel="noopener">{{ $p.release.buttonLabel | default "Download on GitHub Releases" }} ↗</a>{{ else }}<p class="port-release__status mono"><i class="live-dot" aria-hidden="true"></i> {{ $p.release.label }}</p>{{ end }}
                 {{ with $p.release.hdTexturesUrl }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener">{{ $p.release.hdTexturesLabel | default "Download HD Texture Pack" }} ↗</a>{{ end }}
@@ -113,6 +203,7 @@
         </aside>
         {{- end }}
     </section>
+
     {{ with $p.faq }}
     <section class="container port-faq" id="faq"><div class="port-faq__head"><p class="port-eyebrow mono">{{ $p.faqEyebrow }}</p><h2>FAQ</h2></div><div class="port-faq__grid">{{ range . }}<details><summary>{{ .question }}<span aria-hidden="true">+</span></summary><p>{{ .answer }}</p></details>{{ end }}</div></section>
     {{ end }}

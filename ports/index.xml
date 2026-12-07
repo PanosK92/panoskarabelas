@@ -7,14 +7,14 @@
 		<generator>Hugo -- 0.164.0</generator>
 		<language>en</language>
 		<copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright>
-		<lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+		<lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
 		<atom:link href="https://panoskarabelas.com/ports/index.xml" rel="self" type="application/rss+xml" />
 		
 		<item>
 			<title>Sega GT Online</title>
 			<link>https://panoskarabelas.com/ports/sega-gt-online/</link>
-			<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate><author>Panos Karabelas</author><guid>https://panoskarabelas.com/ports/sega-gt-online/</guid>
-			<description><![CDATA[Sega GT Online for Windows &amp; Linux: standalone native PC recompilation with Direct3D 12 &amp; Vulkan rendering, PBR, HDR, DLSS/FSR/XeSS, frame generation, optional HD texture pack, DualSense, wheel support, and System Link.]]></description><content type="text/html" mode="escaped"><![CDATA[<p>Sega GT Online for Windows &amp; Linux: standalone native PC recompilation with Direct3D 12 &amp; Vulkan rendering, PBR, HDR, DLSS/FSR/XeSS, frame generation, optional HD texture pack, DualSense, wheel support, System Link, and auto-updating. <a href="/ports/sega-gt-online/">View details</a>.</p>
+			<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate><author>Panos Karabelas</author><guid>https://panoskarabelas.com/ports/sega-gt-online/</guid>
+			<description><![CDATA[Sega GT Online for Windows &amp; Linux: standalone native PC recompilation with Direct3D 12 &amp; Vulkan rendering, PBR, HDR, DLSS/FSR/XeSS, frame generation, Photo Mode, Paint Studio, Parts Shop Dyno, Career Randomizer, optional HD texture pack, DualSense, wheels, and System Link.]]></description><content type="text/html" mode="escaped"><![CDATA[<p>Sega GT Online for Windows &amp; Linux: standalone native PC recompilation with Direct3D 12 &amp; Vulkan rendering, PBR, HDR, DLSS/FSR/XeSS, frame generation, Photo Mode, Paint Studio, Parts Shop Dyno, Career Randomizer, optional HD texture pack, DualSense, wheel support, System Link, and auto-updating. <a href="/ports/sega-gt-online/">View details</a>.</p>
 ]]></content>
 		</item>
 	</channel>

@@ -46,8 +46,8 @@ videosLead = "Gameplay and showcase videos from the community."
   repo = "https://github.com/PanosK92/sega_gt_online_recompilation"
   issues = "https://github.com/PanosK92/sega_gt_online_recompilation/issues"
   hdTexturesUrl = "https://www.dropbox.com/scl/fi/ftibrjxyeoxjjx9vdenf7/sega_gt_online_hd_textures.zip?rlkey=lp341sw8mdpdwcmwkfj6cd6i8&dl=1"
-  hdTexturesLabel = "Optional HD Texture Pack (775 MB)"
-  hdTexturesShort = "HD Texture Pack (775 MB)"
+  hdTexturesLabel = "Optional HD Texture Pack (1.25 GB)"
+  hdTexturesShort = "HD Texture Pack (1.25 GB)"
   buttonLabel = "Download on GitHub Releases"
   heading = "Download for Windows & Linux"
   note = "Single standalone executable per platform with launcher, shaders, patched SDL3, and runtime libraries bundled inside."
@@ -111,7 +111,7 @@ videosLead = "Gameplay and showcase videos from the community."
     { name = "CORTAO, SSGI & RTGI", tag = "DX12 / VK", desc = "Grounded CORTAO ambient occlusion with one diffuse indirect bounce (SSGI), plus experimental DXR 1.1 path-traced GI (WIP)." },
     { name = "Shadows & SSR", tag = "Default ON", desc = "Cascaded sun shadows, dedicated player-car shadow map, headlight shadows, contact shadows, and screen-space reflections." },
     { name = "Volumetrics, HDR & Post", tag = "Default ON", desc = "Sun shafts, 16-bit HDR + GT7 tone mapping, auto-exposure, bloom, curved radial wheel motion blur, optical bokeh DoF, and FidelityFX CAS." },
-    { name = "HD Texture Pack (775 MB)", tag = "Optional", desc = "2K PBR roads, curbs, grass, gravel, snow, showroom, garage & tires (albedo/normal/ORM) plus 4× remastered UI in BC7/BC5. Auto-detected in textures/." },
+    { name = "HD Texture Pack (1.25 GB)", tag = "Optional", desc = "Curated PBR roads, curbs, shoulders, grass, gravel, snow, showroom, garage & tires (~500 sets) plus 2,368 remastered core UI/HUD/menu sprites in BC7/BC5. Auto-detected in textures/." },
     { name = "Live Ctrl+G Toggle", tag = "Live", desc = "Flip all visual upgrades on or off instantaneously during gameplay, replays, or showroom to verify faithfulness against original Xbox output." }
   ]
 

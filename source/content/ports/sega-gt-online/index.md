@@ -10,7 +10,7 @@ heroEyebrow = "Native PC Recompilation"
 lead = "The complete Xbox racer, natively recompiled for Windows & Linux."
 summary = "Original European Xbox game logic statically translated into C++, paired with a Direct3D 12 & Vulkan renderer, PBR lighting, Photo Mode, Paint Studio, DualSense & wheel rigs, and System Link — all in one self-updating binary."
 status = "Complete"
-updated = "7 December 2026"
+updated = "13 December 2026"
 platform = "Windows & Linux"
 origin = "Xbox"
 originalPublisher = "SEGA"
@@ -18,7 +18,7 @@ heroLines = ["SEGA GT", "ONLINE"]
 identity = "sega-gt"
 rendererLabel = "Direct3D 12 & Vulkan"
 hero = "/media/ports/sega-gt-online/compare-dof-on.png"
-heroAlt = "Classic sports cars racing down Buffalo Hill with optical bokeh depth of field in the Sega GT Online PC recompilation"
+heroAlt = "Gold 2002 Ford GT Concept with black racing stripes in front of the blurred trackside signs at Blue Steel Speedway"
 cardTags = ["Windows & Linux x64", "DX12 & Vulkan", "PBR · HDR · DLSS · 2× FG", "Self-Updating"]
 releaseEyebrow = "Download & Setup"
 readyTitle = "Download for Windows & Linux"
@@ -82,7 +82,7 @@ videosLead = "Gameplay and showcase videos from the community."
   label = "Single self-updating binary"
 [[highlights]]
   value = "DX12 & Vulkan"
-  label = "PBR, CORTAO, SSGI & HDR"
+  label = "PBR, CORTAO & HDR"
 [[highlights]]
   value = "Up to 12×"
   label = "Scale + DLSS, FSR, XeSS & 2× FG"
@@ -97,20 +97,20 @@ videosLead = "Gameplay and showcase videos from the community."
   title = "Modern renderer, every effect optional"
   body = "Native Direct3D 12 and Vulkan replacement for Xbox Direct3D 8. Toggle individual passes in the launcher or press Ctrl+G mid-frame to compare directly against the untouched original look."
   comparisonEyebrow = "Interactive Before / After"
-  comparisonTitle = "Compare original Xbox vs. native PC"
-  comparisonIntro = "Switch scenes below and drag the divider (or use arrow keys when focused) to inspect PBR paint, shadows, sun shafts, and optical bokeh at full width."
-  comparisonNote = "Still SDR captures cannot show 16-bit HDR highlight headroom or radial wheel motion blur in motion."
+  comparisonTitle = "Compare lighting and depth of field"
+  comparisonIntro = "Choose a scene and drag the divider, or focus it and use the arrow keys. The showroom and race compare Ctrl+G off and on. Photo Mode isolates depth of field."
+  comparisonNote = "Both sides of each comparison come from the native PC renderer in SDR."
   comparisons = [
-    { tab = "Showroom PBR", title = "Car showroom — PBR metallic paint & SSR floor", before = "/media/ports/sega-gt-online/compare-showroom-off.png", after = "/media/ports/sega-gt-online/compare-showroom-on.png", caption = "Mitsubishi Lancer Evolution VI (Ctrl+G off vs. on): true metallic clear-coat PBR, live IBL, CORTAO ambient occlusion, and grounded screen-space floor reflections." },
-    { tab = "Optical Bokeh DoF", title = "Buffalo Hill — Linear-HDR circular bokeh", before = "/media/ports/sega-gt-online/compare-dof-off.png", after = "/media/ports/sega-gt-online/compare-dof-on.png", beforeLabel = "Depth of field off", afterLabel = "Depth of field on", caption = "Optical thin-lens circular bokeh locked onto your car, keeping nearby rivals and tarmac tack-sharp while softly melting the pit wall and horizon." },
-    { tab = "In-Game Lighting", title = "Track lighting — sun shafts, shadows & GT7 tone map", before = "/media/ports/sega-gt-online/compare-race-off.png", after = "/media/ports/sega-gt-online/compare-race-on.png", caption = "Toyota Celica 1600GT (Ctrl+G off vs. on): volumetric sun shafts, cascaded track & car shadows, 2K PBR tarmac, and GT7 highlight tone mapping." }
+    { tab = "Showroom", title = "Ford Mustang GT in the showroom", before = "/media/ports/sega-gt-online/compare-showroom-off.png", after = "/media/ports/sega-gt-online/compare-showroom-on.png", caption = "Follow the reflections across the red paint and the floor. The enhanced view combines clear-coat paint with Aether GI and ray-traced reflections." },
+    { tab = "Photo Mode", title = "2002 Ford GT Concept at Blue Steel Speedway", before = "/media/ports/sega-gt-online/compare-dof-off.png", after = "/media/ports/sega-gt-online/compare-dof-on.png", beforeLabel = "Depth of field off", afterLabel = "Depth of field on", caption = "At f/4, the black stripes on the hood stay sharp as the trackside signs fall out of focus. Only the lens blur changes. Both shots use the same camera and Aether GI." },
+    { tab = "Race", title = "Nissan Skyline GT-R V-spec II (R34) at Iron City Circuit", before = "/media/ports/sega-gt-online/compare-race-off.png", after = "/media/ports/sega-gt-online/compare-race-on.png", caption = "Look for the sunset reflected on the roof and the long shadow across the track. The Skyline stayed still while the race timer and minimap advanced between captures." }
   ]
   items = [
     { name = "PBR & Clear-Coat", tag = "Default ON", desc = "Metallic clear-coat car paint, inferred PBR materials, per-pixel track lighting, dynamic headlights, and live environment IBL." },
     { name = "OEM Factory Car Paints", tag = "Default ON", desc = "All 813 paint slots across 175 cars upgraded to authentic manufacturer colors with per-paint PBR finishes (Solid Gloss, Classic Enamel, Metallic, Pearlescent, Deep Metallic, Polished Alloy) and live Car Shop paint name labels beside the color swatch." },
-    { name = "CORTAO, SSGI & RTGI", tag = "DX12 / VK", desc = "Grounded CORTAO ambient occlusion with one diffuse indirect bounce (SSGI), plus experimental DXR 1.1 path-traced GI (WIP)." },
-    { name = "Shadows & SSR", tag = "Default ON", desc = "Cascaded sun shadows, dedicated player-car shadow map, headlight shadows, contact shadows, and screen-space reflections." },
-    { name = "Volumetrics, HDR & Post", tag = "Default ON", desc = "Sun shafts, 16-bit HDR + GT7 tone mapping, auto-exposure, bloom, curved radial wheel motion blur, optical bokeh DoF, and FidelityFX CAS." },
+    { name = "Aether GI", tag = "Optional · DXR 1.1", desc = "Multi-bounce global illumination reuses light from earlier frames to carry color between surfaces. Aether GI replaces screen-space reflections with ray-traced reflections. Enable it under Graphics → Materials and lighting on Windows with Direct3D 12 and DXR 1.1." },
+    { name = "Ambient occlusion & shadows", tag = "DX12 / VK", desc = "CORTAO darkens creases and contact areas independently of Aether GI and shadows. Enhanced shadows include cascaded sun shadows, a dedicated player-car shadow map, headlight shadows and contact shadows." },
+    { name = "Volumetrics, HDR & Post", tag = "Optional", desc = "Sun shafts, 16-bit HDR + GT7 tone mapping, auto-exposure, bloom, curved radial wheel motion blur, optical bokeh DoF, and FidelityFX CAS." },
     { name = "HD Texture Pack (1.25 GB)", tag = "Optional", desc = "Curated PBR roads, curbs, shoulders, grass, gravel, snow, showroom, garage & tires (~500 sets) plus 2,368 remastered core UI/HUD/menu sprites in BC7/BC5. Auto-detected in textures/." },
     { name = "Live Ctrl+G Toggle", tag = "Live", desc = "Flip all visual upgrades on or off instantaneously during gameplay, replays, or showroom to verify faithfulness against original Xbox output." }
   ]
@@ -122,7 +122,7 @@ videosLead = "Gameplay and showcase videos from the community."
   title = "Freeze any 3D scene & shoot lossless stills"
   body = "Press P on keyboard or L3+R3 on controller anytime in a race, replay, showroom, or garage to freeze the scene and audio, hide HUD, and compose shots with real-time optics and film grading."
   image = "/media/ports/sega-gt-online/photo-mode.png"
-  alt = "Photo Mode in Sega GT Online showing Orbit Car framing, Rule of Thirds grid, and real-time color grading controls"
+  alt = "Rear view of the gold Ford GT Concept in Photo Mode with Orbit Car, the Cinematic filter and a rule-of-thirds grid"
   items = [
     { name = "Free Cam & Orbit Car", tag = "P / L3+R3", desc = "Full 6-DoF Free Cam (WASD / mouse drag / sticks) or car-locked Orbit Car (C / Triangle) with 18°–90° focal length, ±45° roll, and move speed." },
     { name = "Optical Thin-Lens DoF", desc = "Auto-focus on the car or manual focus distance (0.5–150 m), f/1.4–f/16 aperture, and bokeh intensity via the linear-HDR circular bokeh pass." },
@@ -152,15 +152,15 @@ videosLead = "Gameplay and showcase videos from the community."
   title = "Expanded 16-car grids, cut cars & seeded runs"
   body = "Every gameplay mod is off by default so vanilla Career stays 100% authentic — flip them on whenever you want bigger packs, custom grids, or fresh seeded randomizer runs."
   images = [
-    { src = "/media/ports/sega-gt-online/handpick-opponents.png", alt = "6-car grid picker in Quick Battle Single Race", caption = "Handpick Opponents — Choose all 5 AI cars, paint colors, Light Tuned setups, or Career Garage builds" },
-    { src = "/media/ports/sega-gt-online/unreleased-cars.png", alt = "11 cut original car models in Car Maker Select", caption = "11 Cut Disc Cars — Optional Unreleased & Unfinished maker restoring models left on the Xbox disc" }
+    { src = "/media/ports/sega-gt-online/handpick-opponents.png", alt = "Five cars selected on the Quick Battle grid with Dodge highlighted for the sixth slot", caption = "Handpick opponents — A Viper, Skyline, Corvette, Mustang and NSX are on the grid. Choose the sixth car." },
+    { src = "/media/ports/sega-gt-online/unreleased-cars.png", alt = "The X badge highlighted beside Opel on the Car Maker Select screen", caption = "Unreleased cars — Find nine models under X and two more under Opel." }
   ]
   items = [
     { name = "Expanded 8–16 Car Grids", tag = "Optional Mod", desc = "Scale Official & circuit Event Races up to 16 cars with spline-following starting grids." },
     { name = "Prize Multiplier & Extra Laps", tag = "Optional Mod", desc = "Independent 1.5×–3× Career cash prize multiplier and +1 to +20 extra laps on any race." },
     { name = "Seeded Career Randomizer", tag = "Live · Seeded", desc = "Shared-seed shuffles for Car Shop availability & prices (with Day-1 protection), prize cars, AI rivals, starter car, and custom starting cash ($13k–$1M)." },
     { name = "Handpick 6-Car Grids", tag = "Optional Mod", desc = "Turns Quick Battle Single Race into a 6-car grid picker — pick every rival model, color, tune, or Garage build." },
-    { name = "11 Cut Disc Cars Restored", tag = "Optional Mod", desc = "Adds the Unreleased & Unfinished car maker unlocking 11 cut models left inside the retail disc data." },
+    { name = "11 Cut Disc Cars Restored", tag = "Optional Mod", desc = "Unlocks nine models under Unreleased & Unfinished (X) and adds the Astra Coupe Turbo and Speedster to Opel." },
     { name = "Unrestricted Upgrades & Cheats", tag = "Optional Mod", desc = "Lift Parts Shop class/part restrictions and toggle optional race cheats for sandbox builds." }
   ]
 
@@ -171,8 +171,8 @@ videosLead = "Gameplay and showcase videos from the community."
   title = "High-refresh widescreen, DLSS, live camera & 3D audio"
   body = "Run up to 12× internal resolution and 1000 FPS with modern upscalers, live driving camera tuning, crisp 4× fonts, HRTF spatial sound, and UDP System Link."
   images = [
-    { src = "/media/ports/sega-gt-online/hood-camera.png", alt = "Chassis-mounted hood camera with shadows, sun shafts, and high-res mirror", caption = "Hood Camera & High-Res Mirror — Chassis-mounted view with cascaded bridge shadows and independent 1×–8× mirror scaling" },
-    { src = "/media/ports/sega-gt-online/race-action.png", alt = "Lotus Exige overtaking a Toyota MR2 at 121 km/h in 16:9 widescreen", caption = "16:9 Widescreen & 4× HD Fonts — Unlocked high-refresh racing with auto-anchored HUD and 60 Hz Xbox physics" }
+    { src = "/media/ports/sega-gt-online/hood-camera.png", alt = "View over the Dodge Viper GTS/R hood as it follows a red rival into a right turn at 144 km/h", caption = "Hood camera — Chasing the leader in second place at Wild Country Circuit, with the pack in the rearview mirror" },
+    { src = "/media/ports/sega-gt-online/race-action.png", alt = "Red Dodge Viper GTS/R passing a blue Subaru Impreza at 118 km/h on Wild Country Circuit", caption = "Widescreen chase camera — The Viper pulls alongside the Impreza on the straight at Wild Country Circuit" }
   ]
   items = [
     { name = "Direct3D 12 & Vulkan", tag = "Win / Linux", desc = "Native DX12 (default on Windows) and Vulkan (Windows & Linux); Windowed, Borderless, or Fullscreen (Alt+Enter)." },
@@ -197,28 +197,28 @@ videosLead = "Gameplay and showcase videos from the community."
 
 [[gallery]]
   src = "/media/ports/sega-gt-online/compare-showroom-on.png"
-  alt = "Mitsubishi Lancer Evolution VI in the Sega GT Online showroom with PBR paint and reflections"
-  caption = "Showroom PBR — Metallic clear-coat paint, live IBL, and grounded SSR floor reflections"
+  alt = "Red Ford Mustang GT reflected in the showroom floor"
+  caption = "Ford Mustang GT — Clear-coat paint, Aether GI and ray-traced reflections"
 [[gallery]]
-  src = "/media/ports/sega-gt-online/race-action.png"
-  alt = "Lotus Exige overtaking a Toyota MR2 at 121 km/h with shadows and 4x HD HUD"
-  caption = "In-Game Racing — Lotus Exige vs. MR2 in 16:9 widescreen with cascaded shadows and 4× HD fonts"
+  src = "/media/ports/sega-gt-online/hd-textures-showcase.png"
+  alt = "Yellow 2002 Ford GT Concept on the tiled showroom floor in Car Select"
+  caption = "HD Texture Pack — The Ford GT Concept in Car Select with remastered showroom and menu textures"
 [[gallery]]
   src = "/media/ports/sega-gt-online/compare-race-on.png"
-  alt = "Toyota Celica 1600GT in-game with volumetric sunlight, shadows, and PBR lighting"
-  caption = "Volumetric Lighting — Sunset sun shafts, cascaded track shadows, and GT7 tone mapping"
+  alt = "Blue Nissan Skyline GT-R V-spec II (R34) on the starting straight at sunset"
+  caption = "Iron City Circuit — The setting sun catches the roof of the Skyline and casts a long shadow on the asphalt"
 [[gallery]]
   src = "/media/ports/sega-gt-online/radial-wheel-motion-blur.png"
-  alt = "Toyota Celica 1600GT in motion with curved radial wheel motion blur"
-  caption = "Radial Wheel Blur — Curved spoke blur and depth-aware camera motion blur keeping tires and HUD sharp"
+  alt = "Side view of an orange 2002 Honda NSX Type S at 149 km/h on Iron City Circuit"
+  caption = "Radial wheel blur — The spokes of the NSX blur in an arc while the bodywork and gauges stay sharp"
 [[gallery]]
   src = "/media/ports/sega-gt-online/online-upgrade-parts.png"
-  alt = "Parts Shop showing restored online upgrades and cleaned-up tier names"
-  caption = "Restored Online Parts — All 7 Xbox Live upgrades integrated into Career with clean motorsport tier names"
+  alt = "GT Spec tires selected for a Skyline GT-R in the Parts Shop, showing 76% grip and 91% stability"
+  caption = "Restored online parts — Preview grip and stability before buying GT Spec tires"
 [[gallery]]
   src = "/media/ports/sega-gt-online/language-greek.png"
-  alt = "Greek localization and 4x HD fonts in SEGA GT 2002 career menu"
-  caption = "Greek Localization — Full Greek translation alongside all 6 original European languages"
+  alt = "Official Races highlighted in the Greek SEGA GT 2002 Career menu"
+  caption = "Greek localization — Official Races (Επίσημοι Αγώνες) and its description in Greek"
 
 [[videos]]
   id = "8ikKN8Wbc_0"

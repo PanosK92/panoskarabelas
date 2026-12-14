@@ -166,6 +166,23 @@ videosLead = "Gameplay and showcase videos from the community."
 
 [[features]]
   number = "05"
+  label = "Christmas Mode"
+  anchor = "holiday-drive"
+  title = "Holiday Drive returns to Christmas Fort Raceway"
+  body = "Official Xbox Magazine Demo Disc 14 came with a Christmas version of Sega GT 2002 called Holiday Drive. The European Sega GT Online disc still holds the decorated course, the Wind and Dragon liveries, and A.K.I.O.’s original selection artwork. You can race all three cars without a Career save."
+  images = [
+    { src = "/media/ports/sega-gt-online/holiday-drive-race.png", alt = "A blue Mustang heads toward the Christmas Fort Raceway sign between giant candy canes", caption = "Christmas Fort Raceway — Fireworks above the starting straight." },
+    { src = "/media/ports/sega-gt-online/holiday-drive-akio.png", alt = "The white A.K.I.O. selected with its Ground Effect badge and thumbnail", caption = "A.K.I.O. — Its original badge and thumbnail are back in Car Select." },
+    { src = "/media/ports/sega-gt-online/holiday-drive-wind.png", alt = "Ford Mustang GT390 in blue and white with sweeping graphics along the sides", caption = "Wind — Ford Mustang GT390" },
+    { src = "/media/ports/sega-gt-online/holiday-drive-dragon.png", alt = "Dodge Charger R/T with orange flames sweeping across black bodywork", caption = "Dragon — Dodge Charger R/T" }
+  ]
+  items = [
+    { name = "Christmas mode", tag = "Optional Mod", desc = "Enable Christmas mode in Mods → Cars and parts, restart and open Quick Battle → Single Race. Pick a car and choose the first course, Green Castle Pass Reverse, for the holiday circuit." }
+  ]
+  note = "While enabled, the liveries appear throughout the game and the three-car picker takes priority over Handpick opponents. The retail disc omits the demo music, so you’ll hear a song from the regular race soundtrack."
+
+[[features]]
+  number = "06"
   label = "Display, Camera & Audio"
   anchor = "display"
   title = "High-refresh widescreen, DLSS, live camera & 3D audio"
@@ -184,7 +201,7 @@ videosLead = "Gameplay and showcase videos from the community."
   ]
 
 [[features]]
-  number = "06"
+  number = "07"
   label = "Controls & Wheels"
   anchor = "input"
   title = "DualSense haptics, steering wheels & modern layouts"

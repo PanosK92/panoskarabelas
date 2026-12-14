@@ -10,7 +10,7 @@ heroEyebrow = "Native PC Recompilation"
 lead = "The complete Xbox racer, natively recompiled for Windows & Linux."
 summary = "Original European Xbox game logic statically translated into C++, paired with a Direct3D 12 & Vulkan renderer, PBR lighting, Photo Mode, Paint Studio, DualSense & wheel rigs, and System Link — all in one self-updating binary."
 status = "Complete"
-updated = "13 December 2026"
+updated = "14 December 2026"
 platform = "Windows & Linux"
 origin = "Xbox"
 originalPublisher = "SEGA"
@@ -139,7 +139,7 @@ videosLead = "Gameplay and showcase videos from the community."
   items = [
     { name = "Parts Shop Live Dyno", tag = "Default ON", desc = "Real-time torque/HP curves vs. preview RPM alongside grip, braking, suspension stiffness/ride height, and GT/Works Spec trade-off readouts." },
     { name = "Custom Paint & Finish Studio", tag = "Optional Mod", desc = "Respray any Garage car (K / X / Square) with live HSV color, 12 automotive swatches, and 7 PBR finishes from Gloss & Pearlescent to Satin, Matte & Chrome ($1,500; free factory restore)." },
-    { name = "Restored Xbox Live Content", tag = "Default ON", desc = "All 9 discontinued Xbox Live prize cars and 7 online upgrade parts integrated into SEGA GT 2002 Career (with retroactive unlocks and clear motorsport tier names)." },
+    { name = "Restored Xbox Live Content", tag = "Default ON", desc = "All 9 Xbox Live prize cars and 7 upgrade parts return to Career, with credit for past wins. Two prices looked like placeholders. The Mustang GT Concept cost just $10,000, less than your $13,000 starting cash. It now costs $49,000, and the Jaguar XKR costs $95,000." },
     { name = "Showroom Inspect & 360° Preview", tag = "Default ON", desc = "Rotate, zoom, pause turntable, hide UI, compare specs against your active car, and inspect parts in 360°." },
     { name = "Garage Sorting & Favourites", tag = "Default ON", desc = "Sort owned cars cleanly, pin favourites, and switch km/h ↔ MPH live anywhere in-game." },
     { name = "Photo-Finish Tie Bug Fix", tag = "Default ON", desc = "Fixes the retail Xbox integer 60 Hz tick bug that awarded duplicate 1st places — close finishes now resolve by continuous track progress past the line." }
@@ -150,7 +150,7 @@ videosLead = "Gameplay and showcase videos from the community."
   label = "Mods & Randomizer"
   anchor = "mods"
   title = "Expanded 16-car grids, cut cars & seeded runs"
-  body = "Every gameplay mod is off by default so vanilla Career stays 100% authentic — flip them on whenever you want bigger packs, custom grids, or fresh seeded randomizer runs."
+  body = "Choose bigger grids, pick your opponents, or start a seeded Career. We used comparable cars in the original dealerships to rebalance nine prices across the Xbox Live and cut car lineups."
   images = [
     { src = "/media/ports/sega-gt-online/handpick-opponents.png", alt = "Five cars selected on the Quick Battle grid with Dodge highlighted for the sixth slot", caption = "Handpick opponents — A Viper, Skyline, Corvette, Mustang and NSX are on the grid. Choose the sixth car." },
     { src = "/media/ports/sega-gt-online/unreleased-cars.png", alt = "The X badge highlighted beside Opel on the Car Maker Select screen", caption = "Unreleased cars — Find nine models under X and two more under Opel." }
@@ -158,9 +158,9 @@ videosLead = "Gameplay and showcase videos from the community."
   items = [
     { name = "Expanded 8–16 Car Grids", tag = "Optional Mod", desc = "Scale Official & circuit Event Races up to 16 cars with spline-following starting grids." },
     { name = "Prize Multiplier & Extra Laps", tag = "Optional Mod", desc = "Independent 1.5×–3× Career cash prize multiplier and +1 to +20 extra laps on any race." },
-    { name = "Seeded Career Randomizer", tag = "Live · Seeded", desc = "Shared-seed shuffles for Car Shop availability & prices (with Day-1 protection), prize cars, AI rivals, starter car, and custom starting cash ($13k–$1M)." },
+    { name = "Seeded Career Randomizer", tag = "Live · Seeded", desc = "Use a shared seed to shuffle dealer stock and prices, prizes, rivals, and your starter car. New careers start with the original $13,000 unless you enter another amount from $0 to $9,999,999." },
     { name = "Handpick 6-Car Grids", tag = "Optional Mod", desc = "Turns Quick Battle Single Race into a 6-car grid picker — pick every rival model, color, tune, or Garage build." },
-    { name = "11 Cut Disc Cars Restored", tag = "Optional Mod", desc = "Unlocks nine models under Unreleased & Unfinished (X) and adds the Astra Coupe Turbo and Speedster to Opel." },
+    { name = "11 Cut Disc Cars Restored", tag = "Optional Mod", desc = "Find nine cars under Unreleased & Unfinished (X) and two at Opel. Seven had apparent placeholder prices. Their new prices range from $15,000 for the Celica Liftback to $600,000 for the A.K.I.O." },
     { name = "Unrestricted Upgrades & Cheats", tag = "Optional Mod", desc = "Lift Parts Shop class/part restrictions and toggle optional race cheats for sandbox builds." }
   ]
 
@@ -236,7 +236,7 @@ videosLead = "Gameplay and showcase videos from the community."
   answer = "Both Windows and Linux builds check GitHub Releases on launch, verify SHA-256, update in place, and relaunch automatically."
 [[faq]]
   question = "Are mods enabled by default?"
-  answer = "No — gameplay mods (Paint Studio, 8–16 car grids, prize multipliers, extra laps, cut cars, opponent picker, randomizer) default to off so Career plays authentically out of the box. Restored Xbox Live prize cars and online upgrade parts are on by default and toggleable."
+  answer = "Xbox Live prize cars and upgrade parts are on by default. Cut cars, custom grids, the randomizer and other optional gameplay mods start off. Each car group’s price changes apply only while it’s enabled. The new prices also carry through to resale and the price randomizer."
 [[faq]]
   question = "What if the game crashes or I find a bug?"
   answer = "Crash dumps are saved in crashdumps/ and a built-in dialog links straight to GitHub Issues."

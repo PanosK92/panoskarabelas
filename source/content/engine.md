@@ -9,11 +9,11 @@ image = "/media/engine/showcase_ferrari.jpg"
 
 [live]
   title = "WebGPU demo"
-  lead = "Spartan Engine compiled to WebAssembly, rendering a photoscanned head on your GPU via WebGPU."
+  lead = "Drag across the portrait to guide the eyes and head. Release to bring the gaze back to the camera. Press H to hide or show the controls."
   src = "/engine/live/"
   poster = "/media/engine/showcase_human_close.jpg"
-  alt = "Close-up of a photoscanned head rendered in Spartan Engine"
-  caption = "About 60 MB on first load"
+  alt = "Close-up of the Human example rendered in Spartan Engine"
+  caption = "Spartan Engine in WebAssembly · About 80 MB on first load"
   fallback = "WebGPU is not available in this browser; showing a screenshot instead. Open this page in a recent Chrome, Edge, or Safari to run it live."
 
 [[stats]]

@@ -64,11 +64,23 @@
 
     var frame = document.createElement("iframe");
     frame.src = host.getAttribute("data-engine-live");
-    frame.title = "Spartan Engine running live in the browser";
-    frame.tabIndex = -1;
+    frame.title = "Spartan Engine interactive Human demo";
     frame.setAttribute("allow", "fullscreen; autoplay");
     // the engine page draws its own loading bar, the poster only covers the moment before it appears
-    frame.addEventListener("load", function () { host.classList.add("is-live"); });
+    frame.addEventListener("load", function () {
+        host.classList.add("is-live");
+        {{/* Leave the wheel to the page until the visitor focuses the demo. */ -}}
+        frame.contentWindow.addEventListener("wheel", function (event) {
+            if (document.activeElement !== frame)
+                event.stopImmediatePropagation();
+        }, { capture: true, passive: true });
+    });
+    window.addEventListener("message", function ready(event) {
+        if (event.source !== frame.contentWindow || event.origin !== location.origin || event.data !== "spartan-world-ready")
+            return;
+        frame.style.pointerEvents = "auto";
+        window.removeEventListener("message", ready);
+    });
     host.appendChild(frame);
 })();
 </script>

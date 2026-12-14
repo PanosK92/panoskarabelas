@@ -30,9 +30,11 @@ The Hugo executable is included as `hugo_extended_0.164.0.exe`.
 
 ## Live engine demo
 
-The engine page embeds Spartan running in the browser (WebGPU, WebAssembly). The files live in `static/engine/live/` and are served at `/engine/live/`. The section text and poster come from `[live]` in `content/engine.md`. Without WebGPU and JSPI the poster stays with a short note; the iframe ignores the mouse, and the demo draws its own loading bar.
+The engine page embeds the Human portrait in WebGPU and WebAssembly. Hugo publishes `static/engine/live/` at `/engine/live/`. The text and poster come from `[live]` in `content/engine.md`. Without WebGPU the poster stays visible. The iframe accepts input after `spartan-world-ready`. Drag to guide the gaze, press H to toggle the controls and press R to reset.
 
-To update it, build the package in the SpartanEngine repository with `python tools/web_build.py engine --world human_example.world --game`, then copy `binaries/web/spartan.js`, `spartan.wasm` and `spartan.data` into `static/engine/live/`, and `spartan.html` as `index.html`.
+Build from a separate copy of Spartan with `python tools/web_build.py engine --world human_example.world --game`. The website uses a portrait-only Lua script with compact controls, the idle clip, a lighter hair groom and web-sized textures. Include the shared face, clothing and ground textures referenced by the model and materials. A stock Human build restores the camera modes and walking. The packaged script can be read in the running demo with `Module.FS.readFile("/project/human_example_resources/scripts/human_example.lua", { encoding: "utf8" })`.
+
+The browser build runs rendering on the main thread, skips background cache maintenance, shares the WebAssembly heap between C and C++ and copies animated vertices through an intermediate WebGPU buffer. Bake matching shaders before packaging. Copy `binaries/web/spartan.js`, `spartan.wasm` and `spartan.data` together into `static/engine/live/`, and `spartan.html` as `index.html`. Verify dragging, the portrait controls and reset in the embed and full window before publishing.
 
 ## Recompilations
 

@@ -225,17 +225,17 @@
         <div class="section-head">
             <div>
                 <h2 class="section-head__title">WebGPU demo</h2>
-                <p class="section-head__lead">Spartan Engine compiled to WebAssembly, rendering a photoscanned head on your GPU via WebGPU.</p>
+                <p class="section-head__lead">Drag across the portrait to guide the eyes and head. Release to bring the gaze back to the camera. Press H to hide or show the controls.</p>
             </div>
         </div>
-        <div class="engine-live" data-engine-live="/engine/live/?v=1796741832">
+        <div class="engine-live" data-engine-live="/engine/live/?v=1797279995">
             <img
     src="/media/engine/showcase_human_close_hu_916a493a93f068bd.webp"
     srcset="/media/engine/showcase_human_close_hu_9a766f8ff5f47a99.webp 640w, /media/engine/showcase_human_close_hu_c822401a3d3e6ab8.webp 1280w, /media/engine/showcase_human_close_hu_916a493a93f068bd.webp 1920w"
     sizes="(max-width: 1200px) 100vw, 1200px"
     width="1920"
     height="966"
-    alt="Close-up of a photoscanned head rendered in Spartan Engine"
+    alt="Close-up of the Human example rendered in Spartan Engine"
     loading="eager"
     decoding="async"
     fetchpriority="high"
@@ -243,8 +243,8 @@
             <p class="engine-live__note mono" data-engine-live-note hidden>WebGPU is not available in this browser; showing a screenshot instead. Open this page in a recent Chrome, Edge, or Safari to run it live.</p>
         </div>
         <p class="engine-live__caption mono">
-            <span>About 60 MB on first load</span>
-            <a href="/engine/live/?v=1796741832" target="_blank" rel="noopener">Open full window <span aria-hidden="true">↗</span></a>
+            <span>Spartan Engine in WebAssembly · About 80 MB on first load</span>
+            <a href="/engine/live/?v=1797279995" target="_blank" rel="noopener">Open full window <span aria-hidden="true">↗</span></a>
         </p>
     </div>
 </section>
@@ -265,11 +265,22 @@
 
     var frame = document.createElement("iframe");
     frame.src = host.getAttribute("data-engine-live");
-    frame.title = "Spartan Engine running live in the browser";
-    frame.tabIndex = -1;
+    frame.title = "Spartan Engine interactive Human demo";
     frame.setAttribute("allow", "fullscreen; autoplay");
     
-    frame.addEventListener("load", function () { host.classList.add("is-live"); });
+    frame.addEventListener("load", function () {
+        host.classList.add("is-live");
+        frame.contentWindow.addEventListener("wheel", function (event) {
+            if (document.activeElement !== frame)
+                event.stopImmediatePropagation();
+        }, { capture: true, passive: true });
+    });
+    window.addEventListener("message", function ready(event) {
+        if (event.source !== frame.contentWindow || event.origin !== location.origin || event.data !== "spartan-world-ready")
+            return;
+        frame.style.pointerEvents = "auto";
+        window.removeEventListener("message", ready);
+    });
     host.appendChild(frame);
 })();
 </script>

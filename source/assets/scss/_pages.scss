@@ -806,7 +806,7 @@
     transition: opacity .6s ease;
 }
 
-/* a showcase, not a game: the visitor watches, the page keeps scrolling */
+/* Keep the page scrollable until the engine signals that the world is ready. */
 .engine-live iframe {
     pointer-events: none;
 }

@@ -48,8 +48,8 @@ title = "Panos Karabelas"
   alt = "A red LaFerrari in a neon-lit showroom, rendered in Spartan Engine with path-traced lighting"
 [[scenes]]
   label = "Island"
-  image = "/media/engine/showcase_island_town.jpg"
-  alt = "Aerial golden-hour view over 11+ million instanced pines and coastal mountains on the 33 × 25 km Zakynthos island world in Spartan Engine"
+  image = "/media/engine/showcase_island_drive.jpg"
+  alt = "Chase view of an orange Ferrari rounding a bend in the Zakynthos countryside"
 [[scenes]]
   label = "Sponza"
   image = "/media/engine/showcase_sponza.jpg"

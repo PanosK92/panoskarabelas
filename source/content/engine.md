@@ -84,42 +84,57 @@ image = "/media/engine/showcase_ferrari.jpg"
   note = "Started here as a university thesis and portfolio project."
   url = "https://en.wikipedia.org/wiki/University_of_Thessaly"
 
-[[gallery]]
+[[galleries]]
+  id = "racing-game"
+  title = "I’m building a game with Spartan"
+  lead = "It’s an open-world racing game set on the Greek island of Zakynthos. The island used to ship with Spartan and is now part of a separate, private project."
+
+[[galleries.images]]
+  src = "/media/engine/showcase_island_drive.jpg"
+  alt = "Chase view of an orange Ferrari rounding a bend in the Zakynthos countryside"
+  caption = "Chase camera in the Zakynthos countryside"
+
+[[galleries.images]]
+  src = "/media/engine/showcase_island_cockpit.jpg"
+  alt = "View from the Ferrari’s cockpit down a sunlit street in Zakynthos"
+  caption = "Cockpit view in town"
+
+[[galleries]]
+  id = "sample-worlds"
+  title = "Sample worlds"
+  lead = "Included scenes covering open-world streaming, path-traced interiors, vehicles, procedural rooms, and GPU particles."
+
+[[galleries.images]]
   src = "/media/engine/showcase_ferrari.jpg"
   alt = "Ferrari LaFerrari on a mirror-black turntable inside the Maranello Atelier showroom, with ray-traced reflections and architectural lighting"
   caption = "ferrari_showroom — LaFerrari on a reflective turntable with ray-traced reflections"
 
-[[gallery]]
-  src = "/media/engine/showcase_island_town.jpg"
-  alt = "Aerial golden-hour view over Zakynthos: 11+ million instanced pines, cypresses and undergrowth carpeting mountain ridges down to the Ionian Sea in Spartan Engine"
-  caption = "zakynthos — 33 × 25 km island, 11M+ foliage instances, streamed at 200+ km/h at 60+ FPS"
-
-[[gallery]]
+[[galleries.images]]
   src = "/media/engine/showcase_ferrari_close.jpg"
   alt = "Close-up of the LaFerrari's hood, headlight and metallic clearcoat reflecting the showroom lights"
   caption = "car paint — layered clearcoat with ray-traced reflections"
 
-[[gallery]]
+[[galleries.images]]
   src = "/media/engine/showcase_liminal.jpg"
   alt = "Yellow-papered liminal office rooms under a fluorescent ceiling panel"
   caption = "liminal_space — procedural rooms, path-traced bounce light"
 
-[[gallery]]
+[[galleries.images]]
   src = "/media/engine/showcase_sponza.jpg"
   alt = "The Sponza atrium with curtains and ivy, lit by path-traced global illumination"
   caption = "sponza — Sponza atrium with path-traced global illumination"
 
-[[gallery]]
+[[galleries.images]]
   src = "/media/engine/world_dreamcore.jpg"
   alt = "Surreal red-tiled arches, floating planets and glowing portals over a reflective floor at dusk"
   caption = "dreamcore — reflective floor, emissive portals, and geometric arches"
 
-[[gallery]]
+[[galleries.images]]
   src = "/media/engine/world_roads.jpg"
   alt = "Spline-authored asphalt roads curving across grassy terrain with vehicles under a cloudy sky"
   caption = "roads — procedural spline road networks and traffic"
 
-[[gallery]]
+[[galleries.images]]
   src = "/media/engine/world_particles.jpg"
   alt = "GPU particle systems showing fire, smoke, steam, sparks, embers, magic, snow and a waterfall at dusk"
   caption = "particles — fire, smoke, sparks, snow and fluid splashes on the GPU"

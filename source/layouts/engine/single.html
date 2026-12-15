@@ -130,17 +130,17 @@
 </section>
 {{- end }}
 
-{{- with $p.gallery }}
-<section class="section">
+{{- range $p.galleries }}
+<section class="section" id="{{ .id }}">
     <div class="container">
         <div class="section-head">
             <div>
-                <h2 class="section-head__title">Sample worlds</h2>
-                <p class="section-head__lead">Included scenes covering open-world streaming, path-traced interiors, vehicles, procedural rooms, and GPU particles.</p>
+                <h2 class="section-head__title">{{ .title }}</h2>
+                <p class="section-head__lead">{{ .lead }}</p>
             </div>
         </div>
         <div class="engine-gallery reveal">
-            {{- range . }}
+            {{- range .images }}
             <figure class="frame frame--caption">
                 {{- $full := (resources.Get (strings.TrimPrefix "/" .src)).Resize "2400x webp q88" }}
                 <a class="gallery-zoom" href="{{ $full.RelPermalink }}" data-gallery-image data-caption="{{ .caption }}" aria-label="Enlarge: {{ .alt }}">

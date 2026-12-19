@@ -72,7 +72,7 @@ videosLead = "Gameplay and showcase videos from the community."
   body = "Grab sega_gt_online_windows.exe (Windows) or sega_gt_online_linux (Linux, chmod +x) from GitHub Releases and place it in any writable folder."
 [[setup]]
   title = "Select your European or American Xbox ISO"
-  body = "Choose your Sega GT Online Xbox ISO in the launcher and press Play. The launcher detects the region automatically and leaves the ISO unchanged."
+  body = "Use v1.80 or later for US disc support. Choose your Sega GT Online Xbox ISO in the launcher and press Play. The launcher detects the region and leaves the ISO unchanged."
 [[setup]]
   title = "Tune settings & drive"
   body = "Pick your renderer, FOV, controls, or wheel calibration and hit Play. Extract optional textures/ next to the binary for 2K PBR & 4× UI, and press Ctrl+G anytime in-game to compare original vs. enhanced visuals live."
@@ -169,7 +169,7 @@ videosLead = "Gameplay and showcase videos from the community."
   label = "Christmas Mode"
   anchor = "holiday-drive"
   title = "Holiday Drive returns to Christmas Fort Raceway"
-  body = "Official Xbox Magazine Demo Disc 14 came with a Christmas version of Sega GT 2002 called Holiday Drive. The European Sega GT Online disc still holds the decorated course, the Wind and Dragon liveries, and A.K.I.O.’s original selection artwork. You can race all three cars without a Career save."
+  body = "Official Xbox Magazine Demo Disc 14 came with a Christmas version of Sega GT 2002 called Holiday Drive. Both the US and European Sega GT Online discs contain the decorated course, the Wind and Dragon liveries, and A.K.I.O.’s original selection artwork. You can race all three cars without a Career save."
   images = [
     { src = "/media/ports/sega-gt-online/holiday-drive-race.png", alt = "A blue Mustang heads toward the Christmas Fort Raceway sign between giant candy canes", caption = "Christmas Fort Raceway — Fireworks above the starting straight." },
     { src = "/media/ports/sega-gt-online/holiday-drive-akio.png", alt = "The white A.K.I.O. selected with its Ground Effect badge and thumbnail", caption = "A.K.I.O. — Its original badge and thumbnail are back in Car Select." },

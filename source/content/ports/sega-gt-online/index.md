@@ -8,9 +8,9 @@ description = "Sega GT Online for Windows & Linux: standalone native PC recompil
 image = "/media/ports/sega-gt-online/compare-dof-on.png"
 heroEyebrow = "Native PC Recompilation"
 lead = "The complete Xbox racer, natively recompiled for Windows & Linux."
-summary = "Original European Xbox game logic statically translated into C++, paired with a Direct3D 12 & Vulkan renderer, PBR lighting, Photo Mode, Paint Studio, DualSense & wheel rigs, and System Link — all in one self-updating binary."
+summary = "Play from a European or American (US) Xbox ISO. The native PC version includes Direct3D 12 and Vulkan rendering, PBR lighting, Photo Mode, Paint Studio, DualSense and wheel support, and System Link."
 status = "Complete"
-updated = "14 December 2026"
+updated = "19 December 2026"
 platform = "Windows & Linux"
 origin = "Xbox"
 originalPublisher = "SEGA"
@@ -23,7 +23,7 @@ cardTags = ["Windows & Linux x64", "DX12 & Vulkan", "PBR · HDR · DLSS · 2× F
 releaseEyebrow = "Download & Setup"
 readyTitle = "Download for Windows & Linux"
 setupHeading = "Up and running in 3 steps"
-requirements = "Windows 10/11 (x64, DX12/Vulkan) or Linux (x64, Vulkan) · Your own legally owned European Xbox ISO required"
+requirements = "Windows 10/11 (x64, DX12/Vulkan) or Linux (x64, Vulkan) · Requires your own European or American (US) Xbox ISO"
 faqEyebrow = "Questions"
 comparisonNav = "Before / After"
 galleryLead = "Captured directly from the native PC renderer at 1080p."
@@ -31,13 +31,13 @@ videosLead = "Gameplay and showcase videos from the community."
 
 [legal]
   eyebrow = "Legal notice"
-  body = "This project does not include Sega GT Online, any disc image, or any original game assets. It provides only standalone Windows and Linux executables to run your own legally owned European Xbox copy on PC. Not affiliated with SEGA or WOW Entertainment."
+  body = "This project does not include Sega GT Online, any disc image, or any original game assets. Use your own legally owned European or American (US) Xbox copy with the standalone Windows or Linux executable. Not affiliated with SEGA or WOW Entertainment."
 
 [intro]
   eyebrow = "How it works"
   title = "Original game logic, modern PC hardware"
   paragraphs = [
-    "The original European Xbox executable is statically translated into C++ and compiled natively for Windows and Linux, preserving exact physics, AI, rules, menus, and career progression.",
+    "Both European and American (US) Xbox ISOs are supported. The PC version uses the game logic translated from the European executable into C++ and loads game data from your own disc image.",
     "Everything else runs natively on SDL3: Direct3D 12 & Vulkan rendering, modern lighting and post-processing, HRTF 3D audio, DualSense & wheel input, local saves, and System Link — all bundled into one self-updating executable."
   ]
 
@@ -71,8 +71,8 @@ videosLead = "Gameplay and showcase videos from the community."
   title = "Download the standalone binary"
   body = "Grab sega_gt_online_windows.exe (Windows) or sega_gt_online_linux (Linux, chmod +x) from GitHub Releases and place it in any writable folder."
 [[setup]]
-  title = "Point it at your European Xbox ISO"
-  body = "Launch the app and select your legally owned European Sega GT Online ISO. Your disc image is read-only and never modified."
+  title = "Select your European or American Xbox ISO"
+  body = "Choose your Sega GT Online Xbox ISO in the launcher and press Play. The launcher detects the region automatically and leaves the ISO unchanged."
 [[setup]]
   title = "Tune settings & drive"
   body = "Pick your renderer, FOV, controls, or wheel calibration and hit Play. Extract optional textures/ next to the binary for 2K PBR & 4× UI, and press Ctrl+G anytime in-game to compare original vs. enhanced visuals live."
@@ -247,7 +247,7 @@ videosLead = "Gameplay and showcase videos from the community."
   answer = "It upgrades the textures you see most — 2K PBR roads, grass, curbs, showroom, garage, and tires plus 4× remastered menus, badges, and UI in hardware BC7/BC5. Extract textures/ next to the executable and Graphics → HD textures unlocks automatically."
 [[faq]]
   question = "Are any original game files included?"
-  answer = "No. You must supply your own legally owned European Sega GT Online Xbox ISO."
+  answer = "No. You need your own legally owned Sega GT Online Xbox ISO. A European or American (US) disc image works on its own."
 [[faq]]
   question = "How do updates work?"
   answer = "Both Windows and Linux builds check GitHub Releases on launch, verify SHA-256, update in place, and relaunch automatically."

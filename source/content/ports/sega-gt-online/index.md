@@ -98,10 +98,10 @@ videosLead = "Gameplay and showcase videos from the community."
   body = "Native Direct3D 12 and Vulkan replacement for Xbox Direct3D 8. Toggle individual passes in the launcher or press Ctrl+G mid-frame to compare directly against the untouched original look."
   comparisonEyebrow = "Interactive Before / After"
   comparisonTitle = "Compare lighting and depth of field"
-  comparisonIntro = "Choose a scene and drag the divider, or focus it and use the arrow keys. The showroom and race compare Ctrl+G off and on. Photo Mode isolates depth of field."
+  comparisonIntro = "Choose a scene and drag the divider, or focus it and use the arrow keys. The Supra and Skyline show what changes when you toggle graphics upgrades with Ctrl+G. Photo Mode isolates depth of field."
   comparisonNote = "Both sides of each comparison come from the native PC renderer in SDR."
   comparisons = [
-    { tab = "Showroom", title = "Ford Mustang GT in the showroom", before = "/media/ports/sega-gt-online/compare-showroom-off.png", after = "/media/ports/sega-gt-online/compare-showroom-on.png", caption = "Follow the reflections across the red paint and the floor. The enhanced view combines clear-coat paint with Aether GI and ray-traced reflections." },
+    { tab = "Pit Straight", title = "Toyota Supra 2.5 GT Twin Turbo on the pit straight", before = "/media/ports/sega-gt-online/compare-supra-off.png", after = "/media/ports/sega-gt-online/compare-supra-on.png", caption = "Look at the shadows under the grandstand roof, the reflections in the Supra's rear window and the texture of the asphalt." },
     { tab = "Photo Mode", title = "2002 Ford GT Concept at Blue Steel Speedway", before = "/media/ports/sega-gt-online/compare-dof-off.png", after = "/media/ports/sega-gt-online/compare-dof-on.png", beforeLabel = "Depth of field off", afterLabel = "Depth of field on", caption = "At f/4, the black stripes on the hood stay sharp as the trackside signs fall out of focus. Only the lens blur changes. Both shots use the same camera and Aether GI." },
     { tab = "Race", title = "Nissan Skyline GT-R V-spec II (R34) at Iron City Circuit", before = "/media/ports/sega-gt-online/compare-race-off.png", after = "/media/ports/sega-gt-online/compare-race-on.png", caption = "Look for the sunset reflected on the roof and the long shadow across the track. The Skyline stayed still while the race timer and minimap advanced between captures." }
   ]

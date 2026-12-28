@@ -50,13 +50,17 @@ For another recompilation, create a bundle under `content/ports/` with `type = "
 
 ### Renderer comparisons
 
-Sega GT Online's rendering section includes showroom and grid comparisons made by
+The first Sega GT Online comparison uses two gameplay captures of the Supra on
+the pit straight, cropped to the game viewport with the HUD intact. The timer
+and minimap differ because the captures were taken at different points in the race.
+
+For automated showroom and grid comparisons, run the game with
 `--profile-graphics <directory> --profile-scene 0|1 --profile-only baseline`.
 The executable creates hidden SDL windows and captures the renderer output without
 desktop input. Both sides use the same frame sequence, scene and settings except
 `graphics_upgrades` (the master controlled by Ctrl+G). Capture settings: Direct3D 12,
 16:9, 3× scene resolution, SDR, temporal upscaler off; saved output is 640×360.
-Source PNGs are unretouched; responsive copies use WebP quality 95. These are
-native off/on comparisons, not captures from Xbox hardware. Replace both images
+Hugo generates responsive WebP copies at quality 95 from the source PNGs.
+Both sides use the native PC renderer. Replace both images
 of a pair together when updating the renderer. Motion blur and HDR need motion
 and a compatible display to assess; still SDR images do not demonstrate them.

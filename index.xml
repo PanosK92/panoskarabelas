@@ -7,7 +7,7 @@
 		<generator>Hugo -- 0.164.0</generator>
 		<language>en</language>
 		<copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright>
-		<lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+		<lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
 		<atom:link href="https://panoskarabelas.com/index.xml" rel="self" type="application/rss+xml" />
 		
 		<item>
@@ -15,6 +15,13 @@
 			<link>https://panoskarabelas.com/ports/sega-gt-online/</link>
 			<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate><author>Panos Karabelas</author><guid>https://panoskarabelas.com/ports/sega-gt-online/</guid>
 			<description><![CDATA[Sega GT Online for Windows &amp; Linux: standalone native PC recompilation with Direct3D 12 &amp; Vulkan rendering, PBR, HDR, DLSS/FSR/XeSS, frame generation, Photo Mode, Paint Studio, Parts Shop Dyno, Career Randomizer, optional HD texture pack, DualSense, wheels, and System Link.]]></description><content type="text/html" mode="escaped"><![CDATA[<p>Sega GT Online for Windows &amp; Linux: standalone native PC recompilation with Direct3D 12 &amp; Vulkan rendering, PBR, HDR, DLSS/FSR/XeSS, frame generation, Photo Mode, Paint Studio, Parts Shop Dyno, Career Randomizer, optional HD texture pack, DualSense, wheel support, System Link, and auto-updating. <a href="/ports/sega-gt-online/">View details</a>.</p>
+]]></content>
+		</item>
+		<item>
+			<title>Hitman 2: Silent Assassin</title>
+			<link>https://panoskarabelas.com/ports/hitman-2-silent-assassin/</link>
+			<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate><author>Panos Karabelas</author><guid>https://panoskarabelas.com/ports/hitman-2-silent-assassin/</guid>
+			<description><![CDATA[Play the 2002 PC game on Windows x64 with optional lighting, modern controls and restored dialogue. Requires the English Steam edition.]]></description><content type="text/html" mode="escaped"><![CDATA[<p>Hitman 2: Silent Assassin for Windows x64, with optional lighting, modern controls and restored dialogue from the English Steam edition. <a href="/ports/hitman-2-silent-assassin/">View details</a>.</p>
 ]]></content>
 		</item>
 		<item>
@@ -1121,12 +1128,6 @@ It&rsquo;s even better and you have to do little work to get it into your engine
 <p>Twelve years later it is still the same codebase, with most systems rewritten multiple times. Each rewrite ended up simpler than the previous one.</p>
 <p>It is a personal R&amp;D project, not a commercial product, with no fixed roadmap or official support. The long-term plan is documented in the repository.</p>
 ]]></content>
-		</item>
-		<item>
-			<title>Work</title>
-			<link>https://panoskarabelas.com/projects/</link>
-			<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Panos Karabelas</author><guid>https://panoskarabelas.com/projects/</guid>
-			<description><![CDATA[Work history at BeamNG, AMD, Codemasters, and Sony, plus education and earlier projects.]]></description><content type="text/html" mode="escaped"><![CDATA[]]></content>
 		</item>
 	</channel>
 </rss>

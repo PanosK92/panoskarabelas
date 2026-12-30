@@ -11,9 +11,9 @@
     <div class="container ports-method">
         <div><p class="mono section-head__eyebrow">Overview</p><h2>How hybrid recompilation works</h2></div>
         <ul>
-            <li><span class="mono">01</span><div><h3>Translated game logic</h3><p>The original console executable is translated ahead of time into C++ and compiled into the Windows binary. Game logic costs almost nothing to run, and keeping the original instructions preserves the real physics, AI, rules and progression.</p></div></li>
-            <li><span class="mono">02</span><div><h3>Native platform layer</h3><p>The expensive parts — graphics, shaders, audio mixing, input, storage and networking — are written natively on Windows using SDL3, Direct3D 12 and Vulkan. No emulator overhead.</p></div></li>
-            <li><span class="mono">03</span><div><h3>Optional upgrades</h3><p>Every rendering and quality-of-life feature sits behind its own launcher setting, with Ctrl+G toggling all visual upgrades live so you can always play with the original look.</p></div></li>
+            <li><span class="mono">01</span><div><h3>Translated game logic</h3><p>I translate the instructions in the original game executable into C++ and compile them ahead of time. The game's own code still handles physics, AI, rules and progression.</p></div></li>
+            <li><span class="mono">02</span><div><h3>Native platform layer</h3><p>New code handles graphics, audio, input and storage on modern PCs. The games use SDL3 and render through Direct3D 12 or Vulkan.</p></div></li>
+            <li><span class="mono">03</span><div><h3>Optional upgrades</h3><p>Choose graphics and gameplay options in the launcher. Press Ctrl+G during play to compare the original and enhanced rendering from the same viewpoint.</p></div></li>
             <li><span class="mono">04</span><div><h3>Your own legal copy</h3><p>No game files, disc images, artwork or audio are distributed. Each release is a standalone tool that lets you run and get more out of your own legally owned copy of the game.</p></div></li>
         </ul>
     </div>

@@ -1,6 +1,6 @@
 +++
 title = "Recompilations"
-description = "Hybrid static recompilations by Panos Karabelas: original console game logic compiled ahead of time and paired with native Windows rendering, audio and input."
+description = "Panos Karabelas recompiles classic PC and console games for modern hardware, combining the original game logic with native rendering, audio and input."
 image = "/media/ports/sega-gt-online/compare-race-on.png"
-lead = "Classic console games rebuilt for Windows through hybrid static recompilation."
+lead = "Classic PC and console games rebuilt for modern hardware through hybrid static recompilation."
 +++

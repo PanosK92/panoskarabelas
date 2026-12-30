@@ -174,7 +174,7 @@
             {{ with $p.platforms }}
             <div class="port-platforms mono">
                 {{ range . }}
-                <div class="port-platform-pill">
+                <div class="port-platform-pill"{{ if eq (len $p.platforms) 1 }} style="grid-column:1/-1;overflow-wrap:anywhere"{{ end }}>
                     {{ with .icon }}<span class="port-spec-icon">{{ partial "icon.html" . }}</span>{{ end }}
                     <div><strong>{{ .name }}</strong><span>{{ .binary }}</span></div>
                 </div>
@@ -183,6 +183,7 @@
             {{ end }}
             <div class="btn-row port-release__actions">
                 {{ if $p.release.url }}<a class="btn btn--primary" href="{{ $p.release.url }}" target="_blank" rel="noopener">{{ $p.release.buttonLabel | default "Download on GitHub Releases" }} ↗</a>{{ else }}<p class="port-release__status mono"><i class="live-dot" aria-hidden="true"></i> {{ $p.release.label }}</p>{{ end }}
+                {{- if not $p.release.url }}{{ with $p.release.releases }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener">Check GitHub Releases ↗</a>{{ end }}{{ end }}
                 {{ with $p.release.hdTexturesUrl }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener">{{ $p.release.hdTexturesLabel | default "Download HD Texture Pack" }} ↗</a>{{ end }}
                 {{ with $p.release.issues }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener">Report bug / suggest feature ↗</a>{{ end }}
             </div>

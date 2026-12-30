@@ -87,7 +87,7 @@ lead = "Industry experience, education, and earlier projects."
 [[archive]]
   year = "2016"
   title = "Car simulation experiments"
-  note = "Car physics prototype based on Pacejka's tyre friction formula, later expanded into Spartan Engine's 200 Hz vehicle simulation."
+  note = "Car physics prototype based on Pacejka's tyre friction formula, later expanded into Spartan Engine's 1,000 Hz vehicle simulation."
   tag = "C#, Unity"
 
 [[archive]]

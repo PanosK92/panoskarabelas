@@ -40,7 +40,7 @@
     decoding="async"
     fetchpriority="auto"
     ></figure>
-<p>Around 2014, I opened a window and drew a yellow triangle on a blue background. Twelve years and more than 8,000 commits later, that same codebase renders an island some 30 kilometres across, with towns, an airport, more than 200 roads, forests, an FFT ocean and cars simulated at 200 Hz. Path traced. Every frame.</p>
+<p>Around 2014, I opened a window and drew a yellow triangle on a blue background. Twelve years and more than 8,000 commits later, that same codebase renders an island some 30 kilometres across, with towns, an airport, more than 200 roads, forests, an FFT ocean and cars that Spartan now simulates at 1,000 Hz. Path traced. Every frame.</p>
 <p>Drag the handle. That&rsquo;s the whole story in one picture.</p>
 <figure>
     <div class="compare" tabindex="0" role="slider"
@@ -1123,7 +1123,7 @@ It&rsquo;s even better and you have to do little work to get it into your engine
 			<title>Spartan Engine</title>
 			<link>https://panoskarabelas.com/engine/</link>
 			<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><author>Panos Karabelas</author><guid>https://panoskarabelas.com/engine/</guid>
-			<description><![CDATA[Spartan Engine: open-source C++ game engine developed solo over 12 years. Streams a 33 × 25 km island with 11M+ foliage instances at 200+ km/h, real-time path-traced GI, hardware ray tracing, and 200 Hz vehicle physics.]]></description><content type="text/html" mode="escaped"><![CDATA[<h2 id="background">Background<a class="anchor" href="#background" aria-label="Link to this section"><span aria-hidden="true">#</span></a></h2>
+			<description><![CDATA[Spartan Engine: open-source C++ game engine developed solo over 12 years. Streams a 33 × 25 km island with 11M+ foliage instances at 200+ km/h, real-time path-traced GI, hardware ray tracing, and 1,000 Hz vehicle physics.]]></description><content type="text/html" mode="escaped"><![CDATA[<h2 id="background">Background<a class="anchor" href="#background" aria-label="Link to this section"><span aria-hidden="true">#</span></a></h2>
 <p>I started Spartan Engine to build a portfolio strong enough to get hired at a game studio abroad. I worked 100-hour weeks for a year to get it to a presentable state, got the job, and kept developing it.</p>
 <p>Twelve years later it is still the same codebase, with most systems rewritten multiple times. Each rewrite ended up simpler than the previous one.</p>
 <p>It is a personal R&amp;D project, not a commercial product, with no fixed roadmap or official support. The long-term plan is documented in the repository.</p>

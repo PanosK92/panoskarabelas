@@ -7,7 +7,7 @@ description: Twelve years of developing Spartan Engine, what "finished" means fo
 
 ![image](/media/engine/showcase_ferrari.jpg)
 
-Around 2014, I opened a window and drew a yellow triangle on a blue background. Twelve years and more than 8,000 commits later, that same codebase renders an island some 30 kilometres across, with towns, an airport, more than 200 roads, forests, an FFT ocean and cars simulated at 200 Hz. Path traced. Every frame.
+Around 2014, I opened a window and drew a yellow triangle on a blue background. Twelve years and more than 8,000 commits later, that same codebase renders an island some 30 kilometres across, with towns, an airport, more than 200 roads, forests, an FFT ocean and cars that Spartan now simulates at 1,000 Hz. Path traced. Every frame.
 
 Drag the handle. That's the whole story in one picture.
 

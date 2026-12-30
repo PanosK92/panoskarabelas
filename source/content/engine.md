@@ -1,11 +1,11 @@
 +++
 title = "Spartan Engine"
 type = "engine"
-description = "Spartan Engine: open-source C++ game engine developed solo over 12 years. Streams a 33 × 25 km island with 11M+ foliage instances at 200+ km/h, real-time path-traced GI, hardware ray tracing, and 200 Hz vehicle physics."
+description = "Spartan Engine: open-source C++ game engine developed solo over 12 years. Streams a 33 × 25 km island with 11M+ foliage instances at 200+ km/h, real-time path-traced GI, hardware ray tracing, and 1,000 Hz vehicle physics."
 image = "/media/engine/showcase_ferrari.jpg"
 
 [hero]
-  lead = "Open-source C++ game engine developed solo over 12 years. Streams a 33 × 25 km island with 11M+ instanced trees, undergrowth, and rocks at 200+ km/h without traversal stutters, with real-time path tracing, GPU-driven virtualized geometry, and 200 Hz vehicle physics."
+  lead = "Open-source C++ game engine developed solo over 12 years. Streams a 33 × 25 km island with 11M+ instanced trees, undergrowth, and rocks at 200+ km/h without traversal stutters, with real-time path tracing, GPU-driven virtualized geometry, and 1,000 Hz vehicle physics."
 
 [live]
   title = "WebGPU demo"
@@ -60,7 +60,7 @@ image = "/media/engine/showcase_ferrari.jpg"
 [[groups]]
   name = "Simulation & tools"
   items = [
-    "200 Hz Pacejka vehicle dynamics, PhysX physics & live traffic",
+    "1,000 Hz PhysX simulation, brush and Pacejka tires & live traffic",
     "Editor, Lua 5.4 + visual scripting, game builder, WebGPU & Steam",
   ]
 

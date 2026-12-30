@@ -40,9 +40,13 @@ faqEyebrow = "Questions"
   issues = "https://github.com/PanosK92/hitman_2_silent_assassin/issues"
   releases = "https://github.com/PanosK92/hitman_2_silent_assassin/releases"
   url = "https://github.com/PanosK92/hitman_2_silent_assassin/releases/latest/download/hitman_2_silent_assassin_windows.exe"
-  version = "1.2"
   buttonLabel = "Download Windows executable"
-  note = "The download includes the launcher and runtime libraries. The remastered weapons, replacement textures and scenery shown here require separate packs. Dropbox links for these optional packs are pending."
+  note = "The executable includes the launcher and runtime libraries. Choose any of the optional packs below to add the remastered assets shown here."
+  packs = [
+    { name = "Textures (21 GB)", url = "https://www.dropbox.com/scl/fi/nb1chbyi345pq4864qn0l/hitman_2_textures.zip?rlkey=q4i7uneswxl8rf1sywjec5wft&dl=1", folder = "textures/", option = "Graphics → Load custom textures" },
+    { name = "Weapons (826 MB)", url = "https://www.dropbox.com/scl/fi/85p3tektu8uuvj50o41ro/hitman_2_weapons.zip?rlkey=jmn4vvce4vr7u80gmtlhmm5wr&dl=1", folder = "weapons/", option = "Mods → Remastered weapons" },
+    { name = "Props (53 MB)", url = "https://www.dropbox.com/scl/fi/ochlubulnyi60psgjeb21/hitman_2_props.zip?rlkey=h8u9dx9y8kmn4duuwoe9pjp30&dl=1", folder = "props/", option = "Mods → Remaster props" }
+  ]
   highlights = [
     "The launcher checks GitHub for updates. If you accept one, it verifies the SHA-256 checksum, installs the update and restarts.",
     "The crash dialog has buttons to open the report folder and GitHub Issues. You choose what to share."
@@ -59,6 +63,9 @@ faqEyebrow = "Questions"
 [[setup]]
   title = "Open the recompilation"
   body = "Download hitman_2_silent_assassin_windows.exe and run it from its own writable folder, separate from the Steam installation."
+[[setup]]
+  title = "Install any optional packs"
+  body = "Close the game and extract each ZIP into the folder containing the executable. Check that textures/, weapons/ or props/ sits directly beside the executable. Enable the matching option in the launcher."
 [[setup]]
   title = "Check the game path and press Play"
   body = "The launcher looks for the Steam installation. If the path is blank, select hitman2.exe in the original game folder. Choose your settings and press Play."

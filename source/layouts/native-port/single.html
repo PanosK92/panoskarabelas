@@ -187,7 +187,17 @@
                 {{ with $p.release.hdTexturesUrl }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener">{{ $p.release.hdTexturesLabel | default "Download HD Texture Pack" }} ↗</a>{{ end }}
                 {{ with $p.release.issues }}<a class="btn" href="{{ . }}" target="_blank" rel="noopener">Report bug / suggest feature ↗</a>{{ end }}
             </div>
-            {{ with $p.release.version }}<p class="mono port-release__meta">Version {{ . }}{{ with $p.release.size }} · {{ . }}{{ end }}</p>{{ end }}
+            {{ with $p.release.packs -}}
+            <section class="port-setup" id="optional-packs">
+                <h3>Optional downloads</h3>
+                {{ range . -}}
+                <div class="port-release__actions">
+                    <a class="btn" href="{{ .url }}" target="_blank" rel="noopener">{{ .name }} ↗</a>
+                    <div><code>{{ .folder }}</code><p>{{ .option }}</p></div>
+                </div>
+                {{ end -}}
+            </section>
+            {{- end }}{{ with $p.release.version }}<p class="mono port-release__meta">Version {{ . }}{{ with $p.release.size }} · {{ . }}{{ end }}</p>{{ end }}
             {{ with $p.release.sha256 }}<details class="port-checksum"><summary>Verify download / SHA-256</summary><code>{{ . }}</code></details>{{ end }}
             {{ with $p.release.highlights }}
             <ul class="port-feature__points port-release__notes">

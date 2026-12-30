@@ -4,11 +4,11 @@ type = "native-port"
 weight = 2
 date = 2026-12-30
 description = "Play the 2002 PC game on Windows x64 with optional lighting, modern controls and restored dialogue. Requires the English Steam edition."
-image = "/media/ports/hitman-2-silent-assassin/sicily.png"
+image = "/media/ports/hitman-2-silent-assassin/anathema-enhanced.png"
 heroEyebrow = "Native PC Recompilation"
 lead = "Return to Sicily in the 2002 stealth classic."
 summary = "Run the original PC missions on 64-bit Windows. Switch lighting in real time, move independently of the camera and hear five missing lines from the confession at Gontranno."
-status = "In development"
+status = "Released"
 updated = "30 December 2026"
 platform = "Windows x64"
 origin = "PC · 2002"
@@ -16,8 +16,8 @@ originalPublisher = "IO Interactive"
 heroLines = ["HITMAN 2", "SILENT ASSASSIN"]
 identity = "hitman-2"
 rendererLabel = "Direct3D 12 & Vulkan"
-hero = "/media/ports/hitman-2-silent-assassin/sicily.png"
-heroAlt = "Illustration of a Sicilian chapel and cypress trees at sunset"
+hero = "/media/ports/hitman-2-silent-assassin/anathema-enhanced.png"
+heroAlt = "The view across the villa grounds at the start of Anathema in Sicily"
 cardTags = ["Windows x64", "4K & HDR", "DLSS · FSR · XeSS", "Cut content"]
 releaseEyebrow = "Download & Setup"
 readyTitle = "Download for Windows"
@@ -39,9 +39,10 @@ faqEyebrow = "Questions"
   repo = "https://github.com/PanosK92/hitman_2_silent_assassin"
   issues = "https://github.com/PanosK92/hitman_2_silent_assassin/issues"
   releases = "https://github.com/PanosK92/hitman_2_silent_assassin/releases"
-  heading = "Windows release"
-  label = "First public build pending"
-  note = "Check GitHub Releases for Windows builds. The launcher and runtime libraries come in one executable. Optional replacement textures and models are separate."
+  url = "https://github.com/PanosK92/hitman_2_silent_assassin/releases/latest/download/hitman_2_silent_assassin_windows.exe"
+  version = "1.0"
+  buttonLabel = "Download Windows executable"
+  note = "The launcher and runtime libraries come in one executable. The executable does not include the remastered weapons, replacement textures or other optional assets shown here."
   highlights = [
     "The launcher checks GitHub for updates. If you accept one, it verifies the SHA-256 checksum, installs the update and restarts.",
     "The crash dialog has buttons to open the report folder and GitHub Issues. You choose what to share."
@@ -57,7 +58,7 @@ faqEyebrow = "Questions"
   body = "Install Hitman 2: Silent Assassin in English through Steam. Keep Steam running and sign in with the account that owns the game."
 [[setup]]
   title = "Open the recompilation"
-  body = "Once a build is available, download hitman_2_silent_assassin_windows.exe from GitHub Releases. Run it from its own writable folder, separate from the Steam installation."
+  body = "Download hitman_2_silent_assassin_windows.exe and run it from its own writable folder, separate from the Steam installation."
 [[setup]]
   title = "Check the game path and press Play"
   body = "The launcher looks for the Steam installation. If the path is blank, select hitman2.exe in the original game folder. Choose your settings and press Play."
@@ -77,6 +78,56 @@ faqEyebrow = "Questions"
 
 [[features]]
   number = "01"
+  anchor = "graphics"
+  label = "Graphics"
+  title = "Compare the lighting as you play"
+  body = "Press Ctrl+G to switch renderers during play. The enhanced view also uses optional assets for the cypress trees and terrain. The launcher controls these separately through Remaster props and Load custom textures."
+  comparisonEyebrow = "Sicily"
+  comparisonTitle = "The road to the villa"
+  comparisonIntro = "Drag the divider or use the arrow keys to compare the same view with the graphics options off and on."
+  comparisons = [
+    { title = "Anathema", before = "/media/ports/hitman-2-silent-assassin/anathema-original.png", after = "/media/ports/hitman-2-silent-assassin/anathema-enhanced.png", beforeLabel = "Graphics off", afterLabel = "Graphics on", caption = "Both shots were taken in 4K with a 90° field of view and the camera 3 metres behind 47.", fullSize = true }
+  ]
+  comparisonNote = "The executable does not include the remastered weapons, replacement textures or other optional assets shown here."
+  items = [
+    { name = "Advanced renderer", desc = "Deferred shading, per-pixel motion vectors and compressed texture caching. Compatible material maps add physically based shading and parallax." },
+    { name = "Light and shadow", desc = "Real-time shadows follow moving objects. Enable volumetric lighting to see shafts of sunlight between the cypress trees. Aether GI adds bounced light on Direct3D 12 GPUs with DXR 1.1." },
+    { name = "Upscaling", desc = "Choose DLSS, FSR or XeSS on supported Direct3D 12 hardware. The renderer falls back to native resolution if your selection is unavailable." },
+    { name = "Display and text", desc = "Choose the original 4:3 view or switch to 16:10, 16:9 or 21:9. HD fonts redraw menu text, subtitles and the HUD at high resolution. F10 saves a numbered PNG beside the executable, converting HDR to sRGB." }
+  ]
+
+[[features]]
+  number = "02"
+  anchor = "weapons"
+  label = "Weapon remasters"
+  title = "A closer look at the weapons"
+  body = "Look at the revolver’s cylinder and grip, then the wood on the AK. I captured each pair in Anathema using the classic inventory and the same lighting."
+  images = [
+    { src = "/media/ports/hitman-2-silent-assassin/weapon-revolver-original.png", alt = "Revolver in the classic inventory with the original model", caption = "Revolver · original" },
+    { src = "/media/ports/hitman-2-silent-assassin/weapon-revolver-remastered.png", alt = "Revolver in the classic inventory with the remastered model", caption = "Revolver · remastered" },
+    { src = "/media/ports/hitman-2-silent-assassin/weapon-ak-original.png", alt = "AK assault rifle in the classic inventory with the original model", caption = "AK assault rifle · original" },
+    { src = "/media/ports/hitman-2-silent-assassin/weapon-ak-remastered.png", alt = "AK assault rifle in the classic inventory with the remastered model", caption = "AK assault rifle · remastered" },
+    { src = "/media/ports/hitman-2-silent-assassin/weapon-deagle-original.png", alt = "Deagle .50 in the classic inventory with the original model", caption = "Deagle .50 · original" },
+    { src = "/media/ports/hitman-2-silent-assassin/weapon-deagle-remastered.png", alt = "Deagle .50 in the classic inventory with the remastered model", caption = "Deagle .50 · remastered" }
+  ]
+
+[[features]]
+  number = "03"
+  anchor = "controls"
+  label = "Controls & mods"
+  title = "Look around without turning 47"
+  body = "With modern controls enabled, the mouse orbits the camera while WASD moves 47 relative to your view. Press S to run toward the camera, even with a weapon drawn."
+  image = "/media/ports/hitman-2-silent-assassin/weapon-wheel.png"
+  alt = "The equipment wheel in Anathema with the 9mm Pistol SD selected"
+  items = [
+    { name = "Hold to aim", desc = "Hold the right mouse button to raise a firearm and zoom in slightly. Left click fires. Disable this option to restore the right-click inventory." },
+    { name = "Modern inventory", desc = "Press Tab to slow time and open the equipment wheel. Point at an item or scroll to it, then click or press Enter to equip it. Press Esc to cancel." },
+    { name = "Focus interactions", desc = "Look at a nearby item or character to see what you can do. Hold Action and scroll to choose between prompts, then release to confirm." },
+    { name = "Weapon sling", desc = "Carry a second long gun on your back and switch between the two in your inventory. Finish with both to bring eligible weapons back to the shed." }
+  ]
+
+[[features]]
+  number = "04"
   anchor = "cut-content"
   label = "Cut content"
   title = "Five missing lines in the confessional"
@@ -86,32 +137,6 @@ faqEyebrow = "Questions"
     { name = "Diana’s training tips", desc = "Diana can now explain why the laptop flashes and beeps. Two more unused recordings guide you through picking up equipment and trying it out." },
     { name = "Hidden Valley Gauntlet", desc = "The game retains a shared title and numbered terrain sections across two maps. This reconstruction links Hidden Valley and At the Gates, carrying health, remaining saves and statistics into the second mission. You still load the second map, then see one results screen at the castle." },
     { name = "Kirov Park Meeting", desc = "Two soldiers now supply their missing uniforms. Three bodyguards give you the suits they actually wear, using disguises already present in the mission." }
-  ]
-
-[[features]]
-  number = "02"
-  anchor = "graphics"
-  label = "Graphics"
-  title = "Compare the lighting as you play"
-  body = "At the start of Anathema, look across the villa grounds and press Ctrl+G. You can compare both renderers from the same spot without restarting the mission."
-  items = [
-    { name = "Advanced renderer", desc = "Deferred shading, per-pixel motion vectors and compressed texture caching. Compatible material maps add physically based shading and parallax." },
-    { name = "Light and shadow", desc = "Real-time shadows follow moving objects. Enable volumetric lighting to see shafts of sunlight between the cypress trees. Aether GI adds bounced light on Direct3D 12 GPUs with DXR 1.1." },
-    { name = "Upscaling", desc = "Choose DLSS, FSR or XeSS on supported Direct3D 12 hardware. The renderer falls back to native resolution if your selection is unavailable." },
-    { name = "Display and text", desc = "Choose the original 4:3 view or switch to 16:10, 16:9 or 21:9. HD fonts redraw menu text, subtitles and the HUD at high resolution. F10 saves a numbered PNG beside the executable, converting HDR to sRGB." }
-  ]
-
-[[features]]
-  number = "03"
-  anchor = "controls"
-  label = "Controls & mods"
-  title = "Look around without turning 47"
-  body = "With modern controls enabled, the mouse orbits the camera while WASD moves 47 relative to your view. Press S to run toward the camera, even with a weapon drawn."
-  items = [
-    { name = "Hold to aim", desc = "Hold the right mouse button to raise a firearm and zoom in slightly. Left click fires. Disable this option to restore the right-click inventory." },
-    { name = "Modern inventory", desc = "Press Tab to slow time and open the equipment wheel. Point at an item and click to equip it, or press Esc to cancel." },
-    { name = "Focus interactions", desc = "Look at a nearby item or character to see what you can do. Hold Action and scroll to choose between prompts, then release to confirm." },
-    { name = "Weapon sling", desc = "Carry a second long gun on your back and switch between the two in your inventory. Finish with both to bring eligible weapons back to the shed." }
   ]
 
 [[faq]]

@@ -7,5 +7,10 @@
         <div class="compare__handle" aria-hidden="true"><span class="compare__grip">{{ partial "icon.html" "compare" }}</span></div>
         <span class="compare__tag compare__tag--before">{{ $before }}</span><span class="compare__tag compare__tag--after">{{ $after }}</span>
     </div>
-    <figcaption class="port-comparison__caption"><strong>{{ .title }}</strong><span>{{ .caption }}</span></figcaption>
+    <figcaption class="port-comparison__caption"><strong>{{ .title }}</strong><span>{{ .caption }}</span>
+        {{- if .fullSize }}
+        <a class="port-inline" href="{{ (resources.Get (strings.TrimPrefix "/" .before)).RelPermalink }}" target="_blank" rel="noopener">{{ $before }} · full size<span aria-hidden="true">↗</span></a>
+        <a class="port-inline" href="{{ (resources.Get (strings.TrimPrefix "/" .after)).RelPermalink }}" target="_blank" rel="noopener">{{ $after }} · full size<span aria-hidden="true">↗</span></a>
+        {{- end -}}
+    </figcaption>
 </figure>

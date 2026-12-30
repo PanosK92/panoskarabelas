@@ -40,9 +40,9 @@ faqEyebrow = "Questions"
   issues = "https://github.com/PanosK92/hitman_2_silent_assassin/issues"
   releases = "https://github.com/PanosK92/hitman_2_silent_assassin/releases"
   url = "https://github.com/PanosK92/hitman_2_silent_assassin/releases/latest/download/hitman_2_silent_assassin_windows.exe"
-  version = "1.1"
+  version = "1.2"
   buttonLabel = "Download Windows executable"
-  note = "The download includes the launcher and runtime libraries. The remastered weapons, replacement textures and scenery shown here require separate assets."
+  note = "The download includes the launcher and runtime libraries. The remastered weapons, replacement textures and scenery shown here require separate packs. Dropbox links for these optional packs are pending."
   highlights = [
     "The launcher checks GitHub for updates. If you accept one, it verifies the SHA-256 checksum, installs the update and restarts.",
     "The crash dialog has buttons to open the report folder and GitHub Issues. You choose what to share."
@@ -162,6 +162,19 @@ faqEyebrow = "Questions"
 
 [[features]]
   number = "06"
+  anchor = "version-1-2"
+  label = "Release notes"
+  title = "What’s new in version 1.2"
+  body = "The main menu opens while the game prepares installed weapon and scenery models, lighting and upscaling. If you start a mission straight away, the game finishes that work as the mission loads."
+  items = [
+    { name = "Mouse controls", desc = "Gameplay uses raw mouse input for camera movement. Press Ctrl+M to free the pointer, then left click inside the game to resume without firing. Menus leave the pointer free automatically." },
+    { name = "Widescreen menus", desc = "The main menu buttons and their clickable areas now move together on wide displays. The cursor stays sharp at high resolutions. Changing mouse sensitivity affects camera movement and leaves every menu button within reach." },
+    { name = "Weapon previews", desc = "All remastered weapons now rotate at a consistent resolution in the mission loadout. The whole model fits between the list and the buttons without flashing or clipping." },
+    { name = "Mission loading", desc = "The game decodes several textures at once and uploads them in batches. When video memory runs low, it uses smaller versions of replacement materials or keeps the original textures." }
+  ]
+
+[[features]]
+  number = "07"
   anchor = "version-1-1"
   label = "Release notes"
   title = "What’s new in version 1.1"

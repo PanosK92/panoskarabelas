@@ -22,7 +22,7 @@ cardTags = ["Windows x64", "4K & HDR", "DLSS · FSR · XeSS", "Cut content"]
 releaseEyebrow = "Download & Setup"
 readyTitle = "Download for Windows"
 setupHeading = "How to play"
-requirements = "Windows x64 · Direct3D 12 or Vulkan · English Steam edition of Hitman 2: Silent Assassin (2002)"
+requirements = "Windows x64 · Direct3D 12 or Vulkan · English Steam edition of Hitman 2: Silent Assassin (2002), version 1.02"
 faqEyebrow = "Questions"
 
 [legal]
@@ -42,7 +42,7 @@ faqEyebrow = "Questions"
   url = "https://github.com/PanosK92/hitman_2_silent_assassin/releases/latest/download/hitman_2_silent_assassin_windows.exe"
   version = "1.0"
   buttonLabel = "Download Windows executable"
-  note = "The launcher and runtime libraries come in one executable. The executable does not include the remastered weapons, replacement textures or other optional assets shown here."
+  note = "The download includes the launcher and runtime libraries. The remastered weapons, replacement textures and scenery shown here require separate assets."
   highlights = [
     "The launcher checks GitHub for updates. If you accept one, it verifies the SHA-256 checksum, installs the update and restarts.",
     "The crash dialog has buttons to open the report folder and GitHub Issues. You choose what to share."
@@ -55,7 +55,7 @@ faqEyebrow = "Questions"
 
 [[setup]]
   title = "Install the original game"
-  body = "Install Hitman 2: Silent Assassin in English through Steam. Keep Steam running and sign in with the account that owns the game."
+  body = "Install the English Steam edition of Hitman 2: Silent Assassin (2002), version 1.02. Keep Steam running and sign in with the account that owns the game so setup can verify your copy."
 [[setup]]
   title = "Open the recompilation"
   body = "Download hitman_2_silent_assassin_windows.exe and run it from its own writable folder, separate from the Steam installation."
@@ -90,9 +90,11 @@ faqEyebrow = "Questions"
   ]
   comparisonNote = "The executable does not include the remastered weapons, replacement textures or other optional assets shown here."
   items = [
-    { name = "Advanced renderer", desc = "Deferred shading, per-pixel motion vectors and compressed texture caching. Compatible material maps add physically based shading and parallax." },
+    { name = "Advanced renderer", desc = "The master switch enables deferred shading, per-pixel motion vectors and compressed texture caching. It also breaks up repeating texture patterns. Compatible material maps add physically based shading and parallax." },
+    { name = "Terrain", desc = "Grass adds individual blades to grassy surfaces. Tessellation smooths the outline of selected cliffs in Sicily." },
     { name = "Light and shadow", desc = "Real-time shadows follow moving objects. Enable volumetric lighting to see shafts of sunlight between the cypress trees. Aether GI adds bounced light on Direct3D 12 GPUs with DXR 1.1." },
-    { name = "Upscaling", desc = "Choose DLSS, FSR or XeSS on supported Direct3D 12 hardware. The renderer falls back to native resolution if your selection is unavailable." },
+    { name = "Upscaling", desc = "Choose DLSS, FSR or XeSS on supported Direct3D 12 hardware. Modes range from native antialiasing to Ultra Performance. Unsupported selections fall back to native resolution." },
+    { name = "Motion blur", desc = "Moving objects and camera pans blur independently. The HUD and menus stay sharp." },
     { name = "Display and text", desc = "Choose the original 4:3 view or switch to 16:10, 16:9 or 21:9. HD fonts redraw menu text, subtitles and the HUD at high resolution. F10 saves a numbered PNG beside the executable, converting HDR to sRGB." }
   ]
 
@@ -121,9 +123,13 @@ faqEyebrow = "Questions"
   alt = "The equipment wheel in Anathema with the 9mm Pistol SD selected"
   items = [
     { name = "Hold to aim", desc = "Hold the right mouse button to raise a firearm and zoom in slightly. Left click fires. Disable this option to restore the right-click inventory." },
+    { name = "Modern sneaking", desc = "Move 80% faster while sneaking or crouching. The transition into a lower stance is gradual, and pressing Run while sneaking keeps your footsteps quiet." },
+    { name = "Restrained guard response", desc = "Walk past a guard unarmed and he may investigate before opening fire. Threats, lingering in a restricted area and existing alerts can still provoke an attack." },
+    { name = "Shoulder carry", desc = "Use Drag Body to lift someone onto 47’s shoulder and move at walking speed. Choose Drop Body to put them down." },
     { name = "Modern inventory", desc = "Press Tab to slow time and open the equipment wheel. Point at an item or scroll to it, then click or press Enter to equip it. Press Esc to cancel." },
     { name = "Focus interactions", desc = "Look at a nearby item or character to see what you can do. Hold Action and scroll to choose between prompts, then release to confirm." },
-    { name = "Weapon sling", desc = "Carry a second long gun on your back and switch between the two in your inventory. Finish with both to bring eligible weapons back to the shed." }
+    { name = "Weapon sling", desc = "Carry a second long gun on your back and switch between the two in your inventory. Finish with both to bring eligible weapons back to the shed." },
+    { name = "Hit effects", desc = "With Blood enabled, Dismemberment allows direct hits from certain weapons to sever a hand or lower leg on compatible models. With the advanced renderer, you can also enable Persistent hit decals to keep marks on moving characters." }
   ]
 
 [[features]]
@@ -134,14 +140,41 @@ faqEyebrow = "Questions"
   body = "The English game files contain thirteen recordings for the confession at Gontranno. The scene plays only eight. The Cut Content section lets you hear the full exchange and explore other discoveries, one at a time."
   items = [
     { name = "Restored confession", desc = "Father Vittorio’s missing reply still had a subtitle. I transcribed the other four lines and extended the camera pan by about 33 seconds so the conversation can finish." },
+    { name = "Opening monologue", desc = "An unused recording and subtitle place a line from 47 in the opening scene. I chose a moment for it at the end of his prayer because the original cue is missing." },
+    { name = "Rosary and poison syringe", desc = "Both names survived in the inventory files. I reconstructed the rosary using the fibre wire slot and brought back the syringe using unused injection animations. Their original placement remains unknown. The new models require separate assets." },
     { name = "Diana’s training tips", desc = "Diana can now explain why the laptop flashes and beeps. Two more unused recordings guide you through picking up equipment and trying it out." },
     { name = "Hidden Valley Gauntlet", desc = "The game retains a shared title and numbered terrain sections across two maps. This reconstruction links Hidden Valley and At the Gates, carrying health, remaining saves and statistics into the second mission. You still load the second map, then see one results screen at the castle." },
     { name = "Kirov Park Meeting", desc = "Two soldiers now supply their missing uniforms. Three bodyguards give you the suits they actually wear, using disguises already present in the mission." }
   ]
 
+[[features]]
+  number = "05"
+  anchor = "fixes"
+  label = "Bug fixes & cheats"
+  title = "Change how a mission plays"
+  body = "Both bullet fixes start enabled. Cheats start off and can be switched on individually during play."
+  items = [
+    { name = "Bullet physics", desc = "Realistic bullet speed makes projectiles travel faster according to the weapon. Reduce bullet knockback keeps bodies closer to where they fell without changing damage or explosions." },
+    { name = "Explore the map", desc = "Press Ctrl+N to fly through walls. Use WASD to move, Space to rise, Ctrl to descend and Shift to speed up. Return to open ground before switching it off." },
+    { name = "Test a route", desc = "Try silent footsteps, double speed or guards who ignore you. Scripted events can still happen. You can also grant weapons, prevent damage, keep unlimited ammunition or skip reloading." },
+    { name = "Finish mission", desc = "With this cheat enabled, F8 completes a mission with your current statistics and saves campaign progress. It excludes training and the sanctuary hub." }
+  ]
+
+[[features]]
+  number = "06"
+  anchor = "development"
+  label = "In development"
+  title = "What’s coming next"
+  body = "These changes are still in testing and are not part of the version 1.0 download."
+  items = [
+    { name = "Modern animations", desc = "On a slope, 47 adjusts his hips and bends each knee to plant his feet on the ground. This option under Mods applies to 47 during gameplay. Other characters and scripted scenes keep their original poses." },
+    { name = "Weapon previews", desc = "The rotating weapon in the mission briefing now uses separate lighting. This keeps mission fog and extra brightness from washing out remastered models." },
+    { name = "Linux and Steam Deck", desc = "Experimental Proton support helps the launcher find the original game in Steam libraries on Linux. The recompilation still runs as a Windows executable through Proton." }
+  ]
+
 [[faq]]
   question = "Which Hitman game do I need?"
-  answer = "The English Steam edition of Hitman 2: Silent Assassin, released in 2002. HITMAN 2 from 2018 is a different game."
+  answer = "You need version 1.02 of the English Steam edition of Hitman 2: Silent Assassin, released in 2002. HITMAN 2 from 2018 is a different game."
 [[faq]]
   question = "Can I play with the original settings?"
   answer = "The advanced renderer starts off. Check Mods, Cut Content and Bug fixes before you play, since several changes start enabled. For the original camera, choose 4:3, a 67° field of view and a distance of 3 metres."

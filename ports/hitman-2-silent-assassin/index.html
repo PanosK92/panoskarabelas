@@ -347,7 +347,15 @@
                             <span class="port-specs__name">Advanced renderer</span>
                             
                         </dt>
-                        <dd>Deferred shading, per-pixel motion vectors and compressed texture caching. Compatible material maps add physically based shading and parallax.</dd>
+                        <dd>The master switch enables deferred shading, per-pixel motion vectors and compressed texture caching. It also breaks up repeating texture patterns. Compatible material maps add physically based shading and parallax.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Terrain</span>
+                            
+                        </dt>
+                        <dd>Grass adds individual blades to grassy surfaces. Tessellation smooths the outline of selected cliffs in Sicily.</dd>
                     </div>
                     
                     <div class="port-specs__row">
@@ -363,7 +371,15 @@
                             <span class="port-specs__name">Upscaling</span>
                             
                         </dt>
-                        <dd>Choose DLSS, FSR or XeSS on supported Direct3D 12 hardware. The renderer falls back to native resolution if your selection is unavailable.</dd>
+                        <dd>Choose DLSS, FSR or XeSS on supported Direct3D 12 hardware. Modes range from native antialiasing to Ultra Performance. Unsupported selections fall back to native resolution.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Motion blur</span>
+                            
+                        </dt>
+                        <dd>Moving objects and camera pans blur independently. The HUD and menus stay sharp.</dd>
                     </div>
                     
                     <div class="port-specs__row">
@@ -566,6 +582,30 @@
                     
                     <div class="port-specs__row">
                         <dt>
+                            <span class="port-specs__name">Modern sneaking</span>
+                            
+                        </dt>
+                        <dd>Move 80% faster while sneaking or crouching. The transition into a lower stance is gradual, and pressing Run while sneaking keeps your footsteps quiet.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Restrained guard response</span>
+                            
+                        </dt>
+                        <dd>Walk past a guard unarmed and he may investigate before opening fire. Threats, lingering in a restricted area and existing alerts can still provoke an attack.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Shoulder carry</span>
+                            
+                        </dt>
+                        <dd>Use Drag Body to lift someone onto 47’s shoulder and move at walking speed. Choose Drop Body to put them down.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
                             <span class="port-specs__name">Modern inventory</span>
                             
                         </dt>
@@ -586,6 +626,14 @@
                             
                         </dt>
                         <dd>Carry a second long gun on your back and switch between the two in your inventory. Finish with both to bring eligible weapons back to the shed.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Hit effects</span>
+                            
+                        </dt>
+                        <dd>With Blood enabled, Dismemberment allows direct hits from certain weapons to sever a hand or lower leg on compatible models. With the advanced renderer, you can also enable Persistent hit decals to keep marks on moving characters.</dd>
                     </div>
                     
                 </dl>
@@ -624,6 +672,22 @@
                     
                     <div class="port-specs__row">
                         <dt>
+                            <span class="port-specs__name">Opening monologue</span>
+                            
+                        </dt>
+                        <dd>An unused recording and subtitle place a line from 47 in the opening scene. I chose a moment for it at the end of his prayer because the original cue is missing.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Rosary and poison syringe</span>
+                            
+                        </dt>
+                        <dd>Both names survived in the inventory files. I reconstructed the rosary using the fibre wire slot and brought back the syringe using unused injection animations. Their original placement remains unknown. The new models require separate assets.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
                             <span class="port-specs__name">Diana’s training tips</span>
                             
                         </dt>
@@ -653,6 +717,114 @@
             </div>
         </article>
         
+        
+        <article class="port-feature" id="fixes">
+            <header class="port-feature__head">
+                <div class="port-feature__rail mono"><span>05</span><span>Bug fixes &amp; cheats</span></div>
+                <div class="port-feature__title">
+                    <h2>Change how a mission plays</h2>
+                    <p class="port-feature__lead">Both bullet fixes start enabled. Cheats start off and can be switched on individually during play.</p>
+                </div>
+            </header>
+            <div class="port-feature__body">
+                
+
+                
+
+                
+
+                
+                <dl class="port-specs port-specs--fixes">
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Bullet physics</span>
+                            
+                        </dt>
+                        <dd>Realistic bullet speed makes projectiles travel faster according to the weapon. Reduce bullet knockback keeps bodies closer to where they fell without changing damage or explosions.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Explore the map</span>
+                            
+                        </dt>
+                        <dd>Press Ctrl&#43;N to fly through walls. Use WASD to move, Space to rise, Ctrl to descend and Shift to speed up. Return to open ground before switching it off.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Test a route</span>
+                            
+                        </dt>
+                        <dd>Try silent footsteps, double speed or guards who ignore you. Scripted events can still happen. You can also grant weapons, prevent damage, keep unlimited ammunition or skip reloading.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Finish mission</span>
+                            
+                        </dt>
+                        <dd>With this cheat enabled, F8 completes a mission with your current statistics and saves campaign progress. It excludes training and the sanctuary hub.</dd>
+                    </div>
+                    
+                </dl>
+                
+                
+                
+            </div>
+        </article>
+        
+        
+        <article class="port-feature" id="development">
+            <header class="port-feature__head">
+                <div class="port-feature__rail mono"><span>06</span><span>In development</span></div>
+                <div class="port-feature__title">
+                    <h2>What’s coming next</h2>
+                    <p class="port-feature__lead">These changes are still in testing and are not part of the version 1.0 download.</p>
+                </div>
+            </header>
+            <div class="port-feature__body">
+                
+
+                
+
+                
+
+                
+                <dl class="port-specs port-specs--development">
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Modern animations</span>
+                            
+                        </dt>
+                        <dd>On a slope, 47 adjusts his hips and bends each knee to plant his feet on the ground. This option under Mods applies to 47 during gameplay. Other characters and scripted scenes keep their original poses.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Weapon previews</span>
+                            
+                        </dt>
+                        <dd>The rotating weapon in the mission briefing now uses separate lighting. This keeps mission fog and extra brightness from washing out remastered models.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Linux and Steam Deck</span>
+                            
+                        </dt>
+                        <dd>Experimental Proton support helps the launcher find the original game in Steam libraries on Linux. The recompilation still runs as a Windows executable through Proton.</dd>
+                    </div>
+                    
+                </dl>
+                
+                
+                
+            </div>
+        </article>
+        
     </section>
 
     
@@ -663,7 +835,7 @@
         <div class="port-release__head">
             <p class="port-eyebrow mono">Download &amp; Setup</p>
             <h2>Download for Windows</h2>
-            <p>The launcher and runtime libraries come in one executable. The executable does not include the remastered weapons, replacement textures or other optional assets shown here.</p>
+            <p>The download includes the launcher and runtime libraries. The remastered weapons, replacement textures and scenery shown here require separate assets.</p>
             
             <div class="port-platforms mono">
                 
@@ -686,9 +858,9 @@
                 <li>The launcher checks GitHub for updates. If you accept one, it verifies the SHA-256 checksum, installs the update and restarts.</li><li>The crash dialog has buttons to open the report folder and GitHub Issues. You choose what to share.</li>
             </ul>
             
-            <p class="port-release__requirement">Windows x64 · Direct3D 12 or Vulkan · English Steam edition of Hitman 2: Silent Assassin (2002)</p>
+            <p class="port-release__requirement">Windows x64 · Direct3D 12 or Vulkan · English Steam edition of Hitman 2: Silent Assassin (2002), version 1.02</p>
         </div>
-        <div class="port-setup"><h3>How to play</h3><ol><li><span class="mono">01</span><div><h4>Install the original game</h4><p>Install Hitman 2: Silent Assassin in English through Steam. Keep Steam running and sign in with the account that owns the game.</p></div></li><li><span class="mono">02</span><div><h4>Open the recompilation</h4><p>Download hitman_2_silent_assassin_windows.exe and run it from its own writable folder, separate from the Steam installation.</p></div></li><li><span class="mono">03</span><div><h4>Check the game path and press Play</h4><p>The launcher looks for the Steam installation. If the path is blank, select hitman2.exe in the original game folder. Choose your settings and press Play.</p></div></li></ol></div>
+        <div class="port-setup"><h3>How to play</h3><ol><li><span class="mono">01</span><div><h4>Install the original game</h4><p>Install the English Steam edition of Hitman 2: Silent Assassin (2002), version 1.02. Keep Steam running and sign in with the account that owns the game so setup can verify your copy.</p></div></li><li><span class="mono">02</span><div><h4>Open the recompilation</h4><p>Download hitman_2_silent_assassin_windows.exe and run it from its own writable folder, separate from the Steam installation.</p></div></li><li><span class="mono">03</span><div><h4>Check the game path and press Play</h4><p>The launcher looks for the Steam installation. If the path is blank, select hitman2.exe in the original game folder. Choose your settings and press Play.</p></div></li></ol></div>
         <aside class="port-legal" aria-label="Legal notice">
             <p class="port-eyebrow mono">Legal notice</p>
             <p>This unofficial project requires your own copy of Hitman 2: Silent Assassin. The original game, its levels, artwork and recordings are not included. IO Interactive developed the 2002 game and Eidos Interactive published it. This project is independent of both companies.</p>
@@ -696,7 +868,7 @@
     </section>
 
     
-    <section class="container port-faq" id="faq"><div class="port-faq__head"><p class="port-eyebrow mono">Questions</p><h2>FAQ</h2></div><div class="port-faq__grid"><details><summary>Which Hitman game do I need?<span aria-hidden="true">+</span></summary><p>The English Steam edition of Hitman 2: Silent Assassin, released in 2002. HITMAN 2 from 2018 is a different game.</p></details><details><summary>Can I play with the original settings?<span aria-hidden="true">+</span></summary><p>The advanced renderer starts off. Check Mods, Cut Content and Bug fixes before you play, since several changes start enabled. For the original camera, choose 4:3, a 67° field of view and a distance of 3 metres.</p></details><details><summary>Where are my saves?<span aria-hidden="true">+</span></summary><p>The recompilation stores its own saves and settings in the cache folder beside the executable. Back up that folder before using Clear in the launcher. Clear deletes your saves and settings.</p></details><details><summary>What should I send if the game crashes?<span aria-hidden="true">+</span></summary><p>Choose Open crash folder. Review the .txt report and .dmp memory dump with matching timestamps, as they may contain personal information. If you are comfortable sharing them, put both in one ZIP. If only the text report was saved, use that file. Choose Report on GitHub, attach the report and describe the mission and what you did just before the crash. Nothing uploads automatically.</p></details></div></section>
+    <section class="container port-faq" id="faq"><div class="port-faq__head"><p class="port-eyebrow mono">Questions</p><h2>FAQ</h2></div><div class="port-faq__grid"><details><summary>Which Hitman game do I need?<span aria-hidden="true">+</span></summary><p>You need version 1.02 of the English Steam edition of Hitman 2: Silent Assassin, released in 2002. HITMAN 2 from 2018 is a different game.</p></details><details><summary>Can I play with the original settings?<span aria-hidden="true">+</span></summary><p>The advanced renderer starts off. Check Mods, Cut Content and Bug fixes before you play, since several changes start enabled. For the original camera, choose 4:3, a 67° field of view and a distance of 3 metres.</p></details><details><summary>Where are my saves?<span aria-hidden="true">+</span></summary><p>The recompilation stores its own saves and settings in the cache folder beside the executable. Back up that folder before using Clear in the launcher. Clear deletes your saves and settings.</p></details><details><summary>What should I send if the game crashes?<span aria-hidden="true">+</span></summary><p>Choose Open crash folder. Review the .txt report and .dmp memory dump with matching timestamps, as they may contain personal information. If you are comfortable sharing them, put both in one ZIP. If only the text report was saved, use that file. Choose Report on GitHub, attach the report and describe the mission and what you did just before the crash. Nothing uploads automatically.</p></details></div></section>
     
     <div class="container port-bottom mono"><a href="/ports/">← All recompilations</a><span>Unofficial project / Original game by IO Interactive</span></div>
 </article>

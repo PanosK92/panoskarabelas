@@ -40,7 +40,7 @@ faqEyebrow = "Questions"
   issues = "https://github.com/PanosK92/hitman_2_silent_assassin/issues"
   releases = "https://github.com/PanosK92/hitman_2_silent_assassin/releases"
   url = "https://github.com/PanosK92/hitman_2_silent_assassin/releases/latest/download/hitman_2_silent_assassin_windows.exe"
-  version = "1.0"
+  version = "1.1"
   buttonLabel = "Download Windows executable"
   note = "The download includes the launcher and runtime libraries. The remastered weapons, replacement textures and scenery shown here require separate assets."
   highlights = [
@@ -162,11 +162,12 @@ faqEyebrow = "Questions"
 
 [[features]]
   number = "06"
-  anchor = "development"
-  label = "In development"
-  title = "What’s coming next"
-  body = "These changes are still in testing and are not part of the version 1.0 download."
+  anchor = "version-1-1"
+  label = "Release notes"
+  title = "What’s new in version 1.1"
+  body = "This update fixes a sniper scope crash, improves how 47 stands on uneven ground and brings experimental support for Proton."
   items = [
+    { name = "Sniper scope", desc = "Fixed a crash that could occur when firing a sniper rifle and switching views." },
     { name = "Modern animations", desc = "On a slope, 47 adjusts his hips and bends each knee to plant his feet on the ground. This option under Mods applies to 47 during gameplay. Other characters and scripted scenes keep their original poses." },
     { name = "Weapon previews", desc = "The rotating weapon in the mission briefing now uses separate lighting. This keeps mission fog and extra brightness from washing out remastered models." },
     { name = "Linux and Steam Deck", desc = "Experimental Proton support helps the launcher find the original game in Steam libraries on Linux. The recompilation still runs as a Windows executable through Proton." }

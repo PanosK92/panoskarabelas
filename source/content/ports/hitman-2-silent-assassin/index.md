@@ -177,8 +177,8 @@ faqEyebrow = "Questions"
     { name = "Fixed: mission loadout", desc = "Weapons no longer flicker, lose parts or look washed out on the pre-mission screen." },
     { name = "Fixed: menu pointer", desc = "The pointer reaches every button at any mouse speed, and clicks land where it points." },
     { name = "Fixed: widescreen menus", desc = "The gun smoke in the main menu is no longer cut off at its edge." },
-    { name = "Fixed: shadows", desc = "With real-time shadows, walls, arches and ceilings outside your view keep casting their shadows. This was easy to see in St. Petersburg." },
-    { name = "Fixed: character lighting", desc = "With the advanced renderer, characters are lit by the lamps the original game picks for them, and dark clothing no longer shines at shallow angles." },
+    { name = "Fixed: shadows", desc = "The original game only draws the rooms you can see, so sunlight leaked through roofs and walls that were out of view. With real-time shadows, solid geometry across the whole level now casts its shadow. This was easy to see in St. Petersburg." },
+    { name = "Fixed: character lighting", desc = "With the advanced renderer, characters are lit by the lamps the original game picks for them. This removes the false shine on heads, the thin lines of sunlight on faces indoors and the glare on dark clothing." },
     { name = "Fixed: startup errors", desc = "Windows and driver messages in other languages now appear correctly in the launcher." }
   ]
 

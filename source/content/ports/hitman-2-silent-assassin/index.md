@@ -179,12 +179,14 @@ The first script builds the patched SDL library. The second reads your Steam ins
   number = "05"
   anchor = "cut-content"
   label = "Cut content"
-  title = "Five missing lines in the confessional"
-  body = "The English game files contain thirteen recordings for the confession at Gontranno. The scene plays only eight. The Cut Content section lets you hear the full exchange and explore other discoveries, one at a time."
+  title = "47’s rosary"
+  body = "The original inventory files still have a name and description for a rosary. Turn on Rosary beads under Cut Content and 47 uses it in place of the fibre wire. The beads and cross follow his hands throughout the animation. The model is built in and works with Remastered weapons off."
+  image = "/media/ports/hitman-2-silent-assassin/rosary.png"
+  alt = "47 raises the rosary between his gloved hands behind a guard in Kuala Lumpur."
   items = [
-    { name = "Restored confession", desc = "Father Vittorio’s missing reply still had a subtitle. I transcribed the other four lines and extended the camera pan by about 33 seconds so the conversation can finish." },
+    { name = "Restored confession", desc = "The English game files contain thirteen recordings for the confession at Gontranno. The scene plays only eight. Father Vittorio’s missing reply still had a subtitle. I transcribed the other four lines and extended the camera pan by about 33 seconds so the conversation can finish." },
     { name = "Opening monologue", desc = "An unused recording and subtitle place a line from 47 in the opening scene. I chose a moment for it at the end of his prayer because the original cue is missing." },
-    { name = "Rosary and poison syringe", desc = "Both names survived in the inventory files. I reconstructed the rosary using the fibre wire slot and brought back the syringe using unused injection animations. Their original placement remains unknown. The new models require separate assets." },
+    { name = "Poison syringe", desc = "The syringe’s name also survived in the inventory files. It uses the game’s unused injection animations. Its model comes with the optional weapons pack." },
     { name = "Diana’s training tips", desc = "Diana can now explain why the laptop flashes and beeps. Two more unused recordings guide you through picking up equipment and trying it out." },
     { name = "Hidden Valley Gauntlet", desc = "The game retains a shared title and numbered terrain sections across two maps. This reconstruction links Hidden Valley and At the Gates, carrying health, remaining saves and statistics into the second mission. You still load the second map, then see one results screen at the castle." },
     { name = "Kirov Park Meeting", desc = "Two soldiers now supply their missing uniforms. Three bodyguards give you the suits they actually wear, using disguises already present in the mission." },

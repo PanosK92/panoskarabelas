@@ -229,7 +229,7 @@
             <div class="port-hero__baseline mono">
                 <span><i class="live-dot" aria-hidden="true"></i> Released</span>
                 <span>Direct3D 12 &amp; Vulkan</span>
-                <span>Updated 30 December 2026</span>
+                <span>Updated 31 December 2026</span>
                 <span>By Panos Karabelas</span>
             </div>
         </div>
@@ -372,6 +372,14 @@
                             
                         </dt>
                         <dd>Choose DLSS, FSR or XeSS on supported Direct3D 12 hardware. Modes range from native antialiasing to Ultra Performance. Unsupported selections fall back to native resolution.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Frame generation</span>
+                            
+                        </dt>
+                        <dd>Coming in the next release. The upscaler you chose adds pictures between the drawn ones. DLSS reaches 6× on RTX 50 cards and 2× on RTX 40. XeSS reaches 4× on Intel GPUs and 2× on others. FSR offers 2×. It needs Direct3D 12 and the advanced renderer. Motion looks smoother, but controls do not respond faster.</dd>
                     </div>
                     
                     <div class="port-specs__row">
@@ -574,6 +582,14 @@
                     
                     <div class="port-specs__row">
                         <dt>
+                            <span class="port-specs__name">Controller</span>
+                            
+                        </dt>
+                        <dd>Connect a gamepad before launch or during play. Move with the left stick and look with the right. With Xbox button names, LT aims, RT fires, A interacts and RB opens the inventory. In menus, either stick moves the pointer.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
                             <span class="port-specs__name">Hold to aim</span>
                             
                         </dt>
@@ -594,6 +610,14 @@
                             
                         </dt>
                         <dd>Walk past a guard unarmed and he may investigate before opening fire. Threats, lingering in a restricted area and existing alerts can still provoke an attack.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Fair night vision</span>
+                            
+                        </dt>
+                        <dd>In the original Hidden Valley and At the Gates, most guards have up to 25 times normal night vision, so hiding in the dark does nothing. This mod gives them the same eyesight as guards in other missions. It starts enabled. Turn it off for the original challenge and restart the game after changing it.</dd>
                     </div>
                     
                     <div class="port-specs__row">
@@ -710,6 +734,14 @@
                         <dd>Two soldiers now supply their missing uniforms. Three bodyguards give you the suits they actually wear, using disguises already present in the mission.</dd>
                     </div>
                     
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Uncensored</span>
+                            
+                        </dt>
+                        <dd>Steam’s version 1.02 edits the three Gurdwara missions. This brings back the original scenes, including five female cult members and the Kali lines in Temple City Ambush, the original posters in The Death of Hannelore and the Hindu carvings in Terminal Hospitality. Only those three missions change. A save made inside one keeps the version it was made in.</dd>
+                    </div>
+                    
                 </dl>
                 
                 
@@ -776,12 +808,12 @@
         </article>
         
         
-        <article class="port-feature" id="version-1-2">
+        <article class="port-feature" id="all-features">
             <header class="port-feature__head">
-                <div class="port-feature__rail mono"><span>06</span><span>Release notes</span></div>
+                <div class="port-feature__rail mono"><span>06</span><span>All features</span></div>
                 <div class="port-feature__title">
-                    <h2>What’s new in version 1.2</h2>
-                    <p class="port-feature__lead">The main menu opens while the game prepares installed weapon and scenery models, lighting and upscaling. If you start a mission straight away, the game finishes that work as the mission loads.</p>
+                    <h2>Everything in one place</h2>
+                    <p class="port-feature__lead">Most of these are options in the launcher, so you can mix the original game with the changes you like.</p>
                 </div>
             </header>
             <div class="port-feature__body">
@@ -792,72 +824,62 @@
                 
 
                 
-                <dl class="port-specs port-specs--version-1-2">
+                <dl class="port-specs port-specs--all-features">
                     
                     <div class="port-specs__row">
                         <dt>
-                            <span class="port-specs__name">Mouse controls</span>
+                            <span class="port-specs__name">Modern display</span>
                             
                         </dt>
-                        <dd>Gameplay uses raw mouse input for camera movement. Press Ctrl&#43;M to free the pointer, then left click inside the game to resume without firing. Menus leave the pointer free automatically.</dd>
+                        <dd>4K, HDR, 21:9 widescreen, an adjustable field of view and sharp menus, text and cursor.</dd>
                     </div>
                     
                     <div class="port-specs__row">
                         <dt>
-                            <span class="port-specs__name">Widescreen menus</span>
+                            <span class="port-specs__name">Advanced renderer</span>
                             
                         </dt>
-                        <dd>The main menu buttons and their clickable areas now move together on wide displays. The cursor stays sharp at high resolutions. Changing mouse sensitivity affects camera movement and leaves every menu button within reach.</dd>
+                        <dd>Real-time shadows, volumetric light, path traced bounce light, motion blur, 3D grass and characters lit by the lamps around them.</dd>
                     </div>
                     
                     <div class="port-specs__row">
                         <dt>
-                            <span class="port-specs__name">Weapon previews</span>
+                            <span class="port-specs__name">Upscaling and frame generation</span>
                             
                         </dt>
-                        <dd>All remastered weapons now rotate at a consistent resolution in the mission loadout. The whole model fits between the list and the buttons without flashing or clipping.</dd>
+                        <dd>DLSS, FSR and XeSS for higher frame rates and smoother motion.</dd>
                     </div>
                     
                     <div class="port-specs__row">
                         <dt>
-                            <span class="port-specs__name">Mission loading</span>
+                            <span class="port-specs__name">Direct3D 12 and Vulkan</span>
                             
                         </dt>
-                        <dd>The game decodes several textures at once and uploads them in batches. When video memory runs low, it uses smaller versions of replacement materials or keeps the original textures.</dd>
+                        <dd>If Direct3D 12 fails as the game starts, the launcher tries again with Vulkan.</dd>
                     </div>
-                    
-                </dl>
-                
-                
-                
-            </div>
-        </article>
-        
-        
-        <article class="port-feature" id="version-1-1">
-            <header class="port-feature__head">
-                <div class="port-feature__rail mono"><span>07</span><span>Release notes</span></div>
-                <div class="port-feature__title">
-                    <h2>What’s new in version 1.1</h2>
-                    <p class="port-feature__lead">This update fixes a sniper scope crash, improves how 47 stands on uneven ground and brings experimental support for Proton.</p>
-                </div>
-            </header>
-            <div class="port-feature__body">
-                
-
-                
-
-                
-
-                
-                <dl class="port-specs port-specs--version-1-1">
                     
                     <div class="port-specs__row">
                         <dt>
-                            <span class="port-specs__name">Sniper scope</span>
+                            <span class="port-specs__name">Controller support</span>
                             
                         </dt>
-                        <dd>Fixed a crash that could occur when firing a sniper rifle and switching views.</dd>
+                        <dd>Play with a gamepad, including the menus and the equipment wheel.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Modern controls</span>
+                            
+                        </dt>
+                        <dd>Free camera, raw mouse input, hold to aim, an equipment wheel and faster sneaking. Ctrl&#43;M frees the pointer.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Fairer guards</span>
+                            
+                        </dt>
+                        <dd>Guards investigate before they shoot, and Fair night vision stops them spotting you from nowhere in Hidden Valley and At the Gates.</dd>
                     </div>
                     
                     <div class="port-specs__row">
@@ -865,15 +887,55 @@
                             <span class="port-specs__name">Modern animations</span>
                             
                         </dt>
-                        <dd>On a slope, 47 adjusts his hips and bends each knee to plant his feet on the ground. This option under Mods applies to 47 during gameplay. Other characters and scripted scenes keep their original poses.</dd>
+                        <dd>47 plants his feet on slopes and carries bodies on his shoulder.</dd>
                     </div>
                     
                     <div class="port-specs__row">
                         <dt>
-                            <span class="port-specs__name">Weapon previews</span>
+                            <span class="port-specs__name">Remastered assets</span>
                             
                         </dt>
-                        <dd>The rotating weapon in the mission briefing now uses separate lighting. This keeps mission fog and extra brightness from washing out remastered models.</dd>
+                        <dd>Optional packs replace weapons, scenery and textures.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Restored content</span>
+                            
+                        </dt>
+                        <dd>The full confession, 47’s opening monologue, Diana’s training tips, the rosary and the poison syringe.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Uncensored</span>
+                            
+                        </dt>
+                        <dd>The three Gurdwara missions as they were before version 1.02 edited them.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Bug fixes and cheats</span>
+                            
+                        </dt>
+                        <dd>Realistic bullet speed, less knockback, free flight, silent footsteps, unlimited ammunition and more.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Faster loading</span>
+                            
+                        </dt>
+                        <dd>Textures load in parallel, and models and lighting prepare while you are in the main menu.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Launcher with updates</span>
+                            
+                        </dt>
+                        <dd>Every setting in one window, with checked updates from GitHub and crash reports you choose to share.</dd>
                     </div>
                     
                     <div class="port-specs__row">
@@ -881,7 +943,7 @@
                             <span class="port-specs__name">Linux and Steam Deck</span>
                             
                         </dt>
-                        <dd>Experimental Proton support helps the launcher find the original game in Steam libraries on Linux. The recompilation still runs as a Windows executable through Proton.</dd>
+                        <dd>Experimental support through Proton.</dd>
                     </div>
                     
                 </dl>

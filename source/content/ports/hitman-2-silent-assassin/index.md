@@ -9,7 +9,7 @@ heroEyebrow = "Native PC Recompilation"
 lead = "Return to Sicily in the 2002 stealth classic."
 summary = "Run the original PC missions on 64-bit Windows. Switch lighting in real time, move independently of the camera and hear five missing lines from the confession at Gontranno."
 status = "Released"
-updated = "30 December 2026"
+updated = "31 December 2026"
 platform = "Windows x64"
 origin = "PC · 2002"
 originalPublisher = "IO Interactive"
@@ -101,6 +101,7 @@ faqEyebrow = "Questions"
     { name = "Terrain", desc = "Grass adds individual blades to grassy surfaces. Tessellation smooths the outline of selected cliffs in Sicily." },
     { name = "Light and shadow", desc = "Real-time shadows follow moving objects. Enable volumetric lighting to see shafts of sunlight between the cypress trees. Aether GI adds bounced light on Direct3D 12 GPUs with DXR 1.1." },
     { name = "Upscaling", desc = "Choose DLSS, FSR or XeSS on supported Direct3D 12 hardware. Modes range from native antialiasing to Ultra Performance. Unsupported selections fall back to native resolution." },
+    { name = "Frame generation", desc = "Coming in the next release. The upscaler you chose adds pictures between the drawn ones. DLSS reaches 6× on RTX 50 cards and 2× on RTX 40. XeSS reaches 4× on Intel GPUs and 2× on others. FSR offers 2×. It needs Direct3D 12 and the advanced renderer. Motion looks smoother, but controls do not respond faster." },
     { name = "Motion blur", desc = "Moving objects and camera pans blur independently. The HUD and menus stay sharp." },
     { name = "Display and text", desc = "Choose the original 4:3 view or switch to 16:10, 16:9 or 21:9. HD fonts redraw menu text, subtitles and the HUD at high resolution. F10 saves a numbered PNG beside the executable, converting HDR to sRGB." }
   ]
@@ -129,9 +130,11 @@ faqEyebrow = "Questions"
   image = "/media/ports/hitman-2-silent-assassin/weapon-wheel.png"
   alt = "The equipment wheel in Anathema with the 9mm Pistol SD selected"
   items = [
+    { name = "Controller", desc = "Connect a gamepad before launch or during play. Move with the left stick and look with the right. With Xbox button names, LT aims, RT fires, A interacts and RB opens the inventory. In menus, either stick moves the pointer." },
     { name = "Hold to aim", desc = "Hold the right mouse button to raise a firearm and zoom in slightly. Left click fires. Disable this option to restore the right-click inventory." },
     { name = "Modern sneaking", desc = "Move 80% faster while sneaking or crouching. The transition into a lower stance is gradual, and pressing Run while sneaking keeps your footsteps quiet." },
     { name = "Restrained guard response", desc = "Walk past a guard unarmed and he may investigate before opening fire. Threats, lingering in a restricted area and existing alerts can still provoke an attack." },
+    { name = "Fair night vision", desc = "In the original Hidden Valley and At the Gates, most guards have up to 25 times normal night vision, so hiding in the dark does nothing. This mod gives them the same eyesight as guards in other missions. It starts enabled. Turn it off for the original challenge and restart the game after changing it." },
     { name = "Shoulder carry", desc = "Use Drag Body to lift someone onto 47’s shoulder and move at walking speed. Choose Drop Body to put them down." },
     { name = "Modern inventory", desc = "Press Tab to slow time and open the equipment wheel. Point at an item or scroll to it, then click or press Enter to equip it. Press Esc to cancel." },
     { name = "Focus interactions", desc = "Look at a nearby item or character to see what you can do. Hold Action and scroll to choose between prompts, then release to confirm." },
@@ -151,7 +154,8 @@ faqEyebrow = "Questions"
     { name = "Rosary and poison syringe", desc = "Both names survived in the inventory files. I reconstructed the rosary using the fibre wire slot and brought back the syringe using unused injection animations. Their original placement remains unknown. The new models require separate assets." },
     { name = "Diana’s training tips", desc = "Diana can now explain why the laptop flashes and beeps. Two more unused recordings guide you through picking up equipment and trying it out." },
     { name = "Hidden Valley Gauntlet", desc = "The game retains a shared title and numbered terrain sections across two maps. This reconstruction links Hidden Valley and At the Gates, carrying health, remaining saves and statistics into the second mission. You still load the second map, then see one results screen at the castle." },
-    { name = "Kirov Park Meeting", desc = "Two soldiers now supply their missing uniforms. Three bodyguards give you the suits they actually wear, using disguises already present in the mission." }
+    { name = "Kirov Park Meeting", desc = "Two soldiers now supply their missing uniforms. Three bodyguards give you the suits they actually wear, using disguises already present in the mission." },
+    { name = "Uncensored", desc = "Steam’s version 1.02 edits the three Gurdwara missions. This brings back the original scenes, including five female cult members and the Kali lines in Temple City Ambush, the original posters in The Death of Hannelore and the Hindu carvings in Terminal Hospitality. Only those three missions change. A save made inside one keeps the version it was made in." }
   ]
 
 [[features]]
@@ -169,28 +173,26 @@ faqEyebrow = "Questions"
 
 [[features]]
   number = "06"
-  anchor = "version-1-2"
-  label = "Release notes"
-  title = "What’s new in version 1.2"
-  body = "The main menu opens while the game prepares installed weapon and scenery models, lighting and upscaling. If you start a mission straight away, the game finishes that work as the mission loads."
+  anchor = "all-features"
+  label = "All features"
+  title = "Everything in one place"
+  body = "Most of these are options in the launcher, so you can mix the original game with the changes you like."
   items = [
-    { name = "Mouse controls", desc = "Gameplay uses raw mouse input for camera movement. Press Ctrl+M to free the pointer, then left click inside the game to resume without firing. Menus leave the pointer free automatically." },
-    { name = "Widescreen menus", desc = "The main menu buttons and their clickable areas now move together on wide displays. The cursor stays sharp at high resolutions. Changing mouse sensitivity affects camera movement and leaves every menu button within reach." },
-    { name = "Weapon previews", desc = "All remastered weapons now rotate at a consistent resolution in the mission loadout. The whole model fits between the list and the buttons without flashing or clipping." },
-    { name = "Mission loading", desc = "The game decodes several textures at once and uploads them in batches. When video memory runs low, it uses smaller versions of replacement materials or keeps the original textures." }
-  ]
-
-[[features]]
-  number = "07"
-  anchor = "version-1-1"
-  label = "Release notes"
-  title = "What’s new in version 1.1"
-  body = "This update fixes a sniper scope crash, improves how 47 stands on uneven ground and brings experimental support for Proton."
-  items = [
-    { name = "Sniper scope", desc = "Fixed a crash that could occur when firing a sniper rifle and switching views." },
-    { name = "Modern animations", desc = "On a slope, 47 adjusts his hips and bends each knee to plant his feet on the ground. This option under Mods applies to 47 during gameplay. Other characters and scripted scenes keep their original poses." },
-    { name = "Weapon previews", desc = "The rotating weapon in the mission briefing now uses separate lighting. This keeps mission fog and extra brightness from washing out remastered models." },
-    { name = "Linux and Steam Deck", desc = "Experimental Proton support helps the launcher find the original game in Steam libraries on Linux. The recompilation still runs as a Windows executable through Proton." }
+    { name = "Modern display", desc = "4K, HDR, 21:9 widescreen, an adjustable field of view and sharp menus, text and cursor." },
+    { name = "Advanced renderer", desc = "Real-time shadows, volumetric light, path traced bounce light, motion blur, 3D grass and characters lit by the lamps around them." },
+    { name = "Upscaling and frame generation", desc = "DLSS, FSR and XeSS for higher frame rates and smoother motion." },
+    { name = "Direct3D 12 and Vulkan", desc = "If Direct3D 12 fails as the game starts, the launcher tries again with Vulkan." },
+    { name = "Controller support", desc = "Play with a gamepad, including the menus and the equipment wheel." },
+    { name = "Modern controls", desc = "Free camera, raw mouse input, hold to aim, an equipment wheel and faster sneaking. Ctrl+M frees the pointer." },
+    { name = "Fairer guards", desc = "Guards investigate before they shoot, and Fair night vision stops them spotting you from nowhere in Hidden Valley and At the Gates." },
+    { name = "Modern animations", desc = "47 plants his feet on slopes and carries bodies on his shoulder." },
+    { name = "Remastered assets", desc = "Optional packs replace weapons, scenery and textures." },
+    { name = "Restored content", desc = "The full confession, 47’s opening monologue, Diana’s training tips, the rosary and the poison syringe." },
+    { name = "Uncensored", desc = "The three Gurdwara missions as they were before version 1.02 edited them." },
+    { name = "Bug fixes and cheats", desc = "Realistic bullet speed, less knockback, free flight, silent footsteps, unlimited ammunition and more." },
+    { name = "Faster loading", desc = "Textures load in parallel, and models and lighting prepare while you are in the main menu." },
+    { name = "Launcher with updates", desc = "Every setting in one window, with checked updates from GitHub and crash reports you choose to share." },
+    { name = "Linux and Steam Deck", desc = "Experimental support through Proton." }
   ]
 
 [[faq]]

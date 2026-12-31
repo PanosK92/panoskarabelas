@@ -1120,7 +1120,7 @@
                             <span class="port-specs__name">Direct3D 12 and Vulkan</span>
                             
                         </dt>
-                        <dd>Linux always uses Vulkan. On Windows, if Direct3D 12 fails as the game starts, the launcher tries again with Vulkan.</dd>
+                        <dd>If Direct3D 12 fails as the game starts, the launcher tries again with Vulkan.</dd>
                     </div>
                     
                     <div class="port-specs__row">
@@ -1213,10 +1213,10 @@
                     
                     <div class="port-specs__row">
                         <dt>
-                            <span class="port-specs__name">Windows and Linux</span>
+                            <span class="port-specs__name">Native Windows and Linux support</span>
                             
                         </dt>
-                        <dd>A native program for each, with the same launcher, saves and options.</dd>
+                        <dd>Same launcher, saves and options on both.</dd>
                     </div>
                     
                 </dl>
@@ -1236,7 +1236,7 @@
         <div class="port-release__head">
             <p class="port-eyebrow mono">Download &amp; Setup</p>
             <h2>Download for Windows &amp; Linux</h2>
-            <p>There is one program for each platform. It includes the launcher and runtime libraries. Choose any of the optional packs below to add the remastered assets shown here.</p>
+            <p>The executable includes the launcher and runtime libraries. Choose any of the optional packs below to add the remastered assets shown here.</p>
             
             <div class="port-platforms mono">
                 
@@ -1275,12 +1275,12 @@
             
             
             <ul class="port-feature__points port-release__notes">
-                <li>The Linux version is new and draws with Vulkan. DLSS, FSR, XeSS, frame generation and Aether GI need Direct3D 12, so they are only on Windows.</li><li>The launcher checks GitHub for updates. If you accept one, it verifies the SHA-256 checksum, installs the update and restarts.</li><li>The crash dialog has buttons to open the report folder and GitHub Issues. You choose what to share.</li>
+                <li>The launcher checks GitHub for updates. If you accept one, it verifies the SHA-256 checksum, installs the update and restarts.</li><li>The crash dialog has buttons to open the report folder and GitHub Issues. You choose what to share.</li>
             </ul>
             
-            <p class="port-release__requirement">Windows x64 with Direct3D 12 or Vulkan, or Linux x64 with Vulkan · English Steam edition of Hitman 2: Silent Assassin (2002), version 1.02</p>
+            <p class="port-release__requirement">Windows or Linux x64 · Direct3D 12 or Vulkan · English Steam edition of Hitman 2: Silent Assassin (2002), version 1.02</p>
         </div>
-        <div class="port-setup"><h3>How to play</h3><ol><li><span class="mono">01</span><div><h4>Install the original game</h4><p>Install the English Steam edition of Hitman 2: Silent Assassin (2002), version 1.02. Keep Steam running and sign in with the account that owns the game so setup can verify your copy. On Linux, choose a Proton version under Properties → Compatibility so Steam will download the game. The recompilation itself does not use Proton.</p></div></li><li><span class="mono">02</span><div><h4>Open the recompilation</h4><p>Download hitman_2_silent_assassin_windows.exe or hitman_2_silent_assassin_linux and run it from its own writable folder, separate from the Steam installation. On Linux, run chmod &#43;x on the file first and have Python 3 installed.</p></div></li><li><span class="mono">03</span><div><h4>Install any optional packs</h4><p>Close the game and extract each ZIP into the folder containing the executable. Check that textures/, weapons/ or props/ sits directly beside the executable. Enable the matching option in the launcher.</p></div></li><li><span class="mono">04</span><div><h4>Check the game path and press Play</h4><p>The launcher looks for the Steam installation. If the path is blank, select hitman2.exe in the original game folder. Choose your settings and press Play.</p></div></li></ol></div>
+        <div class="port-setup"><h3>How to play</h3><ol><li><span class="mono">01</span><div><h4>Install the original game</h4><p>Install the English Steam edition of Hitman 2: Silent Assassin (2002), version 1.02. Keep Steam running and sign in with the account that owns the game so setup can verify your copy.</p></div></li><li><span class="mono">02</span><div><h4>Open the recompilation</h4><p>Download the executable and run it from its own writable folder, separate from the Steam installation.</p></div></li><li><span class="mono">03</span><div><h4>Install any optional packs</h4><p>Close the game and extract each ZIP into the folder containing the executable. Check that textures/, weapons/ or props/ sits directly beside the executable. Enable the matching option in the launcher.</p></div></li><li><span class="mono">04</span><div><h4>Check the game path and press Play</h4><p>The launcher looks for the Steam installation. If the path is blank, select hitman2.exe in the original game folder. Choose your settings and press Play.</p></div></li></ol></div>
         <section class="port-setup" id="building-from-source" style="grid-column:1/-1;min-width:0;scroll-margin-top:116px">
             <h3>Building from source</h3>
             <div class="prose"><p>To compile the Windows x64 version, clone the <a href="https://github.com/PanosK92/hitman_2_silent_assassin">GitHub repository</a>. Install Visual Studio 2026 with <strong>Desktop development with C++</strong> and the x86 and x64 MSVC tools, CMake, the Windows SDK, the Vulkan SDK and Python 3.13.</p>
@@ -1288,7 +1288,7 @@
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="n">py</span> <span class="mf">-3.13</span> <span class="n">-m</span> <span class="n">pip</span> <span class="n">install</span> <span class="n">capstone</span><span class="p">==</span><span class="mf">5.0</span><span class="p">.</span><span class="py">7</span> <span class="n">unicorn</span><span class="p">==</span><span class="mf">2.1</span><span class="p">.</span><span class="py">4</span>
 </span></span><span class="line"><span class="cl"><span class="p">./</span><span class="n">tools</span><span class="p">/</span><span class="n">build_sdl</span><span class="p">.</span><span class="py">ps1</span>
 </span></span><span class="line"><span class="cl"><span class="p">./</span><span class="n">tools</span><span class="p">/</span><span class="n">build</span><span class="p">.</span><span class="py">ps1</span>
-</span></span></code></pre></div><p>The first script builds the patched SDL library. The second reads your Steam installation and builds <code>../binaries/hitman_2_silent_assassin.exe</code>. For Linux, and for more detail, see the <a href="https://github.com/PanosK92/hitman_2_silent_assassin#building-from-source">full build instructions in the README</a>.</p>
+</span></span></code></pre></div><p>The first script builds the patched SDL library. The second reads your Steam installation and builds <code>../binaries/hitman_2_silent_assassin.exe</code>. See the <a href="https://github.com/PanosK92/hitman_2_silent_assassin#building-from-source">full build instructions in the README</a>.</p>
 </div>
         </section>
         <aside class="port-legal" aria-label="Legal notice">

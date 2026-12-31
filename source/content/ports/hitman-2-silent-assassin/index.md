@@ -22,7 +22,7 @@ cardTags = ["Windows & Linux x64", "4K & HDR", "DLSS · FSR · XeSS", "Cut conte
 releaseEyebrow = "Download & Setup"
 readyTitle = "Download for Windows & Linux"
 setupHeading = "How to play"
-requirements = "Windows x64 with Direct3D 12 or Vulkan, or Linux x64 with Vulkan · English Steam edition of Hitman 2: Silent Assassin (2002), version 1.02"
+requirements = "Windows or Linux x64 · Direct3D 12 or Vulkan · English Steam edition of Hitman 2: Silent Assassin (2002), version 1.02"
 faqEyebrow = "Questions"
 buildInstructions = '''
 To compile the Windows x64 version, clone the [GitHub repository](https://github.com/PanosK92/hitman_2_silent_assassin). Install Visual Studio 2026 with **Desktop development with C++** and the x86 and x64 MSVC tools, CMake, the Windows SDK, the Vulkan SDK and Python 3.13.
@@ -35,7 +35,7 @@ py -3.13 -m pip install capstone==5.0.7 unicorn==2.1.4
 ./tools/build.ps1
 ```
 
-The first script builds the patched SDL library. The second reads your Steam installation and builds `../binaries/hitman_2_silent_assassin.exe`. For Linux, and for more detail, see the [full build instructions in the README](https://github.com/PanosK92/hitman_2_silent_assassin#building-from-source).
+The first script builds the patched SDL library. The second reads your Steam installation and builds `../binaries/hitman_2_silent_assassin.exe`. See the [full build instructions in the README](https://github.com/PanosK92/hitman_2_silent_assassin#building-from-source).
 '''
 
 [legal]
@@ -55,14 +55,13 @@ The first script builds the patched SDL library. The second reads your Steam ins
   url = "https://github.com/PanosK92/hitman_2_silent_assassin/releases/latest"
   buttonLabel = "Download on GitHub Releases"
   heading = "Download for Windows & Linux"
-  note = "There is one program for each platform. It includes the launcher and runtime libraries. Choose any of the optional packs below to add the remastered assets shown here."
+  note = "The executable includes the launcher and runtime libraries. Choose any of the optional packs below to add the remastered assets shown here."
   packs = [
     { name = "Textures (21 GB)", url = "https://www.dropbox.com/scl/fi/nb1chbyi345pq4864qn0l/hitman_2_textures.zip?rlkey=q4i7uneswxl8rf1sywjec5wft&dl=1", folder = "textures/", option = "Graphics → Load custom textures" },
     { name = "Weapons (826 MB)", url = "https://www.dropbox.com/scl/fi/85p3tektu8uuvj50o41ro/hitman_2_weapons.zip?rlkey=jmn4vvce4vr7u80gmtlhmm5wr&dl=1", folder = "weapons/", option = "Mods → Remastered weapons" },
     { name = "Props (53 MB)", url = "https://www.dropbox.com/scl/fi/ochlubulnyi60psgjeb21/hitman_2_props.zip?rlkey=h8u9dx9y8kmn4duuwoe9pjp30&dl=1", folder = "props/", option = "Mods → Remaster props" }
   ]
   highlights = [
-    "The Linux version is new and draws with Vulkan. DLSS, FSR, XeSS, frame generation and Aether GI need Direct3D 12, so they are only on Windows.",
     "The launcher checks GitHub for updates. If you accept one, it verifies the SHA-256 checksum, installs the update and restarts.",
     "The crash dialog has buttons to open the report folder and GitHub Issues. You choose what to share."
   ]
@@ -78,10 +77,10 @@ The first script builds the patched SDL library. The second reads your Steam ins
 
 [[setup]]
   title = "Install the original game"
-  body = "Install the English Steam edition of Hitman 2: Silent Assassin (2002), version 1.02. Keep Steam running and sign in with the account that owns the game so setup can verify your copy. On Linux, choose a Proton version under Properties → Compatibility so Steam will download the game. The recompilation itself does not use Proton."
+  body = "Install the English Steam edition of Hitman 2: Silent Assassin (2002), version 1.02. Keep Steam running and sign in with the account that owns the game so setup can verify your copy."
 [[setup]]
   title = "Open the recompilation"
-  body = "Download hitman_2_silent_assassin_windows.exe or hitman_2_silent_assassin_linux and run it from its own writable folder, separate from the Steam installation. On Linux, run chmod +x on the file first and have Python 3 installed."
+  body = "Download the executable and run it from its own writable folder, separate from the Steam installation."
 [[setup]]
   title = "Install any optional packs"
   body = "Close the game and extract each ZIP into the folder containing the executable. Check that textures/, weapons/ or props/ sits directly beside the executable. Enable the matching option in the launcher."
@@ -229,7 +228,7 @@ The first script builds the patched SDL library. The second reads your Steam ins
     { name = "Modern display", desc = "4K, HDR, an adjustable field of view, a sharper main menu, text and cursor. Widescreen support up to 21:9 includes the loading artwork and mission briefings." },
     { name = "Advanced renderer", desc = "Real-time shadows, volumetric light, path traced bounce light, motion blur, 3D grass and characters lit by the lamps around them." },
     { name = "Upscaling and frame generation", desc = "DLSS, FSR and XeSS for higher frame rates and smoother motion." },
-    { name = "Direct3D 12 and Vulkan", desc = "Linux always uses Vulkan. On Windows, if Direct3D 12 fails as the game starts, the launcher tries again with Vulkan." },
+    { name = "Direct3D 12 and Vulkan", desc = "If Direct3D 12 fails as the game starts, the launcher tries again with Vulkan." },
     { name = "Controller support", desc = "Play with a gamepad, including the menus and the equipment wheel." },
     { name = "Modern controls", desc = "Free camera, raw mouse input, hold to aim, an equipment wheel and faster sneaking. Ctrl+M frees the pointer." },
     { name = "Fairer guards", desc = "Guards investigate before they shoot, and Fair night vision stops them spotting you from nowhere in Hidden Valley and At the Gates." },
@@ -241,7 +240,7 @@ The first script builds the patched SDL library. The second reads your Steam ins
     { name = "Bug fixes and cheats", desc = "Sniper scope crash fixed, realistic bullet speed, less knockback, free flight, silent footsteps, unlimited ammunition and more." },
     { name = "Faster loading", desc = "Textures load in parallel, and models and lighting prepare while you are in the main menu." },
     { name = "Launcher with updates", desc = "Every setting in one window, with checked updates from GitHub and crash reports you choose to share." },
-    { name = "Windows and Linux", desc = "A native program for each, with the same launcher, saves and options." }
+    { name = "Native Windows and Linux support", desc = "Same launcher, saves and options on both." }
   ]
 
 [[faq]]

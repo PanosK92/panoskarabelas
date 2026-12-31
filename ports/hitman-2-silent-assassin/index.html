@@ -363,7 +363,7 @@
                             <span class="port-specs__name">Light and shadow</span>
                             
                         </dt>
-                        <dd>Real-time shadows follow moving objects. Enable volumetric lighting to see shafts of sunlight between the cypress trees. Aether GI adds bounced light on Direct3D 12 GPUs with DXR 1.1.</dd>
+                        <dd>Real-time shadows follow moving objects. Enable volumetric lighting to see shafts of sunlight between the cypress trees. Aether GI adds bounced light on Direct3D 12 GPUs with DXR 1.1. Ambient occlusion darkens corners and places where surfaces meet. Screen-space shadows add fine contact shadows.</dd>
                     </div>
                     
                     <div class="port-specs__row">
@@ -379,7 +379,7 @@
                             <span class="port-specs__name">Frame generation</span>
                             
                         </dt>
-                        <dd>Coming in the next release. The upscaler you chose adds pictures between the drawn ones. DLSS reaches 6× on RTX 50 cards and 2× on RTX 40. XeSS reaches 4× on Intel GPUs and 2× on others. FSR offers 2×. It needs Direct3D 12 and the advanced renderer. Motion looks smoother, but controls do not respond faster.</dd>
+                        <dd>Coming in the next release. The upscaler you chose adds pictures between the drawn ones. DLSS reaches 6× on RTX 50 cards and 2× on RTX 40. XeSS reaches 4× on Intel GPUs and 2× on others. FSR offers 2×. Auto picks a multiplier that fills your monitor’s refresh rate. It needs Direct3D 12 and the advanced renderer. DLSS also needs Hardware-accelerated GPU scheduling in Windows. Motion looks smoother, but controls do not respond faster.</dd>
                     </div>
                     
                     <div class="port-specs__row">
@@ -396,6 +396,30 @@
                             
                         </dt>
                         <dd>Choose the original 4:3 view or switch to 16:10, 16:9 or 21:9. HD fonts redraw menu text, subtitles and the HUD at high resolution. F10 saves a numbered PNG beside the executable, converting HDR to sRGB.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Window and frame rate</span>
+                            
+                        </dt>
+                        <dd>Play in a window, borderless or fullscreen, with VSync, an FPS limit and gamma control. Skip intros goes straight to the main menu. Alt&#43;Enter switches between the window and fullscreen.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Camera and detail</span>
+                            
+                        </dt>
+                        <dd>Set the field of view from 50° to 120° and the camera distance from 1.5 to 10 metres. You can also adjust draw distance, object detail, texture filtering, weather and blood.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Sound</span>
+                            
+                        </dt>
+                        <dd>EAX room effects add echo that fits the room and muffle sounds behind walls. Up to 64 sounds can play at once, compared with 16 in the original. Effects, music and speech have separate volumes.</dd>
                     </div>
                     
                 </dl>
@@ -638,6 +662,14 @@
                     
                     <div class="port-specs__row">
                         <dt>
+                            <span class="port-specs__name">Modern animations</span>
+                            
+                        </dt>
+                        <dd>Stand sideways on the slope at the start of Anathema. The uphill foot sits higher and 47 bends his knees to keep his balance. This option starts enabled. Restart the game after changing it.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
                             <span class="port-specs__name">Focus interactions</span>
                             
                         </dt>
@@ -739,7 +771,7 @@
                             <span class="port-specs__name">Uncensored</span>
                             
                         </dt>
-                        <dd>Steam’s version 1.02 edits the three Gurdwara missions. This brings back the original scenes, including five female cult members and the Kali lines in Temple City Ambush, the original posters in The Death of Hannelore and the Hindu carvings in Terminal Hospitality. Only those three missions change. A save made inside one keeps the version it was made in.</dd>
+                        <dd>Steam’s version 1.02 edits the three Gurdwara missions. This brings back the original scenes, including five female cult members and the Kali lines in Temple City Ambush, the original posters in The Death of Hannelore and the Hindu carvings in Terminal Hospitality. Only those three missions change. A save made inside one keeps the version it was made in. The executable carries the files these missions need.</dd>
                     </div>
                     
                 </dl>
@@ -755,7 +787,7 @@
                 <div class="port-feature__rail mono"><span>05</span><span>Bug fixes &amp; cheats</span></div>
                 <div class="port-feature__title">
                     <h2>Change how a mission plays</h2>
-                    <p class="port-feature__lead">Both bullet fixes start enabled. Cheats start off and can be switched on individually during play.</p>
+                    <p class="port-feature__lead">Both bullet fixes start enabled. Cheats start off and can be switched on individually during play. The fixes marked Fixed need no option.</p>
                 </div>
             </header>
             <div class="port-feature__body">
@@ -798,6 +830,62 @@
                             
                         </dt>
                         <dd>With this cheat enabled, F8 completes a mission with your current statistics and saves campaign progress. It excludes training and the sanctuary hub.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Fixed: sniper scope</span>
+                            
+                        </dt>
+                        <dd>Firing and switching views through the scope no longer crashes the game.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Fixed: mission loadout</span>
+                            
+                        </dt>
+                        <dd>Weapons no longer flicker, lose parts or look washed out on the pre-mission screen.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Fixed: menu pointer</span>
+                            
+                        </dt>
+                        <dd>The pointer reaches every button at any mouse speed, and clicks land where it points.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Fixed: widescreen menus</span>
+                            
+                        </dt>
+                        <dd>The gun smoke in the main menu is no longer cut off at its edge.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Fixed: shadows</span>
+                            
+                        </dt>
+                        <dd>With real-time shadows, walls, arches and ceilings outside your view keep casting their shadows. This was easy to see in St. Petersburg.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Fixed: character lighting</span>
+                            
+                        </dt>
+                        <dd>With the advanced renderer, characters are lit by the lamps the original game picks for them, and dark clothing no longer shines at shallow angles.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
+                            <span class="port-specs__name">Fixed: startup errors</span>
+                            
+                        </dt>
+                        <dd>Windows and driver messages in other languages now appear correctly in the launcher.</dd>
                     </div>
                     
                 </dl>
@@ -916,10 +1004,18 @@
                     
                     <div class="port-specs__row">
                         <dt>
+                            <span class="port-specs__name">Sound</span>
+                            
+                        </dt>
+                        <dd>EAX room effects and up to 64 sounds at once.</dd>
+                    </div>
+                    
+                    <div class="port-specs__row">
+                        <dt>
                             <span class="port-specs__name">Bug fixes and cheats</span>
                             
                         </dt>
-                        <dd>Realistic bullet speed, less knockback, free flight, silent footsteps, unlimited ammunition and more.</dd>
+                        <dd>Sniper scope crash fixed, realistic bullet speed, less knockback, free flight, silent footsteps, unlimited ammunition and more.</dd>
                     </div>
                     
                     <div class="port-specs__row">
@@ -1005,12 +1101,12 @@
         <div class="port-setup"><h3>How to play</h3><ol><li><span class="mono">01</span><div><h4>Install the original game</h4><p>Install the English Steam edition of Hitman 2: Silent Assassin (2002), version 1.02. Keep Steam running and sign in with the account that owns the game so setup can verify your copy.</p></div></li><li><span class="mono">02</span><div><h4>Open the recompilation</h4><p>Download hitman_2_silent_assassin_windows.exe and run it from its own writable folder, separate from the Steam installation.</p></div></li><li><span class="mono">03</span><div><h4>Install any optional packs</h4><p>Close the game and extract each ZIP into the folder containing the executable. Check that textures/, weapons/ or props/ sits directly beside the executable. Enable the matching option in the launcher.</p></div></li><li><span class="mono">04</span><div><h4>Check the game path and press Play</h4><p>The launcher looks for the Steam installation. If the path is blank, select hitman2.exe in the original game folder. Choose your settings and press Play.</p></div></li></ol></div>
         <aside class="port-legal" aria-label="Legal notice">
             <p class="port-eyebrow mono">Legal notice</p>
-            <p>This unofficial project requires your own copy of Hitman 2: Silent Assassin. The original game, its levels, artwork and recordings are not included. IO Interactive developed the 2002 game and Eidos Interactive published it. This project is independent of both companies.</p>
+            <p>This unofficial project requires your own copy of Hitman 2: Silent Assassin. The executable carries the original Gurdwara restoration files. The rest of the original game is not included. IO Interactive developed the 2002 game and Eidos Interactive published it. This project is independent of both companies.</p>
         </aside>
     </section>
 
     
-    <section class="container port-faq" id="faq"><div class="port-faq__head"><p class="port-eyebrow mono">Questions</p><h2>FAQ</h2></div><div class="port-faq__grid"><details><summary>Which Hitman game do I need?<span aria-hidden="true">+</span></summary><p>You need version 1.02 of the English Steam edition of Hitman 2: Silent Assassin, released in 2002. HITMAN 2 from 2018 is a different game.</p></details><details><summary>Can I play with the original settings?<span aria-hidden="true">+</span></summary><p>The advanced renderer starts off. Check Mods, Cut Content and Bug fixes before you play, since several changes start enabled. For the original camera, choose 4:3, a 67° field of view and a distance of 3 metres.</p></details><details><summary>Where are my saves?<span aria-hidden="true">+</span></summary><p>The recompilation stores its own saves and settings in the cache folder beside the executable. Back up that folder before using Clear in the launcher. Clear deletes your saves and settings.</p></details><details><summary>What should I send if the game crashes?<span aria-hidden="true">+</span></summary><p>Choose Open crash folder. Review the .txt report and .dmp memory dump with matching timestamps, as they may contain personal information. If you are comfortable sharing them, put both in one ZIP. If only the text report was saved, use that file. Choose Report on GitHub, attach the report and describe the mission and what you did just before the crash. Nothing uploads automatically.</p></details></div></section>
+    <section class="container port-faq" id="faq"><div class="port-faq__head"><p class="port-eyebrow mono">Questions</p><h2>FAQ</h2></div><div class="port-faq__grid"><details><summary>Which Hitman game do I need?<span aria-hidden="true">+</span></summary><p>You need version 1.02 of the English Steam edition of Hitman 2: Silent Assassin, released in 2002. HITMAN 2 from 2018 is a different game. A downgraded copy will not start. Keep 1.02 installed and use the Uncensored option for the original Gurdwara missions.</p></details><details><summary>Can I play with the original settings?<span aria-hidden="true">+</span></summary><p>The advanced renderer starts off. Check Mods, Cut Content and Bug fixes before you play, since several changes start enabled. For the original camera, choose 4:3, a 67° field of view and a distance of 3 metres.</p></details><details><summary>Where are my saves?<span aria-hidden="true">+</span></summary><p>The recompilation stores its own saves and settings in the cache folder beside the executable. Back up that folder before using Clear in the launcher. Clear deletes your saves and settings.</p></details><details><summary>What should I send if the game crashes?<span aria-hidden="true">+</span></summary><p>Choose Open crash folder. Review the .txt report and .dmp memory dump with matching timestamps, as they may contain personal information. If you are comfortable sharing them, put both in one ZIP. If only the text report was saved, use that file. Choose Report on GitHub, attach the report and describe the mission and what you did just before the crash. Nothing uploads automatically.</p></details></div></section>
     
     <div class="container port-bottom mono"><a href="/ports/">← All recompilations</a><span>Unofficial project / Original game by IO Interactive</span></div>
 </article>

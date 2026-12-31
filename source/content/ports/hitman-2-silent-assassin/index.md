@@ -26,7 +26,7 @@ requirements = "Windows x64 · Direct3D 12 or Vulkan · English Steam edition of
 faqEyebrow = "Questions"
 
 [legal]
-  body = "This unofficial project requires your own copy of Hitman 2: Silent Assassin. The original game, its levels, artwork and recordings are not included. IO Interactive developed the 2002 game and Eidos Interactive published it. This project is independent of both companies."
+  body = "This unofficial project requires your own copy of Hitman 2: Silent Assassin. The executable carries the original Gurdwara restoration files. The rest of the original game is not included. IO Interactive developed the 2002 game and Eidos Interactive published it. This project is independent of both companies."
 
 [intro]
   title = "What runs under the hood?"
@@ -99,11 +99,14 @@ faqEyebrow = "Questions"
   items = [
     { name = "Advanced renderer", desc = "The master switch enables deferred shading, per-pixel motion vectors and compressed texture caching. It also breaks up repeating texture patterns. Compatible material maps add physically based shading and parallax." },
     { name = "Terrain", desc = "Grass adds individual blades to grassy surfaces. Tessellation smooths the outline of selected cliffs in Sicily." },
-    { name = "Light and shadow", desc = "Real-time shadows follow moving objects. Enable volumetric lighting to see shafts of sunlight between the cypress trees. Aether GI adds bounced light on Direct3D 12 GPUs with DXR 1.1." },
+    { name = "Light and shadow", desc = "Real-time shadows follow moving objects. Enable volumetric lighting to see shafts of sunlight between the cypress trees. Aether GI adds bounced light on Direct3D 12 GPUs with DXR 1.1. Ambient occlusion darkens corners and places where surfaces meet. Screen-space shadows add fine contact shadows." },
     { name = "Upscaling", desc = "Choose DLSS, FSR or XeSS on supported Direct3D 12 hardware. Modes range from native antialiasing to Ultra Performance. Unsupported selections fall back to native resolution." },
-    { name = "Frame generation", desc = "Coming in the next release. The upscaler you chose adds pictures between the drawn ones. DLSS reaches 6× on RTX 50 cards and 2× on RTX 40. XeSS reaches 4× on Intel GPUs and 2× on others. FSR offers 2×. It needs Direct3D 12 and the advanced renderer. Motion looks smoother, but controls do not respond faster." },
+    { name = "Frame generation", desc = "Coming in the next release. The upscaler you chose adds pictures between the drawn ones. DLSS reaches 6× on RTX 50 cards and 2× on RTX 40. XeSS reaches 4× on Intel GPUs and 2× on others. FSR offers 2×. Auto picks a multiplier that fills your monitor’s refresh rate. It needs Direct3D 12 and the advanced renderer. DLSS also needs Hardware-accelerated GPU scheduling in Windows. Motion looks smoother, but controls do not respond faster." },
     { name = "Motion blur", desc = "Moving objects and camera pans blur independently. The HUD and menus stay sharp." },
-    { name = "Display and text", desc = "Choose the original 4:3 view or switch to 16:10, 16:9 or 21:9. HD fonts redraw menu text, subtitles and the HUD at high resolution. F10 saves a numbered PNG beside the executable, converting HDR to sRGB." }
+    { name = "Display and text", desc = "Choose the original 4:3 view or switch to 16:10, 16:9 or 21:9. HD fonts redraw menu text, subtitles and the HUD at high resolution. F10 saves a numbered PNG beside the executable, converting HDR to sRGB." },
+    { name = "Window and frame rate", desc = "Play in a window, borderless or fullscreen, with VSync, an FPS limit and gamma control. Skip intros goes straight to the main menu. Alt+Enter switches between the window and fullscreen." },
+    { name = "Camera and detail", desc = "Set the field of view from 50° to 120° and the camera distance from 1.5 to 10 metres. You can also adjust draw distance, object detail, texture filtering, weather and blood." },
+    { name = "Sound", desc = "EAX room effects add echo that fits the room and muffle sounds behind walls. Up to 64 sounds can play at once, compared with 16 in the original. Effects, music and speech have separate volumes." }
   ]
 
 [[features]]
@@ -137,6 +140,7 @@ faqEyebrow = "Questions"
     { name = "Fair night vision", desc = "In the original Hidden Valley and At the Gates, most guards have up to 25 times normal night vision, so hiding in the dark does nothing. This mod gives them the same eyesight as guards in other missions. It starts enabled. Turn it off for the original challenge and restart the game after changing it." },
     { name = "Shoulder carry", desc = "Use Drag Body to lift someone onto 47’s shoulder and move at walking speed. Choose Drop Body to put them down." },
     { name = "Modern inventory", desc = "Press Tab to slow time and open the equipment wheel. Point at an item or scroll to it, then click or press Enter to equip it. Press Esc to cancel." },
+    { name = "Modern animations", desc = "Stand sideways on the slope at the start of Anathema. The uphill foot sits higher and 47 bends his knees to keep his balance. This option starts enabled. Restart the game after changing it." },
     { name = "Focus interactions", desc = "Look at a nearby item or character to see what you can do. Hold Action and scroll to choose between prompts, then release to confirm." },
     { name = "Weapon sling", desc = "Carry a second long gun on your back and switch between the two in your inventory. Finish with both to bring eligible weapons back to the shed." },
     { name = "Hit effects", desc = "With Blood enabled, Dismemberment allows direct hits from certain weapons to sever a hand or lower leg on compatible models. With the advanced renderer, you can also enable Persistent hit decals to keep marks on moving characters." }
@@ -155,7 +159,7 @@ faqEyebrow = "Questions"
     { name = "Diana’s training tips", desc = "Diana can now explain why the laptop flashes and beeps. Two more unused recordings guide you through picking up equipment and trying it out." },
     { name = "Hidden Valley Gauntlet", desc = "The game retains a shared title and numbered terrain sections across two maps. This reconstruction links Hidden Valley and At the Gates, carrying health, remaining saves and statistics into the second mission. You still load the second map, then see one results screen at the castle." },
     { name = "Kirov Park Meeting", desc = "Two soldiers now supply their missing uniforms. Three bodyguards give you the suits they actually wear, using disguises already present in the mission." },
-    { name = "Uncensored", desc = "Steam’s version 1.02 edits the three Gurdwara missions. This brings back the original scenes, including five female cult members and the Kali lines in Temple City Ambush, the original posters in The Death of Hannelore and the Hindu carvings in Terminal Hospitality. Only those three missions change. A save made inside one keeps the version it was made in." }
+    { name = "Uncensored", desc = "Steam’s version 1.02 edits the three Gurdwara missions. This brings back the original scenes, including five female cult members and the Kali lines in Temple City Ambush, the original posters in The Death of Hannelore and the Hindu carvings in Terminal Hospitality. Only those three missions change. A save made inside one keeps the version it was made in. The executable carries the files these missions need." }
   ]
 
 [[features]]
@@ -163,12 +167,19 @@ faqEyebrow = "Questions"
   anchor = "fixes"
   label = "Bug fixes & cheats"
   title = "Change how a mission plays"
-  body = "Both bullet fixes start enabled. Cheats start off and can be switched on individually during play."
+  body = "Both bullet fixes start enabled. Cheats start off and can be switched on individually during play. The fixes marked Fixed need no option."
   items = [
     { name = "Bullet physics", desc = "Realistic bullet speed makes projectiles travel faster according to the weapon. Reduce bullet knockback keeps bodies closer to where they fell without changing damage or explosions." },
     { name = "Explore the map", desc = "Press Ctrl+N to fly through walls. Use WASD to move, Space to rise, Ctrl to descend and Shift to speed up. Return to open ground before switching it off." },
     { name = "Test a route", desc = "Try silent footsteps, double speed or guards who ignore you. Scripted events can still happen. You can also grant weapons, prevent damage, keep unlimited ammunition or skip reloading." },
-    { name = "Finish mission", desc = "With this cheat enabled, F8 completes a mission with your current statistics and saves campaign progress. It excludes training and the sanctuary hub." }
+    { name = "Finish mission", desc = "With this cheat enabled, F8 completes a mission with your current statistics and saves campaign progress. It excludes training and the sanctuary hub." },
+    { name = "Fixed: sniper scope", desc = "Firing and switching views through the scope no longer crashes the game." },
+    { name = "Fixed: mission loadout", desc = "Weapons no longer flicker, lose parts or look washed out on the pre-mission screen." },
+    { name = "Fixed: menu pointer", desc = "The pointer reaches every button at any mouse speed, and clicks land where it points." },
+    { name = "Fixed: widescreen menus", desc = "The gun smoke in the main menu is no longer cut off at its edge." },
+    { name = "Fixed: shadows", desc = "With real-time shadows, walls, arches and ceilings outside your view keep casting their shadows. This was easy to see in St. Petersburg." },
+    { name = "Fixed: character lighting", desc = "With the advanced renderer, characters are lit by the lamps the original game picks for them, and dark clothing no longer shines at shallow angles." },
+    { name = "Fixed: startup errors", desc = "Windows and driver messages in other languages now appear correctly in the launcher." }
   ]
 
 [[features]]
@@ -189,7 +200,8 @@ faqEyebrow = "Questions"
     { name = "Remastered assets", desc = "Optional packs replace weapons, scenery and textures." },
     { name = "Restored content", desc = "The full confession, 47’s opening monologue, Diana’s training tips, the rosary and the poison syringe." },
     { name = "Uncensored", desc = "The three Gurdwara missions as they were before version 1.02 edited them." },
-    { name = "Bug fixes and cheats", desc = "Realistic bullet speed, less knockback, free flight, silent footsteps, unlimited ammunition and more." },
+    { name = "Sound", desc = "EAX room effects and up to 64 sounds at once." },
+    { name = "Bug fixes and cheats", desc = "Sniper scope crash fixed, realistic bullet speed, less knockback, free flight, silent footsteps, unlimited ammunition and more." },
     { name = "Faster loading", desc = "Textures load in parallel, and models and lighting prepare while you are in the main menu." },
     { name = "Launcher with updates", desc = "Every setting in one window, with checked updates from GitHub and crash reports you choose to share." },
     { name = "Linux and Steam Deck", desc = "Experimental support through Proton." }
@@ -197,7 +209,7 @@ faqEyebrow = "Questions"
 
 [[faq]]
   question = "Which Hitman game do I need?"
-  answer = "You need version 1.02 of the English Steam edition of Hitman 2: Silent Assassin, released in 2002. HITMAN 2 from 2018 is a different game."
+  answer = "You need version 1.02 of the English Steam edition of Hitman 2: Silent Assassin, released in 2002. HITMAN 2 from 2018 is a different game. A downgraded copy will not start. Keep 1.02 installed and use the Uncensored option for the original Gurdwara missions."
 [[faq]]
   question = "Can I play with the original settings?"
   answer = "The advanced renderer starts off. Check Mods, Cut Content and Bug fixes before you play, since several changes start enabled. For the original camera, choose 4:3, a 67° field of view and a distance of 3 metres."

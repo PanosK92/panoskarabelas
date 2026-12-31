@@ -24,6 +24,19 @@ readyTitle = "Download for Windows"
 setupHeading = "How to play"
 requirements = "Windows x64 · Direct3D 12 or Vulkan · English Steam edition of Hitman 2: Silent Assassin (2002), version 1.02"
 faqEyebrow = "Questions"
+buildInstructions = '''
+To compile the Windows x64 version, clone the [GitHub repository](https://github.com/PanosK92/hitman_2_silent_assassin). Install Visual Studio 2026 with **Desktop development with C++** and the x86 and x64 MSVC tools, CMake, the Windows SDK, the Vulkan SDK and Python 3.13.
+
+Extract the [SDL 3.4.18 development package for Visual C++](https://github.com/libsdl-org/SDL/releases/tag/release-3.4.18) into `.local/SDL3-3.4.18` in the repository. Install the English Steam version of Hitman 2 (1.02) and keep Steam running. Open PowerShell at the repository root and run these commands.
+
+```powershell
+py -3.13 -m pip install capstone==5.0.7 unicorn==2.1.4
+./tools/build_sdl.ps1
+./tools/build.ps1
+```
+
+The first script builds the patched SDL library. The second reads your Steam installation and builds `../binaries/hitman_2_silent_assassin.exe`. See the [full build instructions in the README](https://github.com/PanosK92/hitman_2_silent_assassin#building-from-source).
+'''
 
 [legal]
   body = "This unofficial project requires your own copy of Hitman 2: Silent Assassin. The executable carries the original Gurdwara restoration files. The rest of the original game is not included. IO Interactive developed the 2002 game and Eidos Interactive published it. This project is independent of both companies."
@@ -111,6 +124,22 @@ faqEyebrow = "Questions"
 
 [[features]]
   number = "02"
+  anchor = "widescreen"
+  label = "Widescreen"
+  title = "From the main menu to the mission"
+  body = "I used AI to extend both sides of all 20 loading pictures and the mission briefing background. The original 4:3 artwork stays in the centre and fills the screen from top to bottom without stretching. Wider displays reveal more of the scene on either side."
+  comparisonNote = "Choose 16:10, 16:9 or 21:9 in the launcher and the game uses the extended artwork automatically. You don’t need a separate setting or texture pack. The redrawn main menu logo and portrait appear at every aspect ratio, including 4:3."
+  comparisonEyebrow = "In-game captures"
+  comparisonTitle = "Before and after"
+  comparisonIntro = "Drag the divider or use the arrow keys. The loading screen and briefing are in 21:9, and the main menu is in 16:9."
+  comparisons = [
+    { tab = "Loading screen", title = "Anathema", aspect = [21, 9], before = "/media/ports/hitman-2-silent-assassin/widescreen-loading-before.png", after = "/media/ports/hitman-2-silent-assassin/widescreen-loading-after.png", beforeLabel = "Before", afterLabel = "After", caption = "The rosary beads are round again, and you can see more of the desk. The red progress bar stays inside its frame.", fullSize = true },
+    { tab = "Mission briefing", title = "St. Petersburg Stakeout", aspect = [21, 9], before = "/media/ports/hitman-2-silent-assassin/widescreen-briefing-before.png", after = "/media/ports/hitman-2-silent-assassin/widescreen-briefing-after.png", beforeLabel = "Before", afterLabel = "After", caption = "The briefing and objectives sit on the left, with the files and Continue on the right. The clickable areas move with the buttons.", fullSize = true },
+    { tab = "Main menu", title = "Main menu at 2560 × 1440", before = "/media/ports/hitman-2-silent-assassin/widescreen-menu-before.png", after = "/media/ports/hitman-2-silent-assassin/widescreen-menu-after.png", beforeLabel = "Before", afterLabel = "After", caption = "Compare the edges of the lettering and the detail in 47’s portrait with the previous upscale.", fullSize = true }
+  ]
+
+[[features]]
+  number = "03"
   anchor = "weapons"
   label = "Weapon remasters"
   title = "A closer look at the weapons"
@@ -125,7 +154,7 @@ faqEyebrow = "Questions"
   ]
 
 [[features]]
-  number = "03"
+  number = "04"
   anchor = "controls"
   label = "Controls & mods"
   title = "Look around without turning 47"
@@ -147,7 +176,7 @@ faqEyebrow = "Questions"
   ]
 
 [[features]]
-  number = "04"
+  number = "05"
   anchor = "cut-content"
   label = "Cut content"
   title = "Five missing lines in the confessional"
@@ -163,7 +192,7 @@ faqEyebrow = "Questions"
   ]
 
 [[features]]
-  number = "05"
+  number = "06"
   anchor = "fixes"
   label = "Bug fixes & cheats"
   title = "Change how a mission plays"
@@ -183,13 +212,13 @@ faqEyebrow = "Questions"
   ]
 
 [[features]]
-  number = "06"
+  number = "07"
   anchor = "all-features"
   label = "All features"
   title = "Everything in one place"
   body = "Most of these are options in the launcher, so you can mix the original game with the changes you like."
   items = [
-    { name = "Modern display", desc = "4K, HDR, 21:9 widescreen, an adjustable field of view and sharp menus, text and cursor." },
+    { name = "Modern display", desc = "4K, HDR, an adjustable field of view, a sharper main menu, text and cursor. Widescreen support up to 21:9 includes the loading artwork and mission briefings." },
     { name = "Advanced renderer", desc = "Real-time shadows, volumetric light, path traced bounce light, motion blur, 3D grass and characters lit by the lamps around them." },
     { name = "Upscaling and frame generation", desc = "DLSS, FSR and XeSS for higher frame rates and smoother motion." },
     { name = "Direct3D 12 and Vulkan", desc = "If Direct3D 12 fails as the game starts, the launcher tries again with Vulkan." },

@@ -98,7 +98,7 @@
                     {{ end }}
                     <div class="port-comparisons__stage">
                         {{ range $idx, $cmp := . }}
-                        <div class="port-comparisons__panel"{{ if gt (len $feature.comparisons) 1 }} role="tabpanel" id="cmp-panel-{{ $feature.number }}-{{ $idx }}" aria-labelledby="cmp-tab-{{ $feature.number }}-{{ $idx }}"{{ end }} data-compare-panel="{{ $idx }}"{{ if ne $idx 0 }} hidden{{ end }}>
+                        <div class="port-comparisons__panel"{{ with $cmp.aspect }} style="--port-aspect:{{ index . 0 }} / {{ index . 1 }}"{{ end }}{{ if gt (len $feature.comparisons) 1 }} role="tabpanel" id="cmp-panel-{{ $feature.number }}-{{ $idx }}" aria-labelledby="cmp-tab-{{ $feature.number }}-{{ $idx }}"{{ end }} data-compare-panel="{{ $idx }}"{{ if ne $idx 0 }} hidden{{ end }}>
                             {{ partial "native-port-compare.html" $cmp }}
                         </div>
                         {{ end }}
@@ -207,6 +207,12 @@
             <p class="port-release__requirement">{{ $p.requirements }}</p>
         </div>
         <div class="port-setup"><h3>{{ $p.setupHeading | default "How to run it" }}</h3><ol>{{ range $i, $step := $p.setup }}<li><span class="mono">{{ printf "%02d" (add $i 1) }}</span><div><h4>{{ $step.title }}</h4><p>{{ $step.body }}</p></div></li>{{ end }}</ol></div>
+        {{- with $p.buildInstructions }}
+        <section class="port-setup" id="building-from-source" style="grid-column:1/-1;min-width:0;scroll-margin-top:116px">
+            <h3>Building from source</h3>
+            <div class="prose">{{ . | markdownify }}</div>
+        </section>
+        {{- end }}
         {{- with $p.legal }}
         <aside class="port-legal" aria-label="Legal notice">
             <p class="port-eyebrow mono">{{ .eyebrow | default "Legal notice" }}</p>

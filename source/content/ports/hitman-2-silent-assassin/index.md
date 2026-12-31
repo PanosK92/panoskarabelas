@@ -131,11 +131,11 @@ The first script builds the patched SDL library. The second reads your Steam ins
   comparisonNote = "Choose 16:10, 16:9 or 21:9 in the launcher and the game uses the extended artwork automatically. You don’t need a separate setting or texture pack. The redrawn main menu logo and portrait appear at every aspect ratio, including 4:3."
   comparisonEyebrow = "In-game captures"
   comparisonTitle = "Before and after"
-  comparisonIntro = "Drag the divider or use the arrow keys. The loading screen and briefing are in 21:9, and the main menu is in 16:9."
+  comparisonIntro = "Drag the divider or use the arrow keys. The loading screen and briefing show both versions at 21:9. The main menu compares the 4:3 and 16:9 layouts."
   comparisons = [
     { tab = "Loading screen", title = "Anathema", aspect = [21, 9], before = "/media/ports/hitman-2-silent-assassin/widescreen-loading-before.png", after = "/media/ports/hitman-2-silent-assassin/widescreen-loading-after.png", beforeLabel = "Before", afterLabel = "After", caption = "The rosary beads are round again, and you can see more of the desk. The red progress bar stays inside its frame.", fullSize = true },
     { tab = "Mission briefing", title = "St. Petersburg Stakeout", aspect = [21, 9], before = "/media/ports/hitman-2-silent-assassin/widescreen-briefing-before.png", after = "/media/ports/hitman-2-silent-assassin/widescreen-briefing-after.png", beforeLabel = "Before", afterLabel = "After", caption = "The briefing and objectives sit on the left, with the files and Continue on the right. The clickable areas move with the buttons.", fullSize = true },
-    { tab = "Main menu", title = "Main menu at 2560 × 1440", before = "/media/ports/hitman-2-silent-assassin/widescreen-menu-before.png", after = "/media/ports/hitman-2-silent-assassin/widescreen-menu-after.png", beforeLabel = "Before", afterLabel = "After", caption = "Compare the edges of the lettering and the detail in 47’s portrait with the previous upscale.", fullSize = true }
+    { tab = "Main menu", title = "Main menu at 2560 × 1440", before = "/media/ports/hitman-2-silent-assassin/widescreen-menu-before.png", after = "/media/ports/hitman-2-silent-assassin/widescreen-menu-after.png", beforeLabel = "Original 4:3", afterLabel = "Redrawn 16:9", caption = "The original 640 × 480 menu sits in the centre at 3× scale with its low-resolution textures. The 16:9 layout moves the redrawn logo and 47’s portrait out to the sides.", fullSize = true }
   ]
 
 [[features]]
